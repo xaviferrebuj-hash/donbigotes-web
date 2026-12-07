@@ -407,6 +407,90 @@
     });
   }
 
+  /* --------------------------------------------- post-carta (barómetro) */
+
+  /* Barómetro del Ratoncito Pérez de 2027 (7-dic-2026): pregunta opcional y anónima, la
+     última de la pantalla post-carta (detrás del cuento, antes de «Seguir solo con la
+     carta»), para no tapar voz ni tiendas. El país sale de navigator.language, sin
+     geolocalización ni red. Un toque en un tramo manda UN evento a Plausible sin
+     propiedades, con el país y el tramo en el nombre («Barómetro España: 1-2 €»; el plan
+     no enseña propiedades, regla 12 del CLAUDE.md), y no viaja nada más. En el navegador
+     solo queda la marca de «ya respondió» (una respuesta por navegador): con ella, el
+     bloque no vuelve a salir. Estilos en /assets/carta-gen.css. */
+  var BARO_CLAVE = 'db_barometro';
+  var BARO_OTRA = 'Otra cosa (un regalo, una nota)';
+  var BARO_EUR = ['menos de 1', '1-2', '3-5', '6-10', 'más de 10'];
+  var BARO = [
+    { id: 'ES', pais: 'España', moneda: 'euros (€)', cod: '€', tramos: BARO_EUR },
+    { id: 'MX', pais: 'México', moneda: 'pesos mexicanos (MX$)', cod: 'MX$', tramos: ['menos de 10', '10-20', '21-50', '51-100', 'más de 100'] },
+    { id: 'AR', pais: 'Argentina', moneda: 'pesos argentinos (ARS)', cod: 'ARS', tramos: ['menos de 1.000', '1.000-2.000', '2.001-5.000', '5.001-10.000', 'más de 10.000'] },
+    { id: 'CO', pais: 'Colombia', moneda: 'pesos colombianos (COP)', cod: 'COP', tramos: ['menos de 2.000', '2.000-5.000', '5.001-10.000', '10.001-20.000', 'más de 20.000'] },
+    { id: 'CL', pais: 'Chile', moneda: 'pesos chilenos (CLP)', cod: 'CLP', tramos: ['menos de 500', '500-1.000', '1.001-2.000', '2.001-5.000', 'más de 5.000'] },
+    { id: 'PE', pais: 'Perú', moneda: 'soles (S/)', cod: 'S/', tramos: BARO_EUR },
+    { id: 'XX', pais: 'Otro país', moneda: 'dólares estadounidenses (US$)', cod: 'US$', tramos: BARO_EUR }
+  ];
+  /* es-ES, es-MX, es-AR, es-CO, es-CL, es-PE → su país; cualquier otro idioma, el de la página. */
+  function baroPaisInicial() {
+    var l = (navigator.language || '').toUpperCase().replace('_', '-').split('-');
+    var r = l[0] === 'ES' && l[1] ? l[1] : '';
+    for (var i = 0; i < BARO.length; i++) if (BARO[i].id === r && r !== 'XX') return r;
+    return ES419 ? 'MX' : 'ES';
+  }
+  function baroEvento(p, i) {
+    return 'Barómetro ' + p.pais + ': ' + (i < 5 ? p.tramos[i] + ' ' + p.cod : 'otra cosa');
+  }
+  function baroRespondido() {
+    try { return !!window.localStorage.getItem(BARO_CLAVE); } catch (e) { return false; }
+  }
+  if (pcSeguir && !baroRespondido()) {
+    var baro = doc.createElement('div');
+    baro.className = 'pc-baro';
+    baro.setAttribute('role', 'group');
+    baro.setAttribute('aria-labelledby', 'pcBaroT');
+    baro.innerHTML = '<p class="pc-baro-t" id="pcBaroT">¿Cuánto deja el ' + RATON + ' en tu casa?</p>' +
+      '<p class="pc-baro-s">Una respuesta anónima, para el Barómetro del ' + RATON + ' de 2027.</p>' +
+      '<p class="pc-baro-fila"><label for="pcBaroPais">País</label> <select id="pcBaroPais">' +
+      BARO.map(function (p) { return '<option value="' + p.id + '">' + p.pais + '</option>'; }).join('') +
+      '</select></p>' +
+      '<p class="pc-baro-m" id="pcBaroM"></p>' +
+      '<div class="pc-baro-tramos">' +
+      [0, 1, 2, 3, 4, 5].map(function (i) {
+        return '<button type="button" class="pc-baro-b' + (i === 5 ? ' pc-baro-otra' : '') + '" data-i="' + i + '"' +
+          (i < 5 ? ' aria-describedby="pcBaroM"' : '') + '></button>';
+      }).join('') + '</div>';
+    pcSeguir.parentNode.insertBefore(baro, pcSeguir);
+    var baroSel = baro.querySelector('select');
+    var baroBotones = baro.querySelectorAll('.pc-baro-b');
+    var baroPais = function () {
+      for (var i = 0; i < BARO.length; i++) if (BARO[i].id === baroSel.value) return BARO[i];
+      return BARO[0];
+    };
+    var baroPinta = function () {
+      var p = baroPais();
+      $('pcBaroM').textContent = 'Importes en ' + p.moneda + '.';
+      baroBotones.forEach(function (b) {
+        var i = +b.dataset.i;
+        b.textContent = i < 5 ? p.tramos[i] : BARO_OTRA;
+      });
+    };
+    baroSel.value = baroPaisInicial();
+    baroPinta();
+    baroSel.addEventListener('change', baroPinta);
+    baroBotones.forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (baro.dataset.hecho) return;
+        baro.dataset.hecho = '1';
+        plausible(baroEvento(baroPais(), +b.dataset.i));
+        try { window.localStorage.setItem(BARO_CLAVE, '1'); } catch (e) { /* sin persistencia: no pasa nada */ }
+        /* El bloque se queda con la gracia; el foco, en ella (el botón ya no existe). */
+        baro.removeAttribute('role');
+        baro.removeAttribute('aria-labelledby');
+        baro.innerHTML = '<p class="pc-baro-ok" tabindex="-1">Gracias. En enero contamos cuánto deja en cada país.</p>';
+        try { baro.firstChild.focus({ preventScroll: true }); } catch (e) { /* navegadores sin preventScroll */ }
+      });
+    });
+  }
+
   /* ---------------------------------------------------------------- chips */
 
   function bindChips(g, k, alCambiar) {
