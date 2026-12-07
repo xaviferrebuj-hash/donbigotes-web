@@ -6,7 +6,7 @@ En corto: esta política cubre dos cosas distintas.
 
 La app hace su magia en tu dispositivo. El nombre del niño o la niña y la foto que uses para el fotomontaje se procesan solo en tu móvil. No los enviamos a ningún servidor, no los guardamos en ningún otro sitio y no los compartimos con nadie. No recopilamos datos personales. Solo estadísticas de uso anónimas, sin cuenta ni identificadores: cuándo se abre la app o se completa una compra, para saber qué mejorar.
 
-La web donbigotes.app no tiene formularios ni te pide datos: solo medimos las visitas de forma anónima y sin cookies. Si nos dejaste tu correo en un formulario antes del 9 de noviembre de 2026, en la Parte B te contamos qué pasa con él.
+La web donbigotes.app no tiene formularios ni te pide datos personales: solo medimos las visitas de forma anónima y sin cookies, y, si contestas la pregunta del Barómetro tras crear la carta, contamos tu respuesta sin saber quién eres. Si nos dejaste tu correo en un formulario antes del 9 de noviembre de 2026, en la Parte B te contamos qué pasa con él.
 
 ## 1.Quién es el responsable
 
@@ -148,7 +148,7 @@ Esta parte se refiere solo al sitio web: la medición de visitas y los contactos
 
 ## 12.Formularios de contacto y de aviso (retirados)
 
-Desde el 9 de noviembre de 2026 la web no tiene formularios y no recoge correos ni ningún otro dato. Lo que sigue explica cómo tratamos los contactos que se nos dejaron antes de esa fecha.
+Desde el 9 de noviembre de 2026 la web no tiene formularios y no recoge correos ni ningún otro dato personal. Lo que sigue explica cómo tratamos los contactos que se nos dejaron antes de esa fecha.
 
 Qué se recogía. Solo lo que escribías: tu dirección de correo electrónico (o tu móvil, si prefieres dejarnos ese) y, cuando el formulario lo incluye, el contenido del mensaje que nos envías. Junto al envío se registra también la página desde la que lo has hecho, para saber qué te interesaba. No pedimos nombre, dirección ni ningún otro dato.
 
@@ -182,7 +182,7 @@ Si respondes a la pregunta del Barómetro tras crear la carta, contamos tu respu
 
 ## 14.Cookies y otros terceros
 
-La web no instala cookies, ni propias ni de terceros. Por eso no verás ningún aviso de cookies: no hay nada que consentir.
+La web no instala cookies, ni propias ni de terceros. Sí guarda en tu navegador alguna marca suelta, que no te identifica y no sale de tu dispositivo: por ejemplo, que ya has respondido a la pregunta del Barómetro (punto 13) o que has cerrado el aviso de la app. Por eso no verás ningún aviso de cookies: no hay nada que consentir.
 
 Las tipografías y el resto de recursos de la web se sirven desde nuestro propio dominio. No cargamos fuentes, mapas, vídeos incrustados ni botones de redes sociales desde servidores ajenos, de modo que abrir la web no comunica tu visita a ningún tercero más allá de lo descrito en los puntos 12 y 13.
 
