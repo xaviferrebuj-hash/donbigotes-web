@@ -1,6 +1,6 @@
 # Política de Privacidad
 
-Última actualización: 10 de noviembre de 2026
+Última actualización: 7 de diciembre de 2026
 
 En corto: esta política cubre dos cosas distintas.
 
@@ -177,6 +177,8 @@ Usamos Plausible Analytics para saber cuántas personas visitan la web y qué p�
 - Los datos se procesan y se almacenan en la Unión Europea, sobre infraestructura de empresas europeas. No salen de la UE.
 
 La base legal aquí es nuestro interés legítimo (artículo 6.1.f del RGPD) en entender de forma agregada cómo se usa la web para mejorarla, un tratamiento que no te identifica y que apenas incide en tu privacidad. Puedes oponerte escribiéndonos.
+
+Si respondes a la pregunta del Barómetro tras crear la carta, contamos tu respuesta (país y tramo) como un evento anónimo más; tu navegador guarda solo que ya has respondido, para no volver a preguntarte.
 
 ## 14.Cookies y otros terceros
 
