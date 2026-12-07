@@ -80,3 +80,13 @@ Barómetro Otro país: otra cosa
 - **Captura.** `tool/nube/capturas/barometro/politica-correcciones-390.jpg` (390 px, 2x): una hoja con tres recortes, el «En corto» entero, el punto 12 y el punto 14, cada uno con su título. Sin errores JS.
 - **Falta.** El merge a main, que necesita el OK de Xavi; se publica con el resto de la rama. Sigue pendiente lo de `db_utm` en el punto 14, que decide el chat.
 - Créditos: ElevenLabs 0, fal 0. Nada a main.
+
+## Publicación (21:22)
+
+- **Merge.** `7298111` (`--no-ff` de `web/barometro-pregunta` en main, «autorizado por Xavi: merge a main, 7-dic-2026»). Antes: la rama acababa exactamente en `0ecd8a2` y main seguía en `fff1bf7`, que era la base de la rama, así que no había conflictos posibles. El árbol fusionado es idéntico byte a byte al de la rama compilada. Push `fff1bf7..7298111`.
+- **Build.** Sobre la rama, con el gem github-pages 233 (Jekyll 3.10.0, Gemfile fuera del repo): sin errores, 69 HTML, sin Liquid sin procesar ni el tema. `_site/privacidad/` lleva las tres frases.
+- **Pages.** Run `47911047012` («pages build and deployment»): success en ~1 min. Con el mismo push se lanzó solo `IndexNow ping` (run `47911049732`, success), porque cambió `privacidad/index.html`.
+- **Producción (curl con `?v=<timestamp>`, HTTP 200).** `/js/carta-gen.js` es idéntico al del build: «Barómetro» ×4 y «db_barometro» ×1. `/privacidad/`: «Si respondes a la pregunta del Barómetro», «ningún otro dato personal» y «Sí guarda en tu navegador alguna marca suelta», cada una una vez.
+- **Playwright (390 px, 2x, plausible.io bloqueado).** Se generó una carta de prueba («Prueba») en `/` (es-ES) y en `/es-419/` (es-MX). Las dos sacan el bloque con 6 tramos: España en euros (€) y México en pesos mexicanos (MX$). No se pulsó ningún tramo: sin marca `db_barometro` y sin evento del Barómetro en la cola. La única petición a plausible.io fue la carga del script, y quedó bloqueada: «Crear carta - clic» y «Carta generada» se quedaron en la cola local y no salieron. Sin errores JS.
+- **Capturas.** `tool/nube/capturas/barometro/produccion-es-390.jpg` y `tool/nube/capturas/barometro/produccion-es419-390.jpg`.
+- **Falta.** Los 42 objetivos del Barómetro en Plausible (lista arriba), si no están creados: esta sesión no toca cuentas y no lo ha comprobado. Sigue pendiente lo de `db_utm` en el punto 14, que decide el chat. Créditos: ElevenLabs 0, fal 0.
