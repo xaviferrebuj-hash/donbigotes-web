@@ -518,6 +518,65 @@
 .pc-letra { max-width: 44ch; margin: 14px auto 0; color: var(--gold-soft); font-size: .84rem; line-height: 1.45; }
 .pc-pantalla .pc-cuento { margin-top: 20px; }
 
+/* Barómetro del Ratoncito Pérez (7-dic-2026; lo crea js/carta-gen.js): pregunta opcional al
+   final de la pantalla post-carta. Más discreta que la muestra de voz: sin dorado de fondo,
+   para no competir con los botones de tienda. Tramos de 44 px de alto como mínimo. */
+.pc-baro {
+  max-width: 420px;
+  margin: 20px auto 0;
+  padding: 15px 16px 16px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, .05);
+  border: 1px solid rgba(255, 255, 255, .16);
+}
+.pc-baro-t {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 700;
+  font-size: 1.02rem;
+  line-height: 1.25;
+  color: #fff;
+}
+.pc-baro-s { color: var(--mist); font-size: .86rem; line-height: 1.4; margin-top: 4px; }
+.pc-baro-fila { margin-top: 12px; color: var(--mist); font-size: .88rem; }
+.pc-baro-fila select {
+  margin-left: 6px;
+  min-height: 40px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, .3);
+  background: var(--night-1);
+  color: #fff;
+  color-scheme: dark;
+  font-family: inherit;
+  font-size: .95rem;
+}
+.pc-baro-m { color: var(--mist); font-size: .8rem; margin-top: 8px; }
+.pc-baro-tramos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+.pc-baro-b {
+  min-height: 44px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, .34);
+  background: transparent;
+  color: #fff;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: .9rem;
+  cursor: pointer;
+}
+.pc-baro-b:hover { border-color: var(--gold); color: var(--gold-soft); }
+.pc-baro-b:focus-visible,
+.pc-baro-fila select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.pc-baro-otra { font-weight: 600; color: var(--mist); }
+.pc-baro-ok { color: var(--gold-soft); font-size: .95rem; line-height: 1.45; }
+.pc-baro-ok:focus { outline: none; }
+
 /* Un nombre largo sin espacios («Maximilianoalejandro») se parte en vez de salirse por la
    derecha en la carta (la post-carta solo repite nombres del banco, que son cortos). Con nombres normales no
    cambia nada: solo actúa cuando una palabra no cabe en la línea. */
