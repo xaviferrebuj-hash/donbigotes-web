@@ -39,3 +39,73 @@ El mp4 (2.494,6 KB) y la muestra de voz (350,8 KB con «Martina», 280,4 KB con 
    - `tools/actualiza-fechas.sh` usa el `sed -i ''` de macOS. En Linux lo ejecuté con un envoltorio temporal, sin cambiar el script.
    - `js/muestra-voz.js` no lo usa ninguna página y aún dice «más de 200».
    - Se podría añadir `VideoObject` al JSON-LD del vídeo para que Google muestre la miniatura.
+
+## v2 · ¡Pillado! sin niños (opción 3 de Xavi, 22:06)
+
+Misma rama, sobre `b0fbaab`. **Sin merge a main.** fal.ai: 0. ElevenLabs: 0. Resuelve los puntos 2 y 5 de arriba y lo de `muestra-voz.js`.
+
+**Hecho**
+- **Imagen nueva: `pillado-web-v2.webp`.**
+  - Origen: `compuesta-3-neutra-sigiloso.webp` (don-bigotes, rama `nube/ejemplo-pillado-14dic`, commit `ca88167`).
+  - Formato: reducida a 800×600, WebP q85, como la anterior. No había variantes por tamaño ni `srcset`. Pesa 40,9 KB; la anterior, 33,0.
+  - Contenido, comprobado a ojo: habitación vacía, el Ratoncito de puntillas en la almohada, sello «VERIFICADO».
+  - Dónde: sustituida en las **14 páginas** que usaban la vieja (home, foto, fotomontaje, el-ratoncito-perez-existe, editable, primer-diente y ultimo-diente, ES y es-419). No salía en `/app/` ni en ningún `og:image`.
+  - **`pillado-web.webp` borrada.**
+  - Los 14 `alt` ya no hablan de «la niña» (ahora «…de puntillas sobre la cama…»).
+  - El pie «…sobre la foto de una habitación» se queda.
+  - `LICENCIA-PILLADO-WEB.md` recoge el origen nuevo: habitación generada con IA (Nano Banana 3), sin personas.
+- **Fotomontaje (ES y es-419):** la etiqueta «03:12 h» del marco tapaba el sello «VERIFICADO» de la imagen nueva y se leía «03:12 HADO». La he pasado a la esquina superior derecha (`.flash`: `right:12px` en vez de `left:12px`).
+- **`/app-raton-perez/`:** «Un vídeo personalizado para la mañana siguiente: desde su Oficina, el Ratoncito le enseña que su diente ya ha llegado.»
+- **`/es-419/app-raton-perez/`:** «Un video personalizado para la mañana siguiente: desde su Oficina, el Ratón Pérez le muestra que su diente ya llegó.»
+- **`js/muestra-voz.js` borrado:** no lo cargaba ninguna página. En el build no hay `<script>` que lo pida; solo lo nombra un comentario de `carta-gen.js`. El sprite `assets/audio/voz/nombres.mp3` + `.json` (987 KB) se queda: lo lee `tools/sprites_voz.py`.
+- **Fechas:**
+  - pase en las 16 páginas (las 14 + las dos de app) al 14-dic; las de foto ya lo estaban;
+  - `.md` regenerados;
+  - `actualiza-fechas.sh`, otra vez con el envoltorio temporal de `sed`.
+
+**Comprobación**
+- **Build:** gem github-pages 233 (Jekyll 3.10.0). 69 HTML, sin errores ni Liquid suelto, 0 referencias a `pillado-web.webp`.
+- **Playwright:** iPhone 13 a 390 px y escritorio a 1280 px.
+  - 32 de 32 cargas con 200;
+  - 28 de 28 imágenes servidas como v2 a 800×600;
+  - 0 errores de JS;
+  - solo se bloqueó plausible.io.
+- **Capturas:** en `tool/nube/capturas/paginas-producto-14dic/v2/` (12 MB), dos por página y tamaño:
+  - `-imagen`: la imagen centrada en pantalla. En `app-raton-perez`, `-video`: la tarjeta del vídeo.
+  - `-pantalla`: la primera pantalla.
+  - Más `comprobacion.json`.
+
+**Commits**
+- `c451805`: contenido;
+- `2bbe1d6`: `[fechas]` y `.md`;
+- el último: etiqueta de fotomontaje, capturas y esta sección.
+
+**Punto 2: imágenes con personas (solo la lista; nada cambiado)**
+
+Revisé a ojo:
+- las 102 imágenes que publica el sitio (`assets/`, raíz, `descargas/` y `prensa/kit/`);
+- el zip del kit de prensa;
+- los 10 PDF de `descargas/`;
+- 8 fotogramas del vídeo de la Oficina.
+
+**No queda ninguna foto real ni fotorrealista de una persona.** La única era `pillado-web.webp`, ya retirada. Lo único con persona es una **niña ilustrada** del cuento: estilo fieltro de la casa, no es una foto.
+
+- `assets/img/cuento/cap01-1.webp` y `cap01-2.webp`: la niña despierta en la pastelería, de frente. Salen en `/cuento-ratoncito-perez/`, `/es-419/cuento-raton-perez/` y `/prensa/`, en las imágenes del capítulo 1 que cambian con el audio.
+- `assets/img/cuento/cap01-3.webp`: pelo y lazo de la niña dormida, de espaldas. Mismas 3 páginas.
+- `assets/img/cuento/cap01-6.webp`: la niña dormida, con la cara visible. Mismas 3 páginas.
+- `prensa/kit/cuento/cap01-1.png`: la misma `cap01-1`, en grande. Ninguna página la muestra, pero se publica en su URL y va dentro de `prensa/kit/press-kit-don-bigotes.zip`, enlazado desde `/prensa/`.
+- `prensa/kit/cuento/captura-reproductor-android.png`: miniatura de `cap01-1` dentro del reproductor. Igual: URL suelta y zip.
+
+Sin personas: las capturas de ¡Pillado! del kit (la habitación tiene dos cuadros con dibujos de animales), los clásicos (solo animales), el diario, los diplomas y certificados, la carta y las descargas.
+
+**Para Xavi**
+1. **Merge a main:** necesita tu OK con fecha (lleva v1 y v2).
+2. **Cuento:** decide si la niña ilustrada cabe en la regla de «nunca niños reales o realistas». Es dibujo de fieltro, no foto.
+3. **Pie «sobre la foto de una habitación»:** la habitación es fotorrealista y está generada con IA. Si quieres avisarlo, se puede añadir «generada con IA» al pie. No lo he tocado: el encargo dice que el texto se queda.
+4. **La app** sigue enseñando a la niña en `assets/ejemplos/ejemplo-pillado.webp`, y `miniatura-pillado.webp` sale de esa misma foto (informe de la rama `nube/ejemplo-pillado-14dic`). Fuera de la web; pendiente.
+5. **Momento del vídeo:**
+   - `/viaje-del-diente/` (paso 5 y su HowTo) y `/comparativa-apps-ratoncito-perez/` lo ponen «antes de dormir» del día siguiente;
+   - `/video-raton-perez/` y ahora `/app-raton-perez/` dicen «a la mañana siguiente».
+   
+   Sin tocar.
+6. **Siguen igual:** el QR sin utm, `VideoObject` y el `sed` de macOS en `actualiza-fechas.sh`.

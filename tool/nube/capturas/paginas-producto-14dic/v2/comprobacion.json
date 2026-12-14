@@ -1,0 +1,515 @@
+{
+  "externas_bloqueadas": [
+    "plausible.io"
+  ],
+  "paginas": [
+    {
+      "perfil": "iphone-390",
+      "ruta": "/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        258,
+        194
+      ],
+      "alt": "El Ratoncito Pérez pillado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/es-419/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        258,
+        194
+      ],
+      "alt": "El Ratón Pérez atrapado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/foto-raton-perez/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        363,
+        281
+      ],
+      "alt": "Ejemplo de «¡Pillado!»: el Ratoncito Pérez sorprendido en plena visita, de puntillas sobre la cama de una habitación infantil"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/es-419/foto-raton-perez/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        363,
+        281
+      ],
+      "alt": "Ejemplo de «¡Pillado!»: el Ratón Pérez sorprendido en plena visita, de puntillas sobre la cama de una habitación infantil"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/fotomontaje-ratoncito-perez/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        256,
+        197
+      ],
+      "alt": "Fotomontaje del Ratoncito Pérez sorprendido de puntillas sobre la cama de una habitación infantil"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/es-419/fotomontaje-raton-perez/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        256,
+        197
+      ],
+      "alt": "Fotomontaje del Ratón Pérez sorprendido de puntillas sobre la cama de una habitación infantil"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/el-ratoncito-perez-existe/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        352,
+        264
+      ],
+      "alt": "El Ratoncito Pérez pillado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/es-419/el-ratoncito-perez-existe/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        352,
+        264
+      ],
+      "alt": "El Ratón Pérez atrapado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/editable/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        352,
+        264
+      ],
+      "alt": "El Ratoncito Pérez pillado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/es-419/editable/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        352,
+        264
+      ],
+      "alt": "El Ratón Pérez atrapado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/primer-diente/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        352,
+        264
+      ],
+      "alt": "El Ratoncito Pérez pillado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/es-419/primer-diente/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        352,
+        264
+      ],
+      "alt": "El Ratón Pérez atrapado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/ultimo-diente/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        352,
+        264
+      ],
+      "alt": "El Ratoncito Pérez pillado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/es-419/ultimo-diente/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        352,
+        264
+      ],
+      "alt": "El Ratón Pérez atrapado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/app-raton-perez/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "texto": "PACK MÁGICO El vídeo desde la Oficina del Ratoncito Un vídeo personalizado para la mañana siguiente: desde su Oficina, el Ratoncito le enseña que su diente ya ha llegado."
+    },
+    {
+      "perfil": "iphone-390",
+      "ruta": "/es-419/app-raton-perez/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "texto": "PACK MÁGICO El video desde la Oficina del Ratón Pérez Un video personalizado para la mañana siguiente: desde su Oficina, el Ratón Pérez le muestra que su diente ya llegó."
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        283,
+        212
+      ],
+      "alt": "El Ratoncito Pérez pillado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/es-419/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        283,
+        212
+      ],
+      "alt": "El Ratón Pérez atrapado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/foto-raton-perez/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        472,
+        364
+      ],
+      "alt": "Ejemplo de «¡Pillado!»: el Ratoncito Pérez sorprendido en plena visita, de puntillas sobre la cama de una habitación infantil"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/es-419/foto-raton-perez/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        472,
+        364
+      ],
+      "alt": "Ejemplo de «¡Pillado!»: el Ratón Pérez sorprendido en plena visita, de puntillas sobre la cama de una habitación infantil"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/fotomontaje-ratoncito-perez/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        307,
+        236
+      ],
+      "alt": "Fotomontaje del Ratoncito Pérez sorprendido de puntillas sobre la cama de una habitación infantil"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/es-419/fotomontaje-raton-perez/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        307,
+        236
+      ],
+      "alt": "Fotomontaje del Ratón Pérez sorprendido de puntillas sobre la cama de una habitación infantil"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/el-ratoncito-perez-existe/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        366,
+        275
+      ],
+      "alt": "El Ratoncito Pérez pillado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/es-419/el-ratoncito-perez-existe/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        366,
+        275
+      ],
+      "alt": "El Ratón Pérez atrapado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/editable/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        366,
+        275
+      ],
+      "alt": "El Ratoncito Pérez pillado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/es-419/editable/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        366,
+        275
+      ],
+      "alt": "El Ratón Pérez atrapado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/primer-diente/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        366,
+        275
+      ],
+      "alt": "El Ratoncito Pérez pillado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/es-419/primer-diente/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        366,
+        275
+      ],
+      "alt": "El Ratón Pérez atrapado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/ultimo-diente/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        366,
+        275
+      ],
+      "alt": "El Ratoncito Pérez pillado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/es-419/ultimo-diente/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "src": "http://127.0.0.1:8765/pillado-web-v2.webp",
+      "natural": [
+        800,
+        600
+      ],
+      "mostrada": [
+        366,
+        275
+      ],
+      "alt": "El Ratón Pérez atrapado de puntillas sobre la cama, junto a la almohada"
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/app-raton-perez/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "texto": "PACK MÁGICO El vídeo desde la Oficina del Ratoncito Un vídeo personalizado para la mañana siguiente: desde su Oficina, el Ratoncito le enseña que su diente ya ha llegado."
+    },
+    {
+      "perfil": "escritorio-1280",
+      "ruta": "/es-419/app-raton-perez/",
+      "http": 200,
+      "viejas": 0,
+      "errores": [],
+      "texto": "PACK MÁGICO El video desde la Oficina del Ratón Pérez Un video personalizado para la mañana siguiente: desde su Oficina, el Ratón Pérez le muestra que su diente ya llegó."
+    }
+  ]
+}
