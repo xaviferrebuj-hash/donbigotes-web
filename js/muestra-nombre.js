@@ -9,7 +9,7 @@
    en lugar de «cariño».
    - El nombre es fijo (data-clave y data-grupo en la página): aquí no
      se escribe nada y nada sale del navegador.
-   - Nada se descarga hasta pulsar (≈ 250-320 KB, según el grupo).
+   - Nada se descarga hasta pulsar (≈ 270-355 KB, según el grupo del nombre).
    - Se decodifica con OfflineAudioContext, se junta en un WAV en memoria
      y suena con <audio>, como en carta-gen.js: en iPhone, Web Audio se
      calla con el interruptor de silencio. El <audio> suena un silencio

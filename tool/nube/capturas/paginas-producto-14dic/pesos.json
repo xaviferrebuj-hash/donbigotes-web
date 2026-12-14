@@ -1,0 +1,600 @@
+{
+ "antes": [
+  {
+   "pagina": "video-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 214796,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "voz-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 217173,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "foto-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 215875,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "fotomontaje-ratoncito-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 284904,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "certificado-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 352910,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "diploma-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 327824,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/voz-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 217620,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/foto-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 216701,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/fotomontaje-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 285409,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/certificado-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 351261,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/diploma-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 327964,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "video-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 214796,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "voz-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 217173,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "foto-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 215875,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "fotomontaje-ratoncito-perez",
+   "perfil": "android-390",
+   "bytes_propios": 284904,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "certificado-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 286122,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "diploma-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 327824,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/voz-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 217620,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/foto-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 216701,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/fotomontaje-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 285409,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/certificado-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 285501,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/diploma-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 327964,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "video-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 214796,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "voz-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 217173,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "foto-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 215875,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "fotomontaje-ratoncito-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 284904,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "certificado-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 286122,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "diploma-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 327824,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/voz-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 217620,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/foto-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 216701,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/fotomontaje-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 285409,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/certificado-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 285501,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/diploma-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 327964,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  }
+ ],
+ "despues": [
+  {
+   "pagina": "video-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 246597,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "voz-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 227253,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "foto-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 251748,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "fotomontaje-ratoncito-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 287234,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "certificado-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 355240,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "diploma-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 330154,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/voz-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 227749,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/foto-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 252574,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/fotomontaje-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 287742,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/certificado-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 353594,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/diploma-raton-perez",
+   "perfil": "iphone-390",
+   "bytes_propios": 330297,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "video-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 246597,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "voz-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 227253,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "foto-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 251748,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "fotomontaje-ratoncito-perez",
+   "perfil": "android-390",
+   "bytes_propios": 287234,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "certificado-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 288452,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "diploma-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 330154,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/voz-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 227749,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/foto-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 252574,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/fotomontaje-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 287742,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/certificado-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 287834,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/diploma-raton-perez",
+   "perfil": "android-390",
+   "bytes_propios": 330297,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "video-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 248301,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "voz-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 228957,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "foto-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 253452,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "fotomontaje-ratoncito-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 288938,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "certificado-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 290156,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "diploma-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 331858,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/voz-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 229453,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/foto-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 254278,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/fotomontaje-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 289446,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/certificado-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 289538,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  },
+  {
+   "pagina": "es-419/diploma-raton-perez",
+   "perfil": "escritorio-1280",
+   "bytes_propios": 332001,
+   "terceros": [
+    "plausible.io"
+   ],
+   "errores": []
+  }
+ ]
+}
