@@ -72,7 +72,7 @@ Sí. La carta personalizada es gratuita. La nota de voz, el fotomontaje y el dip
 
 Escribes el nombre de tu peque, indicas que es el último diente y la app genera una carta de despedida al instante, lista para imprimir o guardar en PDF.
 
-Última actualización: 6 de noviembre de 2026
+Última actualización: 14 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 
