@@ -1,0 +1,35 @@
+{%- comment -%}
+Páginas de producto (vídeo, voz, foto, fotomontaje, certificado y diploma, ES y es-419; 14-dic-2026).
+Va en el <head>, antes de pintar. Marca el sistema en <html> con la misma regla que /js/enlaces-app.js:
+  so-ios      iPhone/iPad (también iPadOS, que se anuncia como Mac táctil): la App Store va la primera.
+  so-android  Android: Google Play va la primera (ya lo es en el HTML).
+  so-otros    Ordenador: las dos insignias y el QR a /app/ (_includes/qr-app.html).
+Sin JavaScript, las insignias quedan como en el HTML y el QR no se ve. Solo cambia el orden visual
+(CSS order): los href, con sus utm, no se tocan.
+Debajo, los estilos de las muestras (.muestra-video, .muestra-foto, .muestra-voz) de estas páginas.
+{%- endcomment -%}
+<script>(function(d,u){d.className+=(/iPad|iPhone|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))?' so-ios':/Android/i.test(u)?' so-android':' so-otros'})(document.documentElement,navigator.userAgent||'')</script>
+<style>
+.so-ios .badges>a[href*="apps.apple.com"]{order:-1}
+.qr-app{display:none;align-items:center;justify-content:center;gap:14px;margin-top:18px;text-align:left}
+.so-otros .qr-app{display:flex}
+.qr-app img{width:96px;height:96px;border-radius:8px;flex:none}
+.qr-app p{max-width:26ch;margin:0;font-size:.88rem;line-height:1.4;color:inherit;opacity:.88}
+.hero .qr-app{justify-content:flex-start}
+.muestra-video figure,.muestra-foto figure{position:relative;margin:0;text-align:center}
+.muestra-video video{display:block;width:300px;max-width:100%;height:auto;aspect-ratio:9/16;border-radius:18px;background:#0B1437;border:3px solid rgba(255,255,255,.1);box-shadow:0 34px 72px rgba(0,0,0,.5)}
+.muestra-foto img{width:460px;max-width:100%;height:auto;border-radius:12px;border:7px solid #FFFBF1;box-shadow:0 34px 72px rgba(0,0,0,.5);transform:rotate(-2deg)}
+.muestra-cap{margin:14px auto 0;max-width:34ch;font-size:.86rem;line-height:1.45;color:var(--mist)}
+.muestra-voz{display:flex;align-items:center;gap:14px;max-width:380px;margin:22px 0 4px;padding:12px 18px 12px 12px;border-radius:18px;background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:var(--night-1);text-align:left;box-shadow:0 14px 34px rgba(0,0,0,.32)}
+.mv-play{flex:none;width:52px;height:52px;border:0;border-radius:50%;background:var(--night-1);color:#fff;font-size:1.15rem;line-height:1;cursor:pointer;display:grid;place-items:center}
+.mv-play:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.mv-play[disabled]{opacity:.6;cursor:progress}
+.mv-txt b{display:block;font-size:1.02rem;font-weight:800}
+.mv-txt span{display:block;font-size:.88rem;line-height:1.35}
+@media(max-width:920px){
+  .hero .badges{justify-content:center!important}
+  .hero .qr-app{justify-content:center}
+  .muestra-video video{width:210px}
+  .muestra-voz{margin-left:auto;margin-right:auto}
+}
+</style>

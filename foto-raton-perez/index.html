@@ -214,6 +214,7 @@ img{display:block;max-width:100%}
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Tengo que subir la foto de mi hijo a internet?", "acceptedAnswer": {"@type": "Answer", "text": "No. El montaje se hace dentro de tu móvil. La foto de tu peque no sale de tu dispositivo."}}, {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "La carta personalizada es gratis siempre. El Pack Mágico completo cuesta 4,99 € en un único pago, sin suscripciones."}}, {"@type": "Question", "name": "¿Qué foto necesito?", "acceptedAnswer": {"@type": "Answer", "text": "Una foto de tu peque dormido o de su habitación, que usarás como fondo del montaje."}}, {"@type": "Question", "name": "¿Funciona en Android y en iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Está disponible en Google Play para Android y en la App Store para iPhone. La carta gratis, además, puedes crearla desde el navegador en donbigotes.app."}}, {"@type": "Question", "name": "¿Es la app oficial del Ratoncito Pérez?", "acceptedAnswer": {"@type": "Answer", "text": "No. Don Bigotes es una app independiente inspirada en la tradición popular del Ratoncito Pérez, con personajes y contenidos propios."}}]}
 </script>
+{% include producto.html %}
 </head>
 <body>
 <div class="night sky">
@@ -232,7 +233,16 @@ img{display:block;max-width:100%}
         <a href="https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dweb-producto%26utm_campaign%3Dfoto-raton-perez" target="_blank" rel="noopener"><img src="/assets/img/google-play-badge-es.png" alt="Disponible en Google Play" style="width:186px;height:72px" width="646" height="250"></a>
         <a href="https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-producto&mt=8" data-enlace="appstore" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;height:72px"><img src="/assets/img/app-store-badge-es.svg" alt="Cons&iacute;guelo en el App Store" width="165" height="55" style="width:165px;height:55px"></a>
       </div>
+      {% include qr-app.html lang="es" %}
       <p class="hero-note">4,99 € pago único &middot; Tus fotos no salen de tu móvil &middot; Hecha en España</p>
+    </div>
+    <div class="letter-stage muestra-foto">
+      <div class="glow"></div>
+      <figure>
+        <img src="/pillado-web.webp" width="800" height="600" alt="Ejemplo de «¡Pillado!»: el Ratoncito Pérez sorprendido en plena visita junto a una niña dormida">
+        <figcaption class="muestra-cap">Ejemplo de «¡Pillado!» hecho con la app sobre la foto de una habitación.</figcaption>
+      </figure>
+      <span class="spark s1">&#10022;</span><span class="spark s2">&#10022;</span><span class="spark s3">&#10022;</span>
     </div>
   </header>
 </div>

@@ -237,6 +237,7 @@ img{display:block;max-width:100%}
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿El Diploma de Valentía es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "No: es una de las cuatro sorpresas del Pack Mágico de la app Don Bigotes, en un único pago, al precio local de tu tienda. Lo gratis es el certificado del Ratón Pérez: un PDF para llenar a mano o con su nombre ya impreso."}}, {"@type": "Question", "name": "¿El diploma lleva el nombre de mi hijo o hija?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Se genera en la app con su nombre, la fecha y su título de Guardián o Guardiana de Sonrisas, firmado y sellado por la Oficina del Ratón Pérez."}}, {"@type": "Question", "name": "¿Puedo poner su foto en el diploma?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, si quieres: la foto va en el óvalo y se procesa en tu propio celular, sin enviarse a ningún servidor. Sin foto, en el óvalo sale el Ratón Pérez."}}, {"@type": "Question", "name": "¿Es lo mismo un diploma que un certificado del Ratón Pérez?", "acceptedAnswer": {"@type": "Answer", "text": "En Don Bigotes, no. El certificado es el gratis de la web: un PDF para llenar a mano o con su nombre ya impreso. El Diploma de Valentía es el del Pack Mágico de la app, con su nombre y, si quieres, su foto. Si buscas el gratis, mira el certificado del Ratón Pérez."}}, {"@type": "Question", "name": "¿Cómo es la firma y el sello del Ratón Pérez?", "acceptedAnswer": {"@type": "Answer", "text": "El diploma lleva el sello de la Oficina y la firma de Don Bigotes. Puedes descargar la firma y el sello por separado en PNG y PDF."}}, {"@type": "Question", "name": "¿Cuánto cuesta el diploma?", "acceptedAnswer": {"@type": "Answer", "text": "Está incluido en el Pack Mágico de la app Don Bigotes, en un único pago y sin suscripción; el precio lo muestra la tienda de tu país. El certificado en PDF para imprimir es gratis siempre."}}, {"@type": "Question", "name": "¿Puedo imprimirlo o enmarcarlo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Se guarda como imagen en tu celular y puedes imprimirlo en casa o enmarcarlo como recuerdo."}}]}
 </script>
+{% include producto.html %}
 </head>
 <body>
 <div class="night sky">
@@ -349,7 +350,7 @@ img{display:block;max-width:100%}
      Los enlaces (webapp / playstore / appstore) se fijan desde
      /js/enlaces-app.js  (un solo sitio para editarlos).
      ============================================================ -->
-{% include cta-app.html lang="es-419" medio="web-contenido" campana="diploma-raton-perez-latam" ct="web-imprimibles" lead="Voz, foto y Diploma de Valent&iacute;a personalizados: el Pack M&aacute;gico completo, en un &uacute;nico pago." %}
+{% include cta-app.html lang="es-419" medio="web-contenido" campana="diploma-raton-perez-latam" ct="web-imprimibles" lead="Voz, foto y Diploma de Valent&iacute;a personalizados: el Pack M&aacute;gico completo, en un &uacute;nico pago." qr="si" %}
 
 <div class="night sky">
   <span class="moon"></span>

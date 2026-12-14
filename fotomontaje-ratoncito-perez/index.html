@@ -200,6 +200,7 @@
 <!-- Plausible Analytics (sin cookies) + soporte de eventos personalizados -->
 <script defer data-domain="donbigotes.app" src="https://plausible.io/js/script.js"></script>
 <script>window.plausible = window.plausible || function () { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+{% include producto.html %}
 </head>
 <body class="papel">
 
@@ -242,7 +243,7 @@
   </section>
 
   <!-- CTA hacia la app (enlaces centralizados en /js/enlaces-app.js) -->
-  {% include cta-app.html lang="es" medio="web-producto" campana="fotomontaje-ratoncito-perez" ct="web-producto" estilo="noche" ancho="18" titulo="Haz el fotomontaje en la app Don Bigotes" lead="Voz, foto del &laquo;&iexcl;Pillado!&raquo; y Diploma de Valent&iacute;a personalizados. El Pack M&aacute;gico completo, 4,99 &euro; en un &uacute;nico pago." %}
+  {% include cta-app.html lang="es" medio="web-producto" campana="fotomontaje-ratoncito-perez" ct="web-producto" estilo="noche" ancho="18" titulo="Haz el fotomontaje en la app Don Bigotes" lead="Voz, foto del &laquo;&iexcl;Pillado!&raquo; y Diploma de Valent&iacute;a personalizados. El Pack M&aacute;gico completo, 4,99 &euro; en un &uacute;nico pago." qr="si" %}
 
   <!-- CÓMO SE HACE -->
   <section>

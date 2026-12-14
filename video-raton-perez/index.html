@@ -196,6 +196,7 @@ img{display:block;max-width:100%}
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto tarda en crearse el vídeo?", "acceptedAnswer": {"@type": "Answer", "text": "Unos minutos. Lo haces tú mismo desde el móvil en el momento, sin esperar a que nadie te lo envíe."}}, {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "La carta personalizada es gratis siempre. El Pack Mágico completo cuesta 4,99 € en un único pago, sin suscripciones."}}, {"@type": "Question", "name": "¿Puedo crear más de un vídeo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, los que quieras. Cada vez que tu peque pierda un diente puedes crear una visita nueva."}}, {"@type": "Question", "name": "¿Funciona en Android y en iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Está disponible en Google Play para Android y en la App Store para iPhone. La carta gratis, además, puedes crearla desde el navegador en donbigotes.app."}}, {"@type": "Question", "name": "¿Es la app oficial del Ratoncito Pérez?", "acceptedAnswer": {"@type": "Answer", "text": "No. Don Bigotes es una app independiente inspirada en la tradición popular del Ratoncito Pérez, con personajes y contenidos propios."}}]}
 </script>
+{% include producto.html %}
 </head>
 <body>
 <div class="night sky">
@@ -206,7 +207,7 @@ img{display:block;max-width:100%}
     <div class="hero-copy">
       <span class="eyebrow">Vídeo personalizado</span>
       <h1 class="h1-largo">El vídeo del Ratoncito Pérez desde su Oficina Mágica</h1>
-      <p class="sub">Un vídeo desde su Oficina que prepara la visita de esta noche, creado en tu móvil en un minuto.</p>
+      <p class="sub">A la mañana siguiente, el Ratoncito le enseña desde su Oficina que su diente ya ha llegado. Lo creas en tu móvil en un minuto.</p>
       <div class="badges" style="justify-content:flex-start;margin-top:8px">
         <a class="btn-gold hero-cta" data-enlace="tienda" style="text-decoration:none">&#10024; Crear el vídeo en la app</a>
       </div>
@@ -214,7 +215,18 @@ img{display:block;max-width:100%}
         <a href="https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dweb-producto%26utm_campaign%3Dvideo-raton-perez" target="_blank" rel="noopener"><img src="/assets/img/google-play-badge-es.png" alt="Disponible en Google Play" style="width:186px;height:72px" width="646" height="250"></a>
         <a href="https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-producto&mt=8" data-enlace="appstore" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;height:72px"><img src="/assets/img/app-store-badge-es.svg" alt="Cons&iacute;guelo en el App Store" width="165" height="55" style="width:165px;height:55px"></a>
       </div>
+      {% include qr-app.html lang="es" %}
       <p class="hero-note">4,99 € pago único &middot; Sin esperas &middot; Hecho en España</p>
+    </div>
+    <div class="letter-stage muestra-video">
+      <div class="glow"></div>
+      <figure>
+        <video controls playsinline preload="none" poster="/assets/img/video/oficina-v3b-poster.webp" width="540" height="960" aria-label="Vídeo de muestra: el Ratoncito Pérez recibe el diente en su Oficina y dice el nombre «Martina»">
+          <source src="/assets/video/oficina-v3b-martina.mp4" type="video/mp4">
+          <track kind="captions" srclang="es" label="Español" src="/assets/video/oficina-v3b-martina.vtt">
+        </video>
+        <figcaption class="muestra-cap">Muestra con el nombre «Martina». En la app dice el de tu peque si está entre los 386 grabados.</figcaption>
+      </figure>
     </div>
   </header>
 </div>
@@ -223,7 +235,7 @@ img{display:block;max-width:100%}
 <!-- Para buscadores e IA: el párrafo largo del hero, en tarjeta bajo el hero (revisión de Fable, 6-nov-2026) -->
 <section class="geo-band paper-band">
   <div class="wrap">
-    <p class="geo-capsula">Para conseguir un vídeo del Ratoncito Pérez con el nombre de tu hijo no hay que encargarlo ni esperar: la app Don Bigotes (Google Play y App Store) lo crea en tu móvil en un minuto. El Ratoncito, desde su Oficina, prepara la visita de esta noche y dice su nombre si está entre los más de 200 grabados; si no, dice «Ya sé quién eres». El nombre no sale del móvil. No recopilamos datos personales: solo estadísticas de uso anónimas, sin cuenta ni identificadores.</p>
+    <p class="geo-capsula">Para conseguir un vídeo del Ratoncito Pérez con el nombre de tu hijo no hay que encargarlo ni esperar: la app Don Bigotes (Google Play y App Store) lo crea en tu móvil en un minuto. En el vídeo, que se le enseña a la mañana siguiente, el Ratoncito muestra desde su Oficina que el diente ya ha llegado y dice su nombre si está entre los 386 grabados; si no, dice «Ya sé quién eres». El nombre no sale del móvil. No recopilamos datos personales: solo estadísticas de uso anónimas, sin cuenta ni identificadores.</p>
   </div>
 </section>
 
@@ -232,7 +244,7 @@ img{display:block;max-width:100%}
     <div class="s-head">
       <span class="eyebrow">Cómo funciona</span>
       <h2>La Oficina del Ratoncito, en vídeo y al instante</h2>
-      <p>La noche en que se cae un diente no admite esperas. Con Don Bigotes creas el vídeo del Ratoncito Pérez en el momento, directamente desde tu móvil: escribes el nombre de tu peque y el Ratoncito, desde su Oficina, prepara la visita de esta noche y lo nombra. Listo para enseñárselo por la mañana. Sin rellenar formularios, sin pagar por adelantado y sin aguardar a que te lo envíen horas después. El vídeo es el broche final de <a href="/viaje-del-diente/">el viaje del diente</a>, el recorrido completo de la experiencia.</p>
+      <p>La noche en que se cae un diente no admite esperas. Con Don Bigotes creas el vídeo del Ratoncito Pérez en el momento, directamente desde tu móvil: escribes el nombre de tu peque y el Ratoncito, desde su Oficina, enseña que su diente ya ha llegado y lo nombra. Listo para enseñárselo por la mañana. Sin rellenar formularios, sin pagar por adelantado y sin aguardar a que te lo envíen horas después. El vídeo es el broche final de <a href="/viaje-del-diente/">el viaje del diente</a>, el recorrido completo de la experiencia.</p>
     </div>
   </div>
 </section>
