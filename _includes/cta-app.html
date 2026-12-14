@@ -10,6 +10,8 @@ Uso: {% include cta-app.html lang="es" medio="web-contenido" campana="editable" 
   estilo   «noche»: la tarjeta blanca de la familia noche (cuerpo en papel, feature/web-papel). Sin él, la banda de papel de la home.
   ancho    Solo con estilo="noche": max-width del H2 en ch (por defecto 16).
   id       id del contenedor de las insignias (p. ej. «descargar», al que apuntan enlaces de la página).
+  qr       «si»: añade el QR a /app/ bajo las insignias (_includes/qr-app.html; solo se ve en ordenador y
+           necesita _includes/producto.html en el head). Lo llevan fotomontaje, certificado y diploma (14-dic-2026).
 Los enlaces los vuelve a fijar /js/enlaces-app.js (data-enlace). No escribir comillas dobles dentro de los textos.
 {%- endcomment -%}
 {%- assign latam = false -%}{%- if include.lang == "es-419" -%}{%- assign latam = true -%}{%- endif -%}
@@ -33,6 +35,8 @@ Los enlaces los vuelve a fijar /js/enlaces-app.js (data-enlace). No escribir com
       <p style="max-width:560px;margin:0 auto 1.4em;color:var(--ink-soft)">{{ lead }}</p>
       <a class="cta" href="{{ play }}" data-enlace="playstore" target="_blank" rel="noopener" style="text-decoration:none">&#10024; Abrir la app ahora</a>
 {{ insignias }}
+{%- if include.qr %}
+{% include qr-app.html lang=include.lang %}{% endif %}
     </div>
   </section>
 {%- else %}
@@ -46,6 +50,8 @@ Los enlaces los vuelve a fijar /js/enlaces-app.js (data-enlace). No escribir com
         <a class="btn-gold" href="{{ play }}" data-enlace="playstore" target="_blank" rel="noopener" style="min-width:240px;text-align:center;text-decoration:none">&#10024; Abrir la app ahora</a>
       </div>
 {{ insignias }}
+{%- if include.qr %}
+{% include qr-app.html lang=include.lang %}{% endif %}
     </div>
   </div>
 </section>

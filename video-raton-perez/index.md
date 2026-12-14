@@ -1,14 +1,16 @@
 # El vídeo del Ratoncito Pérez desde su Oficina Mágica
 
-Un vídeo desde su Oficina que prepara la visita de esta noche, creado en tu móvil en un minuto.
+A la mañana siguiente, el Ratoncito le enseña desde su Oficina que su diente ya ha llegado. Lo creas en tu móvil en un minuto.
+
+¿Estás en el ordenador? Escanéalo con el móvil para descargar la app.
 
 4,99 € pago único · Sin esperas · Hecho en España
 
-Para conseguir un vídeo del Ratoncito Pérez con el nombre de tu hijo no hay que encargarlo ni esperar: la app Don Bigotes (Google Play y App Store) lo crea en tu móvil en un minuto. El Ratoncito, desde su Oficina, prepara la visita de esta noche y dice su nombre si está entre los más de 200 grabados; si no, dice «Ya sé quién eres». El nombre no sale del móvil. No recopilamos datos personales: solo estadísticas de uso anónimas, sin cuenta ni identificadores.
+Para conseguir un vídeo del Ratoncito Pérez con el nombre de tu hijo no hay que encargarlo ni esperar: la app Don Bigotes (Google Play y App Store) lo crea en tu móvil en un minuto. En el vídeo, que se le enseña a la mañana siguiente, el Ratoncito muestra desde su Oficina que el diente ya ha llegado y dice su nombre si está entre los 386 grabados; si no, dice «Ya sé quién eres». El nombre no sale del móvil. No recopilamos datos personales: solo estadísticas de uso anónimas, sin cuenta ni identificadores.
 
 ## La Oficina del Ratoncito, en vídeo y al instante
 
-La noche en que se cae un diente no admite esperas. Con Don Bigotes creas el vídeo del Ratoncito Pérez en el momento, directamente desde tu móvil: escribes el nombre de tu peque y el Ratoncito, desde su Oficina, prepara la visita de esta noche y lo nombra. Listo para enseñárselo por la mañana. Sin rellenar formularios, sin pagar por adelantado y sin aguardar a que te lo envíen horas después. El vídeo es el broche final de [el viaje del diente](https://donbigotes.app/viaje-del-diente/), el recorrido completo de la experiencia.
+La noche en que se cae un diente no admite esperas. Con Don Bigotes creas el vídeo del Ratoncito Pérez en el momento, directamente desde tu móvil: escribes el nombre de tu peque y el Ratoncito, desde su Oficina, enseña que su diente ya ha llegado y lo nombra. Listo para enseñárselo por la mañana. Sin rellenar formularios, sin pagar por adelantado y sin aguardar a que te lo envíen horas después. El vídeo es el broche final de [el viaje del diente](https://donbigotes.app/viaje-del-diente/), el recorrido completo de la experiencia.
 
 ## En tres pasos
 
@@ -66,7 +68,7 @@ No. Don Bigotes es una app independiente inspirada en la tradición popular del 
 
 Voz, foto y Diploma de Valentía personalizados. El Pack Mágico completo, 4,99 € en un único pago.
 
-Última actualización: 6 de noviembre de 2026
+Última actualización: 14 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

@@ -24,7 +24,7 @@ Crea la foto imposible: el Ratoncito Pérez sorprendido en plena visita, junto a
 
 ### El vídeo desde la Oficina del Ratoncito
 
-Un vídeo personalizado en el que el Ratoncito prepara la visita a tu casa desde su Oficina. Para ver en familia antes de dormir.
+Un vídeo personalizado para la mañana siguiente: desde su Oficina, el Ratoncito le enseña que su diente ya ha llegado.
 
 ### El Diploma de Valentía
 
@@ -110,7 +110,7 @@ No. Don Bigotes es una app independiente inspirada en la tradición popular del 
 
 Voz, foto y Diploma de Valentía personalizados. El Pack Mágico completo, 4,99 € en un único pago.
 
-Última actualización: 6 de noviembre de 2026
+Última actualización: 14 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

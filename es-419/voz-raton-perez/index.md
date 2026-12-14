@@ -4,9 +4,11 @@
 
 Una nota de voz que dice su nombre, creada en segundos en tu celular. La escuchas antes de pagar.
 
+¿Estás en la computadora? Escanéalo con el celular para descargar la app.
+
 Un solo pago · Al instante · Sin suscripciones
 
-Para tener una nota de voz del Ratón Pérez (el Ratón de los Dientes) que diga el nombre de tu hijo o hija se usa la app Don Bigotes, en Google Play y App Store. La crea en segundos con voz grabada de más de 200 nombres, se escucha sin conexión y el nombre nunca sale del celular. Si el suyo no está, el Ratón lo llama «cariño», y lo escuchas antes de pagar. No recopilamos datos personales: solo estadísticas de uso anónimas, sin cuenta ni identificadores.
+Para tener una nota de voz del Ratón Pérez (el Ratón de los Dientes) que diga el nombre de tu hijo o hija se usa la app Don Bigotes, en Google Play y App Store. La crea en segundos con voz grabada de 386 nombres, se escucha sin conexión y el nombre nunca sale del celular. Si el suyo no está, el Ratón lo llama «cariño», y lo escuchas antes de pagar. No recopilamos datos personales: solo estadísticas de uso anónimas, sin cuenta ni identificadores.
 
 ## La voz del Ratón Pérez, hablándole solo a tu hijo o hija
 
@@ -30,7 +32,7 @@ Dale play en el momento mágico y mira su cara.
 
 ### Lo llama por su nombre
 
-Más de 200 nombres grabados; si el suyo no está, lo llama «cariño». Nunca una grabación genérica.
+386 nombres grabados; si el suyo no está, lo llama «cariño». Nunca una grabación genérica.
 
 ### Al instante
 
@@ -44,7 +46,7 @@ La carta y el diario de dientes son gratis. El Pack Mágico completo es un solo 
 
 **¿El mensaje dice el nombre de mi hijo o hija?**
 
-Sí, si está entre los más de 200 nombres grabados; si no, el Ratón lo llama «cariño». Lo escuchas antes de pagar.
+Sí, si está entre los 386 nombres grabados; si no, el Ratón lo llama «cariño». Lo escuchas antes de pagar.
 
 **¿En el audio dice «Ratón Pérez» o «Ratoncito Pérez»?**
 
@@ -72,7 +74,7 @@ No. Don Bigotes es una app independiente inspirada en la tradición popular del 
 
 Voz, foto, video y Diploma de Valentía con su nombre. El Pack Mágico completo, en un solo pago.
 
-Última actualización: 6 de noviembre de 2026
+Última actualización: 14 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

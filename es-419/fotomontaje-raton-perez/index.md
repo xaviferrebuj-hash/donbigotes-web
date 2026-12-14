@@ -12,6 +12,8 @@ Sí, se puede tener una foto del Ratón Pérez en tu propia sala. Don Bigotes (G
 
 Voz, foto del «¡Pillado!» y Diploma de Valentía personalizados. El Pack Mágico completo se paga una sola vez, al precio local de la tienda.
 
+¿Estás en la computadora? Escanéalo con el celular para descargar la app.
+
 ## Tres pasos, un minuto
 
 ### Toma la foto de la sala
@@ -68,7 +70,7 @@ La app se descarga gratis y el fotomontaje «¡Pillado!» forma parte del Pack M
 
 ¿Tu hijo te pregunta si el Ratón Pérez existe? [Qué contestarle según su edad](https://donbigotes.app/es-419/el-ratoncito-perez-existe/).
 
-Última actualización: 6 de octubre de 2026
+Última actualización: 14 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

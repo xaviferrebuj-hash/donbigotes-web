@@ -10,6 +10,8 @@ Sí, se puede tener una foto del Ratoncito Pérez en tu propio salón. Don Bigot
 
 Voz, foto del «¡Pillado!» y Diploma de Valentía personalizados. El Pack Mágico completo, 4,99 € en un único pago.
 
+¿Estás en el ordenador? Escanéalo con el móvil para descargar la app.
+
 ## Tres pasos, un minuto
 
 ### Haz la foto del salón
@@ -66,7 +68,7 @@ La app se descarga gratis y el fotomontaje «¡Pillado!» forma parte del Pack M
 
 ¿Tu hijo te pregunta si el Ratoncito Pérez existe? [Qué contestarle según su edad](https://donbigotes.app/el-ratoncito-perez-existe/).
 
-Última actualización: 6 de octubre de 2026
+Última actualización: 14 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

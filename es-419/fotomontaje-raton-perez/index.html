@@ -50,7 +50,7 @@
 {"@type":"WebSite","name":"Don Bigotes","url":"https://donbigotes.app/","inLanguage":"es-419"},
 {"@type":"Organization","name":"Don Bigotes","url":"https://donbigotes.app/","logo":"https://donbigotes.app/og.png","sameAs":["https://www.youtube.com/@DonBigotesapp","https://es.pinterest.com/donbigotesapp/","https://www.instagram.com/donbigotesapp"]},
 {"@type":"SoftwareApplication","name":"Don Bigotes","applicationCategory":"LifestyleApplication","operatingSystem":"Android, iOS","installUrl":"https://play.google.com/store/apps/details?id=es.donbigotes.app&hl=es_419","downloadUrl":["https://play.google.com/store/apps/details?id=es.donbigotes.app&hl=es_419","https://apps.apple.com/app/id6798414411"],"inLanguage":"es-419","description":"Aplicación para crear la carta del Ratón Pérez personalizada con el nombre de tu hijo o hija para la noche del diente. Incluye una carta gratuita en PDF y un Pack Mágico opcional con nota de voz, fotomontaje y diploma de valentía.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","name":"Don Bigotes"}}
-,{"@type":"WebPage","url":"https://donbigotes.app/es-419/fotomontaje-raton-perez/","dateModified":"2026-10-06","inLanguage":"es-419"}
+,{"@type":"WebPage","url":"https://donbigotes.app/es-419/fotomontaje-raton-perez/","dateModified":"2026-12-14","inLanguage":"es-419"}
 ]}
 </script>
 <script type="application/ld+json">
@@ -112,7 +112,7 @@
   .foto-escena{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/3;background:#0f1832}
   .foto-escena img{width:100%;height:100%;object-fit:cover}
   .foto-pie{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:'Fraunces',serif;font-size:.86rem;color:#8a7233;letter-spacing:.04em}
-  .flash{position:absolute;top:10px;left:12px;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#f6efe0;background:rgba(0,0,0,.4);border-radius:999px;padding:4px 9px;font-weight:800}
+  .flash{position:absolute;top:10px;right:12px;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#f6efe0;background:rgba(0,0,0,.4);border-radius:999px;padding:4px 9px;font-weight:800}
 
   /* secciones */
   section{padding:54px 0}
@@ -181,6 +181,7 @@
 <!-- Plausible Analytics (sin cookies) + soporte de eventos personalizados -->
 <script defer data-domain="donbigotes.app" src="https://plausible.io/js/script.js"></script>
 <script>window.plausible = window.plausible || function () { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+{% include producto.html %}
 </head>
 <body class="papel">
 
@@ -208,7 +209,7 @@
       <div class="foto-marco">
         <div class="foto-escena">
           <span class="flash">03:12 h</span>
-          <img src="/pillado-web.webp" width="800" height="600" alt="Fotomontaje del Ratón Pérez sorprendido junto a una niña dormida" loading="eager">
+          <img src="/pillado-web-v2.webp" width="800" height="600" alt="Fotomontaje del Ratón Pérez sorprendido de puntillas sobre la cama de una habitación infantil" loading="eager">
         </div>
         <div class="foto-pie">¡Pillado en plena visita!</div>
       </div>
@@ -225,7 +226,7 @@
   </section>
 
   <!-- CTA hacia la app (enlaces centralizados en /js/enlaces-app.js) -->
-  {% include cta-app.html lang="es-419" medio="web-producto" campana="fotomontaje-raton-perez-latam" ct="web-producto" estilo="noche" ancho="18" titulo="Haz el fotomontaje en la app Don Bigotes" lead="Voz, foto del &laquo;&iexcl;Pillado!&raquo; y Diploma de Valent&iacute;a personalizados. El Pack M&aacute;gico completo se paga una sola vez, al precio local de la tienda." %}
+  {% include cta-app.html lang="es-419" medio="web-producto" campana="fotomontaje-raton-perez-latam" ct="web-producto" estilo="noche" ancho="18" titulo="Haz el fotomontaje en la app Don Bigotes" lead="Voz, foto del &laquo;&iexcl;Pillado!&raquo; y Diploma de Valent&iacute;a personalizados. El Pack M&aacute;gico completo se paga una sola vez, al precio local de la tienda." qr="si" %}
 
   <!-- CÓMO SE HACE -->
   <section>
@@ -315,7 +316,7 @@
 
 </main>
 
-<p class="fecha-actualizacion">Última actualización: 6 de octubre de 2026</p>
+<p class="fecha-actualizacion">Última actualización: 14 de diciembre de 2026</p>
 {% include pie.html lang="es-419" %}
 </div>
 

@@ -84,6 +84,8 @@ Sí, está pensado para imprimirse en A4 (o carta) o mostrarse directamente en e
 
 Voz, foto y Diploma de Valentía personalizados. El Pack Mágico completo, en un único pago.
 
+¿Estás en la computadora? Escanéalo con el celular para descargar la app.
+
 Última actualización: 6 de noviembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.

@@ -1,0 +1,7 @@
+{%- comment -%}
+QR a https://donbigotes.app/app/ (que manda a la tienda según el móvil). SVG estático del repo,
+/assets/img/qr-app.svg: sin librerías ni servicios externos. Solo se ve en ordenador (clase so-otros,
+_includes/producto.html); en el móvil no se descarga (loading=lazy y oculto).
+Uso: {% include qr-app.html lang="es" %} o lang="es-419".
+{%- endcomment -%}
+<div class="qr-app"><img src="/assets/img/qr-app.svg" width="96" height="96" loading="lazy" alt="Código QR para descargar la app Don Bigotes"><p>{% if include.lang == "es-419" %}¿Estás en la computadora? Escanéalo con el celular para descargar la app.{% else %}¿Estás en el ordenador? Escanéalo con el móvil para descargar la app.{% endif %}</p></div>

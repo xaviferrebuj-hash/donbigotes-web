@@ -24,7 +24,7 @@ Crea la foto imposible: el Ratón Pérez sorprendido en plena visita, junto a tu
 
 ### El video desde la Oficina del Ratón Pérez
 
-Un video personalizado en el que el Ratón Pérez prepara la visita a tu casa desde su Oficina. Para ver en familia antes de dormir.
+Un video personalizado para la mañana siguiente: desde su Oficina, el Ratón Pérez le muestra que su diente ya llegó.
 
 ### El Diploma de Valentía
 
@@ -112,7 +112,7 @@ No. Don Bigotes es una app independiente inspirada en la tradición popular del 
 
 Voz, foto y Diploma de Valentía personalizados. El Pack Mágico completo se paga una sola vez, al precio local de la tienda.
 
-Última actualización: 6 de noviembre de 2026
+Última actualización: 14 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

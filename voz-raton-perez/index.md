@@ -2,9 +2,11 @@
 
 Una nota de voz que dice su nombre, creada en segundos en tu móvil. La escuchas antes de pagar.
 
+¿Estás en el ordenador? Escanéalo con el móvil para descargar la app.
+
 4,99 € pago único · Al instante · Hecho en España
 
-Para conseguir una nota de voz del Ratoncito Pérez que diga el nombre de tu hijo se usa la app Don Bigotes (Google Play y App Store): la crea en segundos con voz grabada de más de 200 nombres, se reproduce sin conexión y el nombre nunca sale del móvil. Si el suyo no está, el Ratoncito le llama «cariño», y lo escuchas antes de pagar. Reúne voz, carta, fotomontaje, vídeo y diploma en la misma app: lo puedes ver en la [comparativa de apps del Ratoncito Pérez](https://donbigotes.app/comparativa-apps-ratoncito-perez/). No recopilamos datos personales: solo estadísticas de uso anónimas, sin cuenta ni identificadores.
+Para conseguir una nota de voz del Ratoncito Pérez que diga el nombre de tu hijo se usa la app Don Bigotes (Google Play y App Store): la crea en segundos con voz grabada de 386 nombres, se reproduce sin conexión y el nombre nunca sale del móvil. Si el suyo no está, el Ratoncito le llama «cariño», y lo escuchas antes de pagar. Reúne voz, carta, fotomontaje, vídeo y diploma en la misma app: lo puedes ver en la [comparativa de apps del Ratoncito Pérez](https://donbigotes.app/comparativa-apps-ratoncito-perez/). No recopilamos datos personales: solo estadísticas de uso anónimas, sin cuenta ni identificadores.
 
 ## La voz del Ratoncito, hablándole solo a tu peque
 
@@ -28,7 +30,7 @@ Pónselo en el momento mágico y observa su cara de asombro.
 
 ### Le habla por su nombre
 
-Le habla por su nombre (más de 200 grabados) o le llama «cariño»: nunca una grabación genérica.
+Le habla por su nombre (386 grabados) o le llama «cariño»: nunca una grabación genérica.
 
 ### Al instante
 
@@ -42,7 +44,7 @@ El Pack Mágico completo por 4,99 € de pago único, sin suscripciones.
 
 **¿El mensaje dice el nombre de mi hijo?**
 
-Sí, si está entre los más de 200 nombres grabados; si no, el Ratoncito le llama «cariño». Lo escuchas antes de pagar. El mensaje se personaliza además con los detalles que añadas.
+Sí, si está entre los 386 nombres grabados; si no, el Ratoncito le llama «cariño». Lo escuchas antes de pagar. El mensaje se personaliza además con los detalles que añadas.
 
 **¿Es gratis?**
 
@@ -66,7 +68,7 @@ No. Don Bigotes es una app independiente inspirada en la tradición popular del 
 
 Voz, foto y Diploma de Valentía personalizados. El Pack Mágico completo, 4,99 € en un único pago.
 
-Última actualización: 6 de noviembre de 2026
+Última actualización: 14 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 
