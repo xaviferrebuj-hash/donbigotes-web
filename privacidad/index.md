@@ -1,6 +1,6 @@
 # Política de Privacidad
 
-Última actualización: 7 de diciembre de 2026
+Última actualización: 15 de diciembre de 2026
 
 En corto: esta política cubre dos cosas distintas.
 
@@ -46,7 +46,7 @@ La app no solicita micrófono, ubicación ni acceso a tus contactos.
 
 ## 6.Compras
 
-El Pack Mágico se compra a través de Google Play (Android) o de la App Store de Apple (iPhone). El pago lo procesa la tienda correspondiente; Don Bigotes no recibe ni guarda datos de pago. Al abrirse, la app pregunta a la tienda qué has comprado con tu cuenta para recuperarlo si reinstalas o cambias de móvil; esa consulta se queda entre tu móvil y la tienda. Ese tratamiento se rige por la política de privacidad de Google o de Apple, según la tienda.
+El Pack Mágico se compra a través de Google Play (Android) o de la App Store de Apple (iPhone). El pago lo procesa la tienda correspondiente; Don Bigotes no recibe ni guarda datos de pago. Al abrirse, la app pregunta a la tienda qué has comprado con tu cuenta para recuperarlo si reinstalas o cambias de móvil; esa consulta se queda entre tu móvil y la tienda. Ese tratamiento se rige por la política de privacidad de Google o de Apple, según la tienda. Para enseñarte las formas de pago de tu país, la app pregunta a la tienda en qué país está tu cuenta; ese dato solo se usa en la pantalla y no se guarda ni se envía.
 
 ## 7.Conexiones externas
 
@@ -54,7 +54,7 @@ La app se conecta a internet en tres casos, y en ninguno viaja un dato personal 
 
 - Configuración: para comprobar si está activo el modo de lanzamiento, lee un archivo alojado en GitHub Pages. Únicamente lee una fecha; no envía nada.
 
-- Estadísticas de uso anónimas: envía treinta y dos eventos sin identificadores, descritos en el punto 9.
+- Estadísticas de uso anónimas: envía treinta y seis eventos sin identificadores, descritos en el punto 9.
 
 - Algunas voces y sonidos opcionales se descargan la primera vez que abres la función que los usa, desde el mismo servidor que aloja esta página (GitHub Pages). La app solo pide el fichero: no envía ningún dato tuyo ni de tu hijo, ni identificadores del dispositivo. Como en cualquier conexión a internet, el servidor ve la dirección IP; nosotros no la recibimos ni la guardamos.
 
@@ -68,7 +68,7 @@ Esto se refiere únicamente a la aplicación móvil. La web donbigotes.app sí u
 
 ## 9.Estadísticas de uso anónimas
 
-Para mejorar la app usamos Plausible Analytics, un servicio de analítica europeo centrado en la privacidad. Registramos únicamente treinta y dos eventos de uso anónimos, y ninguno más:
+Para mejorar la app usamos Plausible Analytics, un servicio de analítica europeo centrado en la privacidad. Registramos únicamente treinta y seis eventos de uso anónimos, y ninguno más:
 
 - open: que la app se ha abierto.
 
@@ -99,6 +99,8 @@ Para mejorar la app usamos Plausible Analytics, un servicio de analítica europe
 - compra_recuperada: que, al pulsar comprar, la tienda ha indicado que esa compra ya estaba hecha y la app la ha recuperado.
 
 - compra_sin_respuesta: que la tienda no ha llegado a responder a un intento de compra (por ejemplo, porque la app se cerró con la ventana de pago abierta).
+
+- freno_caro, freno_sin_pago, freno_solo_precio y freno_pensarlo: que, después de cerrar la ventana de pago de la tienda sin comprar, se ha contestado a la pregunta «¿Qué te frenó?», y cuál de las cuatro respuestas se ha elegido («Me parece caro», «No tengo cómo pagar», «Solo quería ver el precio» o «Prefiero pensarlo»). Si se cierra la pregunta sin contestar, no se envía nada. Para hacer la pregunta una sola vez por diente, la app guarda una marca en el propio dispositivo que nunca se envía.
 
 - muro_cuento: que se ha visto la pantalla del cuento.
 
