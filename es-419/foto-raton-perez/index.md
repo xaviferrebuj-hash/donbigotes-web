@@ -4,6 +4,8 @@
 
 El Ratón Pérez «pillado» en plena visita, junto a tu hijo dormido. El montaje se hace en tu celular.
 
+¿Estás en la computadora? Escanéalo con el celular para descargar la app.
+
 Pago único · Tus fotos no salen de tu celular · Hecha en España
 
 Para hacer una foto del Ratón Pérez en tu casa, junto a tu hijo dormido, se usa la app Don Bigotes (Google Play y App Store): eliges una foto de la habitación, colocas al Ratón Pérez «pillado» en plena visita y la guardas, en un momento. El montaje se hace dentro de tu celular; la foto de tu hijo no se sube a ningún servidor.
@@ -66,7 +68,7 @@ No. Don Bigotes es una app independiente inspirada en la tradición popular del 
 
 Voz, foto y Diploma de Valentía personalizados. El Pack Mágico completo se paga una sola vez, al precio local de la tienda.
 
-Última actualización: 6 de noviembre de 2026
+Última actualización: 14 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

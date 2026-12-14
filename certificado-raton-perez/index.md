@@ -84,6 +84,8 @@ Sí, está pensado para imprimirse en A4 o mostrarse directamente en el móvil.
 
 Voz, foto y Diploma de Valentía personalizados. El Pack Mágico completo, 4,99 € en un único pago.
 
+¿Estás en el ordenador? Escanéalo con el móvil para descargar la app.
+
 Última actualización: 6 de noviembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.

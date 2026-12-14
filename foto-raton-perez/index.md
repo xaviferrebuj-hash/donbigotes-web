@@ -2,6 +2,8 @@
 
 El Ratoncito «pillado» en plena visita, junto a tu hijo dormido. El montaje se hace en tu móvil.
 
+¿Estás en el ordenador? Escanéalo con el móvil para descargar la app.
+
 4,99 € pago único · Tus fotos no salen de tu móvil · Hecha en España
 
 Para hacer una foto del Ratoncito Pérez en tu casa, junto a tu hijo dormido, se usa la app Don Bigotes (Google Play y App Store): eliges una foto de la habitación, colocas al Ratoncito «pillado» en plena visita y la guardas, en un momento. El montaje se hace dentro de tu móvil; la foto de tu hijo no se sube a ningún servidor.
@@ -64,7 +66,7 @@ No. Don Bigotes es una app independiente inspirada en la tradición popular del 
 
 Voz, foto y Diploma de Valentía personalizados. El Pack Mágico completo, 4,99 € en un único pago.
 
-Última actualización: 6 de noviembre de 2026
+Última actualización: 14 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

@@ -12,6 +12,8 @@ Sí, se puede tener una foto del Ratón Pérez en tu propia sala. Don Bigotes (G
 
 Voz, foto del «¡Pillado!» y Diploma de Valentía personalizados. El Pack Mágico completo se paga una sola vez, al precio local de la tienda.
 
+¿Estás en la computadora? Escanéalo con el celular para descargar la app.
+
 ## Tres pasos, un minuto
 
 ### Toma la foto de la sala

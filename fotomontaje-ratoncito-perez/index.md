@@ -10,6 +10,8 @@ Sí, se puede tener una foto del Ratoncito Pérez en tu propio salón. Don Bigot
 
 Voz, foto del «¡Pillado!» y Diploma de Valentía personalizados. El Pack Mágico completo, 4,99 € en un único pago.
 
+¿Estás en el ordenador? Escanéalo con el móvil para descargar la app.
+
 ## Tres pasos, un minuto
 
 ### Haz la foto del salón
