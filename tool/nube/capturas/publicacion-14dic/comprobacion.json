@@ -1,0 +1,84 @@
+{
+  "video": {
+    "estado": 200,
+    "poster": {
+      "poster": "/assets/img/video/oficina-v3b-poster.webp",
+      "w": 540,
+      "h": 960,
+      "src": "/assets/video/oficina-v3b-martina.mp4",
+      "preload": "none",
+      "autoplay": false
+    },
+    "texto_ya_ha_llegado": true,
+    "errores": []
+  },
+  "voz": {
+    "estado": 200,
+    "audio": {
+      "estado_texto": "La nota completa con el nombre «Martina» · 42 s",
+      "audios": [
+        {
+          "t": 5.782848,
+          "d": 41.778667,
+          "paused": false,
+          "src": "blob:https://donbigotes.app/68fdc6da-c09"
+        }
+      ]
+    },
+    "audioResp": [
+      [
+        200,
+        "/assets/audio/voz/base-a.mp3"
+      ],
+      [
+        200,
+        "/assets/audio/voz/base-b.mp3"
+      ],
+      [
+        200,
+        "/assets/audio/voz/g/05.json"
+      ],
+      [
+        200,
+        "/assets/audio/voz/base-c.mp3"
+      ],
+      [
+        200,
+        "/assets/audio/voz/g/05.mp3"
+      ]
+    ],
+    "errores": []
+  },
+  "/foto-raton-perez/": {
+    "estado": 200,
+    "imgs": [
+      {
+        "src": "/pillado-web-v2.webp",
+        "w": 800,
+        "h": 600,
+        "alt": "Ejemplo de «¡Pillado!»: el Ratoncito Pérez sorprendido en plena visita, de puntillas sobre la cama de una habitación infantil"
+      }
+    ],
+    "errores": []
+  },
+  "/es-419/foto-raton-perez/": {
+    "estado": 200,
+    "imgs": [
+      {
+        "src": "/pillado-web-v2.webp",
+        "w": 800,
+        "h": 600,
+        "alt": "Ejemplo de «¡Pillado!»: el Ratón Pérez sorprendido en plena visita, de puntillas sobre la cama de una habitación infantil"
+      }
+    ],
+    "errores": []
+  },
+  "app": {
+    "estado": 200,
+    "txt": "Un vídeo personalizado para la mañana siguiente: desde su Oficina, el Ratoncito le enseña que su diente ya ha llegado.",
+    "errores": []
+  },
+  "hosts_bloqueados": [
+    "plausible.io"
+  ]
+}
