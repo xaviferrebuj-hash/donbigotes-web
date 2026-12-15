@@ -111,7 +111,7 @@
   <div class="wrap">
     {% include cabecera.html lang="es" %}
     <h1>Política de Privacidad</h1>
-    <p>Última actualización: 7 de diciembre de 2026</p>
+    <p>Última actualización: 15 de diciembre de 2026</p>
   </div>
 </header>
 
@@ -155,13 +155,13 @@
   <p>La app no solicita micrófono, ubicación ni acceso a tus contactos.</p>
 
   <h2><span class="n">6.</span>Compras</h2>
-  <p>El Pack Mágico se compra a través de Google Play (Android) o de la App Store de Apple (iPhone). El pago lo procesa la tienda correspondiente; Don Bigotes no recibe ni guarda datos de pago. Al abrirse, la app pregunta a la tienda qué has comprado con tu cuenta para recuperarlo si reinstalas o cambias de móvil; esa consulta se queda entre tu móvil y la tienda. Ese tratamiento se rige por la política de privacidad de Google o de Apple, según la tienda.</p>
+  <p>El Pack Mágico se compra a través de Google Play (Android) o de la App Store de Apple (iPhone). El pago lo procesa la tienda correspondiente; Don Bigotes no recibe ni guarda datos de pago. Al abrirse, la app pregunta a la tienda qué has comprado con tu cuenta para recuperarlo si reinstalas o cambias de móvil; esa consulta se queda entre tu móvil y la tienda. Ese tratamiento se rige por la política de privacidad de Google o de Apple, según la tienda. Para enseñarte las formas de pago de tu país, la app pregunta a la tienda en qué país está tu cuenta; ese dato solo se usa en la pantalla y no se guarda ni se envía.</p>
 
   <h2><span class="n">7.</span>Conexiones externas</h2>
   <p>La app se conecta a internet en tres casos, y en ninguno viaja un dato personal tuyo ni un dato que identifique al menor (del menor solo llega, anónima y sin identificadores, la franja de edad de la plantilla de carta; punto 9):</p>
   <ul>
     <li><strong>Configuración:</strong> para comprobar si está activo el modo de lanzamiento, lee un archivo alojado en GitHub Pages. Únicamente <strong>lee</strong> una fecha; no envía nada.</li>
-    <li><strong>Estadísticas de uso anónimas:</strong> envía treinta y dos eventos sin identificadores, descritos en el punto 9.</li>
+    <li><strong>Estadísticas de uso anónimas:</strong> envía treinta y seis eventos sin identificadores, descritos en el punto 9.</li>
     <li>Algunas voces y sonidos opcionales se descargan la primera vez que abres la función que los usa, desde el mismo servidor que aloja esta página (GitHub Pages). La app solo pide el fichero: no envía ningún dato tuyo ni de tu hijo, ni identificadores del dispositivo. Como en cualquier conexión a internet, el servidor ve la dirección IP; nosotros no la recibimos ni la guardamos.</li>
   </ul>
 
@@ -171,7 +171,7 @@
   <p>Esto se refiere únicamente a la aplicación móvil. <strong>La web donbigotes.app sí utiliza servicios de terceros</strong>, y los detallamos uno a uno en la Parte B.</p>
 
   <h2><span class="n">9.</span>Estadísticas de uso anónimas</h2>
-  <p>Para mejorar la app usamos Plausible Analytics, un servicio de analítica europeo centrado en la privacidad. Registramos únicamente treinta y dos eventos de uso anónimos, y ninguno más:</p>
+  <p>Para mejorar la app usamos Plausible Analytics, un servicio de analítica europeo centrado en la privacidad. Registramos únicamente treinta y seis eventos de uso anónimos, y ninguno más:</p>
   <ul>
     <li><code>open</code>: que la app se ha abierto.</li>
     <li><code>first_free_action</code>: que en ese móvil se ha elegido por primera vez la carta gratis. Se envía una sola vez; para recordarlo, la app guarda una marca en el propio dispositivo que nunca se envía.</li>
@@ -188,6 +188,7 @@
     <li><code>compra_cancelada</code>: que se ha cerrado la ventana de pago de la tienda sin comprar.</li>
     <li><code>compra_recuperada</code>: que, al pulsar comprar, la tienda ha indicado que esa compra ya estaba hecha y la app la ha recuperado.</li>
     <li><code>compra_sin_respuesta</code>: que la tienda no ha llegado a responder a un intento de compra (por ejemplo, porque la app se cerró con la ventana de pago abierta).</li>
+    <li><code>freno_caro</code>, <code>freno_sin_pago</code>, <code>freno_solo_precio</code> y <code>freno_pensarlo</code>: que, después de cerrar la ventana de pago de la tienda sin comprar, se ha contestado a la pregunta «¿Qué te frenó?», y cuál de las cuatro respuestas se ha elegido («Me parece caro», «No tengo cómo pagar», «Solo quería ver el precio» o «Prefiero pensarlo»). Si se cierra la pregunta sin contestar, no se envía nada. Para hacer la pregunta una sola vez por diente, la app guarda una marca en el propio dispositivo que nunca se envía.</li>
     <li><code>muro_cuento</code>: que se ha visto la pantalla del cuento.</li>
     <li><code>clasico_play</code>: que ha empezado a sonar uno de los cuentos clásicos (como mucho, una vez por cuento cada vez que se abre la app). No indica cuál.</li>
     <li><code>cepillado_inicio</code>: que ha empezado a sonar la canción del cepillado de dientes (una vez por cepillado). No indica quién se cepilla ni cuántos niños.</li>
