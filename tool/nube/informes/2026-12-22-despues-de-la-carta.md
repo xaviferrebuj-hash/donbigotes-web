@@ -152,7 +152,7 @@ No hay monedas ni dinero del Ratón. «Guarda la carta para el siguiente» es tu
 
 ## Qué falta para publicar
 
-1. **Tu OK de merge a main, con fecha.** Al publicar, en producción:
+1. **Tu OK de merge a main, con fecha.** Mientras trabajaba, main avanzó a `8b4149c` con la publicación de `/c/`. No hay ningún fichero en común con esta rama, así que el merge no debería dar conflictos. No he fusionado nada. Al publicar, en producción:
    - en el ordenador, crear una carta y escanear el QR con el móvil;
    - en el móvil, comprobar que sale tu tienda.
 2. **Confirmar «guarda la carta para el siguiente»** contra lo que hace la app.
