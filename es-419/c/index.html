@@ -1,17 +1,157 @@
+---
+---
 <!DOCTYPE html>
 <html lang="es-419">
 <head>
-<meta charset="utf-8">
-<script>
-// App 0.11.1+: cada pieza trae su UTM; si trae utm_campaign se conserva la query tal cual.
-location.replace(/[?&]utm_campaign=[^&]/.test(location.search) ? "/es-419/" + location.search : "/es-419/?utm_source=app&utm_medium=share&utm_campaign=carta-419");
-</script>
-<noscript><meta http-equiv="refresh" content="0; url=/es-419/?utm_source=app&amp;utm_medium=share&amp;utm_campaign=carta-419"></noscript>
-<link rel="canonical" href="https://donbigotes.app/es-419/">
-<meta name="robots" content="noindex">
-<title>Don Bigotes</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0B1437">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/Fraunces-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Aterrizaje de lo que se comparte desde la app (carta, ¡Pillado!, diploma, vídeo, proclama, invitación;
+     textos en la app: lib/compartir/textos_compartir.dart). Hasta el 21-dic-2026 era una redirección a la
+     portada. noindex y fuera del sitemap: no compite con la portada ni con /carta-para-imprimir/.
+     Sin canonical ni hreflang, como los otros aterrizajes (/carta/, /app/). -->
+<meta name="robots" content="noindex, follow">
+<meta name="apple-itunes-app" content="app-id=6798414411">
+<title>La carta del Ratón Pérez con su nombre | Don Bigotes</title>
+<meta name="description" content="La carta del Ratón Pérez con el nombre de tu hijo o hija, gratis y en un minuto, en la app Don Bigotes o aquí en la web.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_419">
+<meta property="og:title" content="La carta del Ratón Pérez con su nombre">
+<meta property="og:description" content="Gratis y en un minuto, en la app Don Bigotes o aquí en la web.">
+<meta property="og:url" content="https://donbigotes.app/es-419/c/">
+<meta property="og:image" content="https://donbigotes.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/logo-don-bigotes.jpg">
+<link rel="stylesheet" href="/assets/base.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2{font-family:'Fraunces',Georgia,serif;font-weight:700;line-height:1.1;letter-spacing:-.01em}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(18px,4vw,26px)}
+.night{position:relative;background:radial-gradient(120% 90% at 82% -10%,rgba(242,193,78,.16),transparent 55%),linear-gradient(160deg,var(--night-1) 0%,var(--night-2) 58%,var(--night-3) 135%);color:#fff;overflow:hidden}
+.sky::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.6;background-image:
+ radial-gradient(1.4px 1.4px at 12% 22%,#fff,transparent),radial-gradient(1.2px 1.2px at 26% 64%,#fff,transparent),
+ radial-gradient(1px 1px at 38% 14%,#fff,transparent),radial-gradient(1.5px 1.5px at 54% 40%,#fff,transparent),
+ radial-gradient(1px 1px at 66% 72%,#fff,transparent),radial-gradient(1.3px 1.3px at 74% 26%,#fff,transparent),
+ radial-gradient(1px 1px at 88% 56%,#fff,transparent),radial-gradient(1.2px 1.2px at 18% 84%,#fff,transparent)}
+.moon{position:absolute;top:-66px;right:-30px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle at 38% 36%,#FFF6DD,#F2C14E 60%,rgba(242,193,78,0) 72%);filter:blur(2px);opacity:.85;pointer-events:none}
+.night>.wrap{position:relative;z-index:1}
+/* Hero: en el móvil, titular, apoyo, carta, botón y enlace, todo en 360×800 sin bajar. */
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:4px 0 34px;text-align:center}
+.hero h1{font-size:clamp(1.5rem,6.6vw,3.1rem);color:#fff}
+.hero h1 em{display:block;margin-top:.3em;font-style:italic;font-weight:500;color:var(--gold-soft)}
+.sub{margin:10px auto 0;max-width:34ch;font-size:1rem;line-height:1.45;color:var(--mist)}
+.muestra-carta{position:relative;margin:2px auto 0;width:min(300px,84vw);transform:rotate(-2deg)}
+.muestra-carta .recorte{height:178px;overflow:hidden;border-radius:12px;box-shadow:0 22px 48px rgba(0,0,0,.5);-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
+.muestra-carta img{width:100%;height:auto}
+.hero-cta{display:inline-block;margin-top:4px;font-size:1.08rem;padding:15px 28px;text-decoration:none}
+.sin-instalar{display:inline-block;margin-top:12px;padding:4px 2px;font-weight:700;color:var(--gold-soft);text-decoration:underline;text-decoration-color:rgba(255,227,163,.55);text-underline-offset:3px}
+.hero .badges{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+/* En el móvil el botón dorado ya abre la tienda que toca: las insignias solo en ordenador o sin JavaScript. */
+.so-ios .hero .badges,.so-android .hero .badges{display:none}
+.puntos-banda{padding:clamp(40px,7vw,72px) 0}
+.puntos{max-width:560px;margin:0 auto;list-style:none;display:grid;gap:14px}
+.puntos li{position:relative;padding:16px 18px 16px 52px;background:#fff;border:1px solid var(--paper-2);border-radius:var(--radio-tarjeta);box-shadow:0 10px 30px rgba(58,46,34,.06);color:var(--ink-soft);line-height:1.45}
+.puntos li::before{content:"\2726";position:absolute;left:18px;top:15px;color:var(--gold-deep);font-size:1.1rem}
+.puntos b{display:block;color:var(--ink);font-size:1.04rem}
+.pack{max-width:560px;margin:18px auto 0;font-size:.95rem;line-height:1.5;color:var(--ink-soft);text-align:center}
+.final{margin-top:26px;text-align:center}
+.final .sin-instalar{color:var(--enlace);text-decoration-color:var(--gold-deep)}
+@media(min-width:921px){
+  .hero{grid-template-columns:1.05fr .95fr;gap:22px 56px;align-items:center;text-align:left;padding:28px 0 88px}
+  .hero-copy{grid-column:1;grid-row:1;align-self:end}
+  .hero-accion{grid-column:1;grid-row:2;align-self:start}
+  .hero .sub{margin-left:0}
+  .hero .badges,.hero .qr-app{justify-content:flex-start}
+  .muestra-carta{grid-column:2;grid-row:1/span 2;width:380px;transform:rotate(-3deg)}
+  .muestra-carta .recorte{height:auto;-webkit-mask-image:none;mask-image:none}
+}
+</style>
+<!-- Plausible Analytics (sin cookies) + soporte de eventos personalizados -->
+<script defer data-domain="donbigotes.app" src="https://plausible.io/js/script.js"></script>
+<script>window.plausible = window.plausible || function () { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+{% include producto.html %}
 </head>
 <body>
-<p><a href="/es-419/?utm_source=app&amp;utm_medium=share&amp;utm_campaign=carta-419">Ir a Don Bigotes</a></p>
+<div class="night sky">
+<span class="moon"></span>
+<div class="wrap">
+  {% include cabecera.html lang="es-419" %}
+  <header class="hero">
+    <div class="hero-copy">
+      <h1 id="titular"><span>Te enseñaron una carta del Ratón Pérez.</span> <em>La de tu hijo o hija, con su nombre, en un minuto.</em></h1>
+      <script>
+      /* Titular según la pieza compartida (utm_campaign). Lista cerrada: nada de la URL se escribe en la
+         página. carta, invitacion, cualquier otro valor o ninguno: el titular de arriba. */
+      (function(){
+        var T={
+          pillado:["Te enseñaron al Ratón Pérez sorprendido en casa de otra familia.","Empieza por la carta de tu hijo o hija: con su nombre, en un minuto."],
+          diploma:["Te enseñaron el Diploma de Valentía del Ratón Pérez.","Empieza por la carta de tu hijo o hija: con su nombre, en un minuto."],
+          video:["Te enseñaron un video desde la Oficina del Ratón Pérez.","Empieza por la carta de tu hijo o hija: con su nombre, en un minuto."],
+          pergamino:["Te enseñaron la Proclama de Cumpleaños del Ratón Pérez.","Y cuando se le caiga un diente, su carta: con su nombre, en un minuto."]
+        };
+        var c;try{c=new URLSearchParams(location.search).get("utm_campaign");}catch(e){}
+        if(!c||!Object.prototype.hasOwnProperty.call(T,c))return;
+        var h=document.getElementById("titular");
+        h.firstChild.textContent=T[c][0];h.lastChild.textContent=T[c][1];
+      })();
+      </script>
+      <p class="sub">Escribe su nombre y el Ratón Pérez le deja su carta. Gratis y sin registro.</p>
+    </div>
+    <figure class="muestra-carta">
+      <div class="recorte"><img src="/assets/img/carta/79/muestra-martina-419.webp" width="816" height="1210" fetchpriority="high" alt="Carta de muestra de la Oficina del Ratón Pérez que empieza «¡Hola, Martina!»"></div>
+    </figure>
+    <div class="hero-accion">
+      <a class="btn-gold hero-cta" data-enlace="tienda">&#10024; Crear su carta en la app</a><br>
+      <a class="sin-instalar" href="/es-419/#crear">o hazla ahora aquí, sin instalar nada</a>
+      <div class="badges" id="descargar">
+        <a href="https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dweb-home%26utm_campaign%3Dcompartido-419&hl=es_419" target="_blank" rel="noopener"><img src="/assets/img/google-play-badge-es.png" alt="Disponible en Google Play" style="width:186px;height:72px" width="646" height="250"></a>
+        <a href="https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-home&mt=8" data-enlace="appstore" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;height:72px"><img src="/assets/img/app-store-badge-es.svg" alt="Cons&iacute;guelo en el App Store" width="165" height="55" style="width:165px;height:55px"></a>
+      </div>
+      {% include qr-app.html lang="es-419" %}
+    </div>
+  </header>
+</div>
+</div><!-- /night -->
+
+<section class="puntos-banda">
+  <div class="wrap">
+    <ul class="puntos">
+      <li><b>Gratis y con su nombre</b>La carta no cuesta nada y saluda a tu hijo o hija por su nombre.</li>
+      <li><b>Cambia según la edad</b>Una para 3-4 años, otra para 5-6 y otra para 7 o más.</li>
+      <li><b>Lista para imprimir o enviar</b>Imprímela o guárdala en PDF; desde la app también puedes mandarla.</li>
+    </ul>
+    <p class="pack">Si quieres más, en la app está el Pack Mágico, que es opcional: voz, foto, video y diploma, en un solo pago al precio local de la tienda, sin suscripciones.</p>
+    <div class="final">
+      <a class="btn-gold hero-cta" data-enlace="tienda">&#10024; Crear su carta en la app</a><br>
+      <a class="sin-instalar" href="/es-419/#crear">o hazla ahora aquí, sin instalar nada</a>
+    </div>
+  </div>
+</section>
+
+<div class="night sky">
+  <span class="moon"></span>
+  <div class="wrap">
+    {% include pie.html lang="es-419" %}
+  </div>
+</div>
+
+<script>
+/* «Crear carta - clic», el mismo evento y el mismo patrón que el bloque «carta en un minuto» de las
+   imprimibles: la portada abre el generador con #crear y ahí no lo repite. */
+(function(){
+  var as=document.querySelectorAll('a.sin-instalar');
+  for(var i=0;i<as.length;i++)as[i].addEventListener('click',function(e){
+    var a=this;
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0){plausible('Crear carta - clic');return;}
+    e.preventDefault();var ido=false;function ir(){if(!ido){ido=true;location.href=a.href;}}
+    plausible('Crear carta - clic',{callback:ir});setTimeout(ir,800);
+  });
+})();
+</script>
+<script src="/js/enlaces-app.js"></script>
 </body>
 </html>
