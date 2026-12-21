@@ -1,0 +1,111 @@
+/* Cartas por situación (22-dic-2026): «no ha venido», «diente perdido» y «se ha tragado el diente»,
+   en España y en es-419 (seis páginas, familia papel: banda noche arriba y cuerpo sobre papel).
+   La carta lleva el aspecto de la carta «Tejados» de 7 o más (la de muestra de /c/): franja de tejados,
+   cabecera de la Oficina, sello, firma y, al pie, la rosa de los vientos y la Oficina.
+
+   ponytail: las medidas de la carta (.carta-sit) son una copia de las de .gen-paper.edad-t79 de
+   /assets/carta-gen.css, sin el mensaje en clave. No se carga carta-gen.css porque su @media print
+   esconde todo lo que no sea el #gen del generador. Techo: si cambia el diseño «Tejados» allí, aquí no
+   cambia solo. Vía de mejora: sacar la carta «Tejados» a un CSS propio que carguen las dos. */
+
+*{box-sizing:border-box}
+body{margin:0;font-family:'Nunito Sans',system-ui,-apple-system,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,p,ol,ul{margin:0}
+.wrap{max-width:980px;margin:0 auto;padding:0 clamp(18px,4vw,26px)}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+
+/* ----- Banda noche: titular, respuesta directa y nota ----- */
+.sit-hero{padding:26px 0 30px;max-width:720px}
+.sit-hero h1{font-size:clamp(1.75rem,6.4vw,2.9rem);margin-bottom:16px;text-wrap:balance}
+.sit-respuesta{font-size:1.1rem;line-height:1.55;color:var(--mist);max-width:62ch}
+.sit-nota{margin-top:16px;padding:11px 15px;border-radius:12px;background:rgba(255,227,163,.1);border:1px solid rgba(255,227,163,.38);color:var(--gold-soft);font-size:.96rem;line-height:1.45;max-width:62ch}
+.sit-ir{display:inline-block;margin-top:22px;text-decoration:none}
+
+/* ----- Cuerpo sobre papel ----- */
+.sit-main > section{padding:clamp(36px,6vw,56px) 0 0}
+.sit-main > section.wrap{padding-left:0;padding-right:0}
+.sit-main h2{font-size:var(--t-h3);margin-bottom:18px;text-align:center}
+.sit-pasos{list-style:none;counter-reset:paso;display:grid;gap:12px;padding:0;max-width:720px;margin:0 auto}
+.sit-pasos li{counter-increment:paso;position:relative;background:#fff;border:1px solid var(--paper-edge);border-radius:var(--radio-tarjeta);padding:14px 16px 14px 58px;line-height:1.5;color:var(--ink)}
+.sit-pasos li::before{content:counter(paso);position:absolute;left:16px;top:13px;width:28px;height:28px;border-radius:50%;background:var(--night-1);color:var(--gold-soft);font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:.95rem;line-height:28px;text-align:center}
+@media (min-width:760px){.sit-pasos{grid-template-columns:repeat(3,1fr);max-width:none}}
+
+/* La carta: campo del nombre, la carta y el botón de imprimir */
+.sit-carta-intro{text-align:center;color:var(--ink-soft);max-width:52ch;margin:-6px auto 18px}
+.sit-campo{max-width:520px;margin:0 auto 18px}
+.sit-campo label{display:block;font-weight:800;color:var(--ink);margin-bottom:6px}
+.sit-campo input{width:100%;font-family:inherit;font-size:1.05rem;padding:14px 16px;border-radius:12px;border:1.5px solid var(--paper-edge);background:#fff;color:var(--ink)}
+.sit-campo input::placeholder{color:var(--ink-soft)}
+.sit-campo input:focus{outline:none;border-color:var(--gold-deep);box-shadow:0 0 0 3px rgba(216,154,44,.28)}
+.sit-acciones{text-align:center;margin-top:20px}
+.sit-ia,.sit-priv{text-align:center;font-size:var(--t-peq);color:var(--ink-soft);max-width:52ch;margin:10px auto 0}
+
+/* Preguntas frecuentes (mismo patrón que /carta-para-imprimir/) */
+.faq{max-width:720px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--paper-edge);padding:18px 0}
+.faq summary{font-family:'Fraunces',Georgia,serif;font-size:1.12rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.5rem;font-weight:400;color:var(--enlace);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin-top:12px;color:var(--ink-soft)}
+
+/* Bloque de la app (estilo="noche" del include): botón dorado e insignias */
+.cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#3a2a06;font-weight:800;font-size:1.05rem;padding:15px 28px;border-radius:999px;text-decoration:none;cursor:pointer;box-shadow:0 10px 26px -10px rgba(242,193,78,.7);font-family:'Nunito Sans',sans-serif}
+.badges{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+
+/* Las otras noches */
+.sit-otras{list-style:none;padding:0;display:grid;gap:10px;max-width:720px;margin:0 auto}
+.sit-otras a{display:block;padding:14px 18px;background:#fff;border:1px solid var(--paper-edge);border-radius:var(--radio-tarjeta);color:var(--enlace);font-weight:800;text-decoration:none}
+.sit-otras a:hover{border-color:var(--gold-deep)}
+.sit-otras span{display:block;font-weight:400;color:var(--ink-soft);font-size:.92rem}
+@media (min-width:760px){.sit-otras{grid-template-columns:repeat(3,1fr)}}
+
+.fecha-actualizacion{font-size:.85rem;text-align:center;margin:clamp(40px,6vw,60px) 0 12px}
+
+/* ----- La carta (aspecto «Tejados») ----- */
+.carta-sit{
+  --borde:7px;--lado:18px;--logo:42px;--tit:1rem;--sub:.7rem;--raya-cab:12%;
+  --saludo:clamp(1.6rem,7.4vw,1.95rem);--cuerpo:clamp(1.12rem,4.9vw,1.25rem);--cierre:clamp(1.05rem,4.4vw,1.3rem);
+  --oficina:150px;--rosa:37px;--fin:10px;
+  max-width:520px;margin:0 auto;padding:var(--borde) var(--lado) var(--fin);
+  background:#FBF7EC;border:1.5px solid #B9882F;border-radius:17px;overflow:hidden;
+  color:#2B2A3A;text-align:left;box-shadow:0 18px 40px -22px rgba(58,46,34,.45)
+}
+.carta-sit img{display:block;max-width:100%}
+.carta-sit .cs-franja{width:calc(100% + 2 * (var(--lado) - var(--borde)));max-width:none;margin:0 calc(var(--borde) - var(--lado))}
+.carta-sit .cs-cab{display:flex;align-items:center;gap:10px;margin:11px var(--raya-cab) 0 0;padding-bottom:9px;border-bottom:1.5px solid #B9882F}
+.carta-sit .cs-avatar{flex:none;width:var(--logo);height:var(--logo);border-radius:50%;object-fit:cover}
+.carta-sit .cs-oficina{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:var(--tit);line-height:1.12;color:#2F2B3A}
+.carta-sit .cs-depto{font-family:'Nunito Sans',sans-serif;font-weight:500;font-size:var(--sub);line-height:1.3;color:#8C7B6B;margin-top:3px}
+.carta-sit .cs-urgente{display:inline-block;margin:12px 0 0;padding:3px 10px 2px;border:2px solid #A8483A;border-radius:4px;color:#A8483A;font-family:'Nunito Sans',sans-serif;font-weight:800;font-size:.72rem;letter-spacing:.16em;line-height:1.4;transform:rotate(-2deg)}
+.carta-sit .cs-saludo{font-family:'Caveat',cursive;font-weight:700;font-size:var(--saludo);line-height:1.1;margin:10px 0 6px}
+.carta-sit .cs-nombre{color:#A8483A}
+.carta-sit .cs-cuerpo p{font-family:'Caveat',cursive;font-weight:500;font-size:var(--cuerpo);line-height:1.22;margin:0 0 .3em}
+/* Cierre, sello y firma: el cierre y la firma a la derecha, el sello a la izquierda a su altura.
+   Las imágenes llevan un velo claro: darken se queda con el trazo y deja pasar el papel. */
+.carta-sit .cs-cierre{float:right;clear:right;width:58%;margin:20px 0 0;padding-right:10px;text-align:right;font-family:'Caveat',cursive;font-weight:500;font-size:var(--cierre);color:#2B2A3A}
+.carta-sit .cs-sello{float:left;clear:left;width:27%;max-width:104px;margin-top:24px;mix-blend-mode:darken;filter:brightness(1.08)}
+.carta-sit .cs-firma{float:right;clear:right;width:52%;max-width:190px;margin-top:2px;mix-blend-mode:darken;filter:brightness(1.08)}
+.carta-sit .cs-pie{display:flex;justify-content:space-between;align-items:flex-end;clear:both;margin:8px -8px 0 -4px}
+.carta-sit .cs-rosa{width:var(--rosa);margin-bottom:3px}
+.carta-sit .cs-ofi{width:var(--oficina)}
+
+/* ----- Impresión: solo la carta, en una hoja, sin cabecera ni pie del sitio -----
+   Todo lo que no es la carta sale del flujo (display, no visibility: lo oculto con visibility sigue
+   ocupando su alto y saca hojas de más). La carta va con las medidas de la maqueta de papel de la app
+   (680 px: cabe en A4 y en Carta con márgenes de 12,7 mm). */
+@media print{
+  @page{margin:12.7mm}
+  html,body{background:#fff !important}
+  body > :not(main){display:none !important}
+  main.sit-main{max-width:none;margin:0;padding:0}
+  main.sit-main > :not(#carta){display:none !important}
+  main.sit-main > #carta{padding:0}
+  #carta > :not(.carta-hoja){display:none !important}
+  .carta-sit{
+    --borde:13px;--lado:40px;--logo:58px;--tit:1.3rem;--sub:.66rem;--raya-cab:36%;
+    --saludo:2.25rem;--cuerpo:1.45rem;--cierre:1.3rem;--oficina:190px;--rosa:56px;--fin:14px;
+    max-width:680px;box-shadow:none;break-inside:avoid;page-break-inside:avoid;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact
+  }
+}
