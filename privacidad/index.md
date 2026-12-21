@@ -106,7 +106,7 @@ Para mejorar la app usamos Plausible Analytics, un servicio de analítica europe
 
 - clasico_play: que ha empezado a sonar uno de los cuentos clásicos (como mucho, una vez por cuento cada vez que se abre la app). No indica cuál.
 
-- historia_play: que ha empezado a sonar un capítulo de «La historia de Don Bigotes» (como mucho, una vez por capítulo cada vez que se abre la app). No indica cuál.
+- historia_play: que ha empezado a sonar un capítulo de «La historia de Don Bigotes» (como mucho, una vez por capítulo cada vez que se abre la app). Indica solo el número del capítulo, del 1 al 10.
 
 - cepillado_inicio: que ha empezado a sonar la canción del cepillado de dientes (una vez por cepillado). No indica quién se cepilla ni cuántos niños.
 
@@ -122,7 +122,7 @@ Para mejorar la app usamos Plausible Analytics, un servicio de analítica europe
 
 - diario_abierto: que se ha abierto el diario de dientes (como mucho, una vez cada vez que se abre la app).
 
-- diario_diente: que se ha guardado un diente o su ficha en el diario de dientes (una vez cada vez que se guarda). No indica qué diente, ni la fecha, ni lo que se ha escrito, ni si lleva foto.
+- diario_diente: que se ha guardado un diente o su ficha en el diario de dientes (una vez cada vez que se guarda). Indica solo si es un diente nuevo o la ficha de uno que ya estaba, y si en ese guardado se añade una foto. No indica qué diente, ni la fecha, ni lo que se ha escrito, y la foto no sale de tu móvil.
 
 - compartir_diario: que se ha compartido la ficha del diario de dientes.
 
