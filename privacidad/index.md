@@ -54,7 +54,7 @@ La app se conecta a internet en tres casos, y en ninguno viaja un dato personal 
 
 - Configuración: para comprobar si está activo el modo de lanzamiento, lee un archivo alojado en GitHub Pages. Únicamente lee una fecha; no envía nada.
 
-- Estadísticas de uso anónimas: envía treinta y seis eventos sin identificadores, descritos en el punto 9.
+- Estadísticas de uso anónimas: envía treinta y nueve eventos sin identificadores, descritos en el punto 9.
 
 - Algunas voces y sonidos opcionales se descargan la primera vez que abres la función que los usa, desde el mismo servidor que aloja esta página (GitHub Pages). La app solo pide el fichero: no envía ningún dato tuyo ni de tu hijo, ni identificadores del dispositivo. Como en cualquier conexión a internet, el servidor ve la dirección IP; nosotros no la recibimos ni la guardamos.
 
@@ -68,7 +68,7 @@ Esto se refiere únicamente a la aplicación móvil. La web donbigotes.app sí u
 
 ## 9.Estadísticas de uso anónimas
 
-Para mejorar la app usamos Plausible Analytics, un servicio de analítica europeo centrado en la privacidad. Registramos únicamente treinta y seis eventos de uso anónimos, y ninguno más:
+Para mejorar la app usamos Plausible Analytics, un servicio de analítica europeo centrado en la privacidad. Registramos únicamente treinta y nueve eventos de uso anónimos, y ninguno más:
 
 - open: que la app se ha abierto.
 
@@ -106,6 +106,8 @@ Para mejorar la app usamos Plausible Analytics, un servicio de analítica europe
 
 - clasico_play: que ha empezado a sonar uno de los cuentos clásicos (como mucho, una vez por cuento cada vez que se abre la app). No indica cuál.
 
+- historia_play: que ha empezado a sonar un capítulo de «La historia de Don Bigotes» (como mucho, una vez por capítulo cada vez que se abre la app). No indica cuál.
+
 - cepillado_inicio: que ha empezado a sonar la canción del cepillado de dientes (una vez por cepillado). No indica quién se cepilla ni cuántos niños.
 
 - cepillado_completo: que se ha terminado un cepillado y se ha ganado el sello (una vez por cepillado, aunque se cepillen varios hermanos a la vez). No indica quién.
@@ -117,6 +119,10 @@ Para mejorar la app usamos Plausible Analytics, un servicio de analítica europe
 - racha_7: que un niño ha llegado por primera vez a siete días seguidos de cepillado y ha ganado su premio (una vez por niño). No indica quién.
 
 - carta_t34, carta_t56 y carta_t79: que se ha creado una carta gratuita y con qué plantilla, que va según la edad (3-4, 5-6 o 7 años o más). Sin el nombre, la fecha de nacimiento ni nada que identifique al niño.
+
+- diario_abierto: que se ha abierto el diario de dientes (como mucho, una vez cada vez que se abre la app).
+
+- diario_diente: que se ha guardado un diente o su ficha en el diario de dientes (una vez cada vez que se guarda). No indica qué diente, ni la fecha, ni lo que se ha escrito, ni si lleva foto.
 
 - compartir_diario: que se ha compartido la ficha del diario de dientes.
 
