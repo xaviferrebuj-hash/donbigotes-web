@@ -90,7 +90,15 @@ En donbigotes.app: escribes el nombre, se genera la carta y la imprimes o guarda
 
 ¿Tu hijo te pregunta si el Ratoncito Pérez existe? [Qué contestarle según su edad](https://donbigotes.app/el-ratoncito-perez-existe/).
 
-Última actualización: 21 de octubre de 2026
+## ¿No ha sido una noche normal?
+
+- [El Ratoncito no ha venido](https://donbigotes.app/el-ratoncito-perez-no-ha-venido/)
+
+- [Se ha perdido el diente](https://donbigotes.app/diente-perdido-ratoncito-perez/)
+
+- [Se ha tragado el diente](https://donbigotes.app/se-ha-tragado-el-diente/)
+
+Última actualización: 21 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 
