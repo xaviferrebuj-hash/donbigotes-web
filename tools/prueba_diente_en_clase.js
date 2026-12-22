@@ -27,8 +27,8 @@ const PAGINAS = [
     h1: 'Se le ha caído un diente en clase: el sobre y el justificante para el Ratoncito',
     respuesta: 'Mete el diente en el sobre, rellena el justificante a mano y que se lo lleve a casa. Si se ha perdido en el patio, el justificante sirve igual: al Ratoncito le basta con saber que se ha caído.',
     micro: 'Gratis y sin registro. Cuatro sobres y dos justificantes, en blanco y negro.',
-    nota: '¿Ha sido por un golpe? Esto es para el diente de leche que ya se movía. Un diente definitivo que se cae por un golpe es una urgencia: avisa enseguida a la familia y a un dentista. Qué hacer, según la Asociación Española de Pediatría',
-    fuente: 'https://enfamilia.aeped.es/prevencion/golpes-en-dientes',
+    nota: '¿Ha sido por un golpe? Esto es para el diente de leche que ya se movía. Un diente definitivo que se cae por un golpe es una urgencia: avisa enseguida a la familia y a un dentista. Qué hacer, según la Academia Americana de Pediatría',
+    fuente: 'https://www.healthychildren.org/Spanish/health-issues/injuries-emergencies/Paginas/First-Aid-for-a-Knocked-Out-Permanent-Tooth.aspx',
     pasos: ['Envuelve el diente en un trocito de papel, mételo en el sobre y ciérralo con celo.',
       'Rellena el justificante a mano, marca si va el diente o si se ha perdido, y fírmalo.',
       'Las dos cosas a la mochila, y avisa a la familia a la salida.'],
@@ -66,7 +66,7 @@ const PAGINAS = [
       'Constancia del diente', 'Para: Ratón Pérez · Departamento de Dientes de Leche', 'se le cayó un diente en la escuela.',
       'Va dentro del sobre.', 'Lo buscamos y no aparece. Doy fe: el huequito está en su sonrisa.', 'Fue muy valiente.',
       'Firma:', 'Grado o salón:', 'Sello de la escuela', 'Para la familia: esta noche viene el Ratón Pérez.', 'Ideas para recibirlo: donbigotes.app',
-      'Corta', 'Pliega', 'Pega'],
+      'Corta', 'Dobla', 'Pega'],
   },
 ];
 // El papel lo ve el niño: ninguna de estas palabras en el texto de los PDF (encargo). «app» cuenta como palabra

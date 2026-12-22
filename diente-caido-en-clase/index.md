@@ -6,7 +6,7 @@ Mete el diente en el sobre, rellena el justificante a mano y que se lo lleve a c
 
 Gratis y sin registro. Cuatro sobres y dos justificantes, en blanco y negro.
 
-¿Ha sido por un golpe? Esto es para el diente de leche que ya se movía. Un diente definitivo que se cae por un golpe es una urgencia: avisa enseguida a la familia y a un dentista. [Qué hacer, según la Asociación Española de Pediatría](https://enfamilia.aeped.es/prevencion/golpes-en-dientes)
+¿Ha sido por un golpe? Esto es para el diente de leche que ya se movía. Un diente definitivo que se cae por un golpe es una urgencia: avisa enseguida a la familia y a un dentista. [Qué hacer, según la Academia Americana de Pediatría](https://www.healthychildren.org/Spanish/health-issues/injuries-emergencies/Paginas/First-Aid-for-a-Knocked-Out-Permanent-Tooth.aspx)
 
 ## Qué hacer ahora
 
