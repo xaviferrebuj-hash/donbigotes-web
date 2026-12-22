@@ -6,7 +6,7 @@ Sí, viene igual. Al Ratón Pérez le basta con saber que el diente se cayó. Im
 
 ## Qué hacer hoy
 
-- Calma sus nervios: no hizo nada malo, pasa casi todas las semanas.
+- Calma sus nervios: no hizo nada malo, le pasa a muchos niños.
 
 - Si quiere, que deje debajo de la almohada una nota o un dibujo contando dónde se perdió.
 
@@ -48,7 +48,7 @@ No hace falta. Una nota o un dibujo contando dónde se perdió le da tranquilida
 
 Lo mismo: la nota debajo de la almohada esta noche y la carta del Ratón Pérez en la mañana.
 
-## Para el próximo diente, la app Don Bigotes
+## Para esta noche, la app Don Bigotes
 
 La carta con su nombre es gratis y cambia según su edad. Con el Pack Mágico, el Ratón Pérez le dice su nombre con su propia voz, aparece en la foto «¡Pillado!» y le entrega su Diploma de Valentía, en un solo pago al precio local de la tienda.
 
@@ -60,7 +60,7 @@ La carta con su nombre es gratis y cambia según su edad. Con el Pack Mágico, e
 
 - [Una noche normal: La carta de siempre, para imprimir](https://donbigotes.app/es-419/carta-para-imprimir/)
 
-Última actualización: 21 de diciembre de 2026
+Última actualización: 22 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

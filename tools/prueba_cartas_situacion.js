@@ -161,6 +161,19 @@ async function contexto(browser, ancho, escala) {
     ok(!/[{}]|nombre\}|\s,|,\s*[.!]/.test(t), `${et}: sin nombre queda «{nombre}» o una coma suelta`);
     ok(await page.$('.cs-urgente') !== null === P.urgente, `${et}: marca «AVISO URGENTE» ${P.urgente ? 'ausente' : 'de más'}`);
     if (P.urgente) ok(norm(await page.$eval('.cs-urgente', e => e.textContent)) === 'AVISO URGENTE', `${et}: texto de la marca`);
+    // Correcciones del 22-dic: sello sin «Diente recibido» (el de la cabecera de carta para imprimir, en
+    // tinta azul y del tamaño de antes), título del bloque de la app «para esta noche» y, en «diente
+    // perdido», el paso 1 «le pasa a muchos niños» (la carta no cambia).
+    const sello = await page.$eval('.carta-sit .cs-sello', e => ({ tag: e.tagName.toLowerCase(), txt: e.textContent, w: e.getBoundingClientRect().width, h: e.getBoundingClientRect().height, tinta: e.querySelector('[fill="#33296f"]') !== null }));
+    const oficina = P.lang === 'es' ? 'OFICINA DEL RATONCITO PÉREZ' : 'OFICINA DEL RATÓN PÉREZ';
+    ok(sello.tag === 'svg' && sello.txt.indexOf(oficina) >= 0 && sello.txt.indexOf('DESDE 1894') >= 0 && !/recibido/i.test(sello.txt) && sello.tinta, `${et}: sello ${JSON.stringify(sello)}`);
+    ok(Math.abs(sello.w - sello.h) < 1 && sello.w > 60 && sello.w <= 104, `${et}: tamaño del sello ${sello.w}×${sello.h}`);
+    ok(!/recibido/i.test(await page.$eval('.carta-sit', e => e.innerHTML.replace(/<!--[\s\S]*?-->/g, ''))), `${et}: la carta dice «recibido»`);
+    ok(norm(await page.$eval('#cta-app h2', e => e.textContent)) === 'Para esta noche, la app Don Bigotes', `${et}: título del bloque de la app`);
+    if (/perdido/.test(P.ruta)) {
+      const paso1 = norm(await page.$eval('.sit-pasos li', e => e.textContent));
+      ok(paso1 === (P.lang === 'es' ? 'Tranquilízale: no ha hecho nada mal, le pasa a muchos niños.' : 'Calma sus nervios: no hizo nada malo, le pasa a muchos niños.'), `${et}: paso 1 «${paso1}»`);
+    }
     const nota = await page.$('.sit-nota');
     ok((nota !== null) === (P.nota !== null), `${et}: nota del pediatra ${P.nota ? 'ausente' : 'de más'}`);
     if (P.nota) ok(norm(await nota.textContent()) === P.nota, `${et}: nota «${norm(await nota.textContent())}»`);

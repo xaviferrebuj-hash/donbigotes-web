@@ -48,7 +48,7 @@ No. El Ratoncito lo recoge cuando llega, y en la carta explica que lo tiene apun
 
 Sí. Escribes el nombre, la imprimes y ya está: sin registro, y el nombre no sale de tu navegador.
 
-## Para el próximo diente, la app Don Bigotes
+## Para esta noche, la app Don Bigotes
 
 La carta con su nombre es gratis y cambia según su edad. Con el Pack Mágico, el Ratoncito le dice su nombre con su propia voz, aparece en la foto «¡Pillado!» y le entrega su Diploma de Valentía: 4,99 € en un único pago.
 
@@ -60,7 +60,7 @@ La carta con su nombre es gratis y cambia según su edad. Con el Pack Mágico, e
 
 - [Una noche normal: La carta de siempre, para imprimir](https://donbigotes.app/carta-para-imprimir/)
 
-Última actualización: 21 de diciembre de 2026
+Última actualización: 22 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

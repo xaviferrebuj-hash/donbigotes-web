@@ -10,7 +10,8 @@ Va justo después de la descarga y del generador, sin taparlos. Lleva:
 Uso: {% include paso-app.html lang="es" campana="carta-imprimir" %}
   lang     es | es-419
   campana  utm_campaign de Google Play y ct de App Store (carta-imprimir, certificado y sus -419; comprobado con
-           tools/comprobar-atribucion.js). El QR es /assets/img/qr-app-<campana>.svg.
+           tools/comprobar-atribucion.js). El QR es /assets/img/qr-app-<campana>.svg (parámetro svg de qr-app.html),
+           a /app/?utm_source=web&utm_medium=qr&utm_campaign=<campana>.
   nota     opcional: una línea más al pie (sin comillas dobles).
 Estilos: _includes/producto.html (.paso-app).
 {%- endcomment -%}
@@ -46,7 +47,8 @@ Estilos: _includes/producto.html (.paso-app).
   <p class="pa-p">Es del Pack Mágico, de pago: 4,99&nbsp;€ en un único pago.</p>
 {{ insignias }}
 {%- endif %}
-  {% include qr-app.html lang=include.lang campana=include.campana %}
+  {%- assign qr = "qr-app-" | append: include.campana %}
+  {% include qr-app.html lang=include.lang svg=qr %}
   <p class="pa-n">{% if include.nota %}{{ include.nota }}<br>{% endif %}<a href="{% if latam %}/es-419{% endif %}/voz-raton-perez/">Así es la nota de voz</a></p>
 </aside>
 <script src="/js/muestra-nombre.js" defer></script>

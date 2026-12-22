@@ -6,7 +6,7 @@ Sí, viene igual. Al Ratoncito le basta con saber que el diente se ha caído. Im
 
 ## Qué hacer hoy
 
-- Tranquilízale: no ha hecho nada mal, pasa casi todas las semanas.
+- Tranquilízale: no ha hecho nada mal, le pasa a muchos niños.
 
 - Si quiere, que deje bajo la almohada una nota o un dibujo contando dónde se ha perdido.
 
@@ -48,7 +48,7 @@ No hace falta. Una nota o un dibujo contando dónde se ha perdido ayuda a tu peq
 
 Lo mismo: la nota bajo la almohada esta noche y la carta del Ratoncito por la mañana.
 
-## Para el próximo diente, la app Don Bigotes
+## Para esta noche, la app Don Bigotes
 
 La carta con su nombre es gratis y cambia según su edad. Con el Pack Mágico, el Ratoncito le dice su nombre con su propia voz, aparece en la foto «¡Pillado!» y le entrega su Diploma de Valentía: 4,99 € en un único pago.
 
@@ -60,7 +60,7 @@ La carta con su nombre es gratis y cambia según su edad. Con el Pack Mágico, e
 
 - [Una noche normal: La carta de siempre, para imprimir](https://donbigotes.app/carta-para-imprimir/)
 
-Última actualización: 21 de diciembre de 2026
+Última actualización: 22 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 
