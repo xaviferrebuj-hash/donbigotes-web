@@ -1,0 +1,435 @@
+{
+ "antes": [
+  {
+   "ruta": "/carta-para-imprimir/",
+   "perfil": "iphone",
+   "carga_kb": 251.8,
+   "entera_kb": 251.8,
+   "por_tipo_carga": {
+    "document": 30.4,
+    "stylesheet": 25.3,
+    "image": 44,
+    "font": 137.2,
+    "script": 14.9
+   }
+  },
+  {
+   "ruta": "/carta-para-imprimir/",
+   "perfil": "android",
+   "carga_kb": 251.8,
+   "entera_kb": 251.8,
+   "por_tipo_carga": {
+    "document": 30.4,
+    "stylesheet": 25.3,
+    "image": 44,
+    "font": 137.2,
+    "script": 14.9
+   }
+  },
+  {
+   "ruta": "/carta-para-imprimir/",
+   "perfil": "ordenador",
+   "carga_kb": 251.8,
+   "entera_kb": 251.8,
+   "por_tipo_carga": {
+    "document": 30.4,
+    "stylesheet": 25.3,
+    "image": 44,
+    "script": 14.9,
+    "font": 137.2
+   }
+  },
+  {
+   "ruta": "/es-419/carta-para-imprimir/",
+   "perfil": "iphone",
+   "carga_kb": 251.8,
+   "entera_kb": 251.8,
+   "por_tipo_carga": {
+    "document": 30.4,
+    "stylesheet": 25.3,
+    "image": 44,
+    "font": 137.2,
+    "script": 14.9
+   }
+  },
+  {
+   "ruta": "/es-419/carta-para-imprimir/",
+   "perfil": "android",
+   "carga_kb": 251.8,
+   "entera_kb": 251.8,
+   "por_tipo_carga": {
+    "document": 30.4,
+    "font": 137.2,
+    "stylesheet": 25.3,
+    "image": 44,
+    "script": 14.9
+   }
+  },
+  {
+   "ruta": "/es-419/carta-para-imprimir/",
+   "perfil": "ordenador",
+   "carga_kb": 251.8,
+   "entera_kb": 251.8,
+   "por_tipo_carga": {
+    "document": 30.4,
+    "stylesheet": 25.3,
+    "image": 44,
+    "font": 137.2,
+    "script": 14.9
+   }
+  },
+  {
+   "ruta": "/certificado-raton-perez/",
+   "perfil": "iphone",
+   "carga_kb": 346.9,
+   "entera_kb": 346.9,
+   "por_tipo_carga": {
+    "document": 43.1,
+    "stylesheet": 30.4,
+    "image": 148.9,
+    "font": 96,
+    "script": 28.5
+   }
+  },
+  {
+   "ruta": "/certificado-raton-perez/",
+   "perfil": "android",
+   "carga_kb": 346.9,
+   "entera_kb": 346.9,
+   "por_tipo_carga": {
+    "document": 43.1,
+    "font": 96,
+    "stylesheet": 30.4,
+    "image": 148.9,
+    "script": 28.5
+   }
+  },
+  {
+   "ruta": "/certificado-raton-perez/",
+   "perfil": "ordenador",
+   "carga_kb": 281.7,
+   "entera_kb": 283.4,
+   "por_tipo_carga": {
+    "document": 43.1,
+    "font": 96,
+    "stylesheet": 30.4,
+    "image": 83.6,
+    "script": 28.5
+   }
+  },
+  {
+   "ruta": "/es-419/certificado-raton-perez/",
+   "perfil": "iphone",
+   "carga_kb": 345.3,
+   "entera_kb": 345.3,
+   "por_tipo_carga": {
+    "document": 43.4,
+    "stylesheet": 30.4,
+    "font": 96,
+    "image": 147,
+    "script": 28.5
+   }
+  },
+  {
+   "ruta": "/es-419/certificado-raton-perez/",
+   "perfil": "android",
+   "carga_kb": 345.3,
+   "entera_kb": 345.3,
+   "por_tipo_carga": {
+    "document": 43.4,
+    "font": 96,
+    "stylesheet": 30.4,
+    "image": 147,
+    "script": 28.5
+   }
+  },
+  {
+   "ruta": "/es-419/certificado-raton-perez/",
+   "perfil": "ordenador",
+   "carga_kb": 281.1,
+   "entera_kb": 282.8,
+   "por_tipo_carga": {
+    "document": 43.4,
+    "stylesheet": 30.4,
+    "image": 82.8,
+    "font": 96,
+    "script": 28.5
+   }
+  },
+  {
+   "ruta": "/video-raton-perez/",
+   "perfil": "iphone",
+   "carga_kb": 240.8,
+   "entera_kb": 240.8,
+   "por_tipo_carga": {
+    "document": 32.5,
+    "stylesheet": 25.3,
+    "image": 72,
+    "font": 96,
+    "script": 14.9
+   }
+  },
+  {
+   "ruta": "/video-raton-perez/",
+   "perfil": "android",
+   "carga_kb": 240.8,
+   "entera_kb": 240.8,
+   "por_tipo_carga": {
+    "document": 32.5,
+    "stylesheet": 25.3,
+    "image": 72,
+    "font": 96,
+    "script": 14.9
+   }
+  },
+  {
+   "ruta": "/video-raton-perez/",
+   "perfil": "ordenador",
+   "carga_kb": 242.5,
+   "entera_kb": 242.5,
+   "por_tipo_carga": {
+    "document": 32.5,
+    "image": 73.7,
+    "stylesheet": 25.3,
+    "font": 96,
+    "script": 14.9
+   }
+  }
+ ],
+ "despues": [
+  {
+   "ruta": "/carta-para-imprimir/",
+   "perfil": "iphone",
+   "carga_kb": 459.4,
+   "entera_kb": 459.4,
+   "por_tipo_carga": {
+    "document": 38.9,
+    "stylesheet": 25.3,
+    "font": 137.2,
+    "image": 235.7,
+    "script": 22.3
+   }
+  },
+  {
+   "ruta": "/carta-para-imprimir/",
+   "perfil": "android",
+   "carga_kb": 459.4,
+   "entera_kb": 459.4,
+   "por_tipo_carga": {
+    "document": 38.9,
+    "stylesheet": 25.3,
+    "image": 235.7,
+    "script": 22.3,
+    "font": 137.2
+   }
+  },
+  {
+   "ruta": "/carta-para-imprimir/",
+   "perfil": "ordenador",
+   "carga_kb": 343.9,
+   "entera_kb": 343.9,
+   "por_tipo_carga": {
+    "document": 38.9,
+    "stylesheet": 25.3,
+    "image": 120.1,
+    "font": 137.2,
+    "script": 22.3
+   }
+  },
+  {
+   "ruta": "/es-419/carta-para-imprimir/",
+   "perfil": "iphone",
+   "carga_kb": 468.8,
+   "entera_kb": 468.8,
+   "por_tipo_carga": {
+    "document": 39,
+    "stylesheet": 25.3,
+    "font": 137.2,
+    "image": 245,
+    "script": 22.3
+   }
+  },
+  {
+   "ruta": "/es-419/carta-para-imprimir/",
+   "perfil": "android",
+   "carga_kb": 468.8,
+   "entera_kb": 468.8,
+   "por_tipo_carga": {
+    "document": 39,
+    "stylesheet": 25.3,
+    "image": 245,
+    "font": 137.2,
+    "script": 22.3
+   }
+  },
+  {
+   "ruta": "/es-419/carta-para-imprimir/",
+   "perfil": "ordenador",
+   "carga_kb": 348.5,
+   "entera_kb": 348.5,
+   "por_tipo_carga": {
+    "document": 39,
+    "image": 124.7,
+    "stylesheet": 25.3,
+    "font": 137.2,
+    "script": 22.3
+   }
+  },
+  {
+   "ruta": "/certificado-raton-perez/",
+   "perfil": "iphone",
+   "carga_kb": 357.3,
+   "entera_kb": 357.3,
+   "por_tipo_carga": {
+    "document": 46.1,
+    "stylesheet": 30.4,
+    "font": 96,
+    "image": 148.9,
+    "script": 35.9
+   }
+  },
+  {
+   "ruta": "/certificado-raton-perez/",
+   "perfil": "android",
+   "carga_kb": 357.3,
+   "entera_kb": 357.3,
+   "por_tipo_carga": {
+    "document": 46.1,
+    "stylesheet": 30.4,
+    "image": 148.9,
+    "font": 96,
+    "script": 35.9
+   }
+  },
+  {
+   "ruta": "/certificado-raton-perez/",
+   "perfil": "ordenador",
+   "carga_kb": 294.7,
+   "entera_kb": 296.4,
+   "por_tipo_carga": {
+    "document": 46.1,
+    "stylesheet": 30.4,
+    "image": 86.3,
+    "font": 96,
+    "script": 35.9
+   }
+  },
+  {
+   "ruta": "/es-419/certificado-raton-perez/",
+   "perfil": "iphone",
+   "carga_kb": 355.7,
+   "entera_kb": 355.7,
+   "por_tipo_carga": {
+    "document": 46.4,
+    "stylesheet": 30.4,
+    "font": 96,
+    "image": 147,
+    "script": 35.9
+   }
+  },
+  {
+   "ruta": "/es-419/certificado-raton-perez/",
+   "perfil": "android",
+   "carga_kb": 355.7,
+   "entera_kb": 355.7,
+   "por_tipo_carga": {
+    "document": 46.4,
+    "font": 96,
+    "stylesheet": 30.4,
+    "image": 147,
+    "script": 35.9
+   }
+  },
+  {
+   "ruta": "/es-419/certificado-raton-perez/",
+   "perfil": "ordenador",
+   "carga_kb": 294.6,
+   "entera_kb": 296.3,
+   "por_tipo_carga": {
+    "document": 46.4,
+    "stylesheet": 30.4,
+    "font": 96,
+    "image": 85.9,
+    "script": 35.9
+   }
+  },
+  {
+   "ruta": "/es-419/video-raton-perez/",
+   "perfil": "iphone",
+   "carga_kb": 246.4,
+   "entera_kb": 246.4,
+   "por_tipo_carga": {
+    "document": 37.7,
+    "stylesheet": 25.3,
+    "image": 72,
+    "font": 96,
+    "script": 15.3
+   }
+  },
+  {
+   "ruta": "/es-419/video-raton-perez/",
+   "perfil": "android",
+   "carga_kb": 246.4,
+   "entera_kb": 246.4,
+   "por_tipo_carga": {
+    "document": 37.7,
+    "stylesheet": 25.3,
+    "image": 72,
+    "font": 96,
+    "script": 15.3
+   }
+  },
+  {
+   "ruta": "/es-419/video-raton-perez/",
+   "perfil": "ordenador",
+   "carga_kb": 248,
+   "entera_kb": 248,
+   "por_tipo_carga": {
+    "document": 37.7,
+    "stylesheet": 25.3,
+    "image": 73.7,
+    "font": 96,
+    "script": 15.3
+   }
+  },
+  {
+   "ruta": "/video-raton-perez/",
+   "perfil": "iphone",
+   "carga_kb": 245.1,
+   "entera_kb": 245.1,
+   "por_tipo_carga": {
+    "document": 36.4,
+    "stylesheet": 25.3,
+    "image": 72,
+    "font": 96,
+    "script": 15.3
+   }
+  },
+  {
+   "ruta": "/video-raton-perez/",
+   "perfil": "android",
+   "carga_kb": 245.1,
+   "entera_kb": 245.1,
+   "por_tipo_carga": {
+    "document": 36.4,
+    "stylesheet": 25.3,
+    "image": 72,
+    "font": 96,
+    "script": 15.3
+   }
+  },
+  {
+   "ruta": "/video-raton-perez/",
+   "perfil": "ordenador",
+   "carga_kb": 246.7,
+   "entera_kb": 246.7,
+   "por_tipo_carga": {
+    "document": 36.4,
+    "stylesheet": 25.3,
+    "image": 73.7,
+    "font": 96,
+    "script": 15.3
+   }
+  }
+ ]
+}
