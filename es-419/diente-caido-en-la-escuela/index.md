@@ -20,7 +20,7 @@ Gratis y sin registro. Cuatro sobres y dos constancias, en blanco y negro.
 
 El sobre ya armado, al frente y atrás.
 
-Cuatro sobres por hoja, cada uno de una sola pieza: se recorta por la línea continua, se pliega por la discontinua y se pegan las dos pestañas. Al frente, «Para el Ratón Pérez» y una línea para su nombre; atrás, «Frágil: diente de leche».
+Cuatro sobres por hoja, cada uno de una sola pieza: se recorta por la línea continua, se dobla por la discontinua y se pegan las dos pestañas. Al frente, «Para el Ratón Pérez» y una línea para su nombre; atrás, «Frágil: diente de leche».
 
 ## La constancia del diente
 
