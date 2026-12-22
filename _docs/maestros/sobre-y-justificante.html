@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<!--
+  Fuente de los dos PDF para maestras y maestros (22-dic-2026, encargo «se le ha caído un diente en clase»):
+    descargas/sobre-y-justificante-diente-en-clase.pdf   (España, A4)       ← ?lang=es&papel=A4
+    descargas/sobre-y-constancia-diente-en-la-escuela.pdf (es-419, Carta)   ← ?lang=es-419&papel=Letter
+  Los genera tools/sobres_clase.py (QR con segno + Chromium de Playwright). No se publica: _docs/ no entra en el build.
+
+  Hoja 1: cuatro sobres (2 × 2). Cada sobre es una sola pieza de 91 × 120 mm: solapa de 20 mm, cara delantera de
+  75 × 50 mm, pliegue, cara trasera de 75 × 50 mm con dos pestañas de 8 mm. La trasera y la solapa quedan del revés al
+  plegar: su contenido va girado 180° (rotate(180) en sus grupos) para que se lea con el sobre montado.
+  Hoja 2: dos justificantes (o constancias) iguales con una línea de corte en medio.
+
+  Reglas: el papel lo ve el niño (nada de app, precio, Pack, dinero ni de quién es el Ratoncito), va en blanco y se
+  rellena a mano, y se imprime en una impresora de colegio en blanco y negro: fondo blanco, solo trazo negro,
+  líneas de 0,5 pt o más. Todo cabe en un área centrada de 184 × 250 mm (sale igual en A4 y en Carta).
+  Los textos viven en TEXTOS, abajo: cambiar una frase = cambiarla ahí.
+-->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sobre y justificante del diente</title>
+<style>
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;src:url(../../assets/fonts/Fraunces-normal-400-latin.woff2) format('woff2')}
+@font-face{font-family:'Fraunces';font-style:italic;font-weight:500;src:url(../../assets/fonts/Fraunces-italic-500-latin.woff2) format('woff2')}
+@font-face{font-family:'Nunito Sans';font-style:normal;font-weight:200 1000;src:url(../../assets/fonts/NunitoSans-normal-400-latin.woff2) format('woff2')}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:400 700;src:url(../../assets/fonts/Caveat-normal-500-latin.woff2) format('woff2')}
+
+@page{margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff;color:#000}
+body{font-family:'Nunito Sans',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.hoja{display:flex;align-items:center;justify-content:center;overflow:hidden;break-after:page;page-break-after:always}
+.hoja:last-child{break-after:auto;page-break-after:auto}
+/* El área común: 184 × 250 mm como mucho, centrada en la hoja (con flex: el centrado con transform se descoloca al imprimir). */
+.area{flex:none;width:184mm;height:250mm;break-inside:avoid}
+
+/* ---------- Hoja 1: los sobres ---------- */
+.leyenda{height:6mm;display:flex;justify-content:center;align-items:center;gap:7mm;font-size:8pt;font-weight:600;letter-spacing:.02em}
+.leyenda span{display:inline-flex;align-items:center;gap:2mm}
+.leyenda svg{display:block}
+.sobres{display:grid;grid-template-columns:91mm 91mm;grid-template-rows:120mm 120mm;column-gap:2mm;row-gap:3mm;margin-top:1mm}
+.sobres svg{display:block;width:91mm;height:120mm;overflow:visible}
+.corte{fill:none;stroke:#000;stroke-width:.3;stroke-linejoin:round}
+.pliegue{fill:none;stroke:#000;stroke-width:.25;stroke-dasharray:1.6 1.1}
+.trazo{fill:none;stroke:#000;stroke-width:.25;stroke-linejoin:round;stroke-linecap:round}
+.trazo-f{fill:none;stroke:#000;stroke-width:.35;stroke-linejoin:round;stroke-linecap:round}
+.t-para{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:3.5px}
+.t-rat{font-family:'Fraunces',serif;font-weight:600;font-size:5.9px;letter-spacing:-.05px}
+.t-viaja{font-family:'Nunito Sans',sans-serif;font-weight:600;font-size:3px}
+.t-fragil{font-family:'Fraunces',serif;font-weight:600;font-size:3.9px}
+.t-web{font-family:'Nunito Sans',sans-serif;font-weight:600;font-size:2.2px;letter-spacing:.05px}
+.t-pega{font-family:'Nunito Sans',sans-serif;font-weight:600;font-size:1.9px;letter-spacing:.2px}
+
+/* ---------- Hoja 2: los justificantes ---------- */
+.justis{display:flex;flex-direction:column;height:250mm}
+.justi{height:120mm;border:2px solid #000;padding:1.2mm;flex:none}
+.justi-in{height:100%;border:1px solid #000;padding:4mm 6mm 0;display:flex;flex-direction:column;font-size:10.5pt;line-height:1.35}
+.cab{display:flex;align-items:center;gap:3.5mm;padding-bottom:2.4mm;border-bottom:1px solid #000}
+.cab svg{flex:none;width:13mm;height:13mm}
+.cab-ofi{font-family:'Fraunces',serif;font-weight:600;font-size:7.6pt;letter-spacing:.14em;text-transform:uppercase}
+.cab-tit{font-family:'Fraunces',serif;font-weight:700;font-size:19pt;line-height:1.1;margin-top:.6mm}
+.para{margin-top:2.6mm;font-weight:600}
+.frase{margin-top:1.2mm;line-height:9.2mm}
+.hueco{display:inline-block;border-bottom:1px solid #000;height:5mm;vertical-align:baseline}
+.cuerpo{display:flex;gap:6mm;margin-top:.6mm}
+.cuerpo-txt{flex:1;min-width:0}
+.marca{display:flex;gap:2.6mm;align-items:flex-start;margin-top:1.6mm}
+.caja{flex:none;width:3.8mm;height:3.8mm;border:1px solid #000;margin-top:.9mm}
+.valiente{margin-top:2.6mm;font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:12pt}
+.firma{margin-top:1.4mm;line-height:9.2mm;white-space:nowrap}
+.sello{flex:none;width:40mm;height:30mm;margin-top:2mm;border:1px solid #000;border-radius:3mm;text-align:center;font-size:7.6pt;font-weight:600;letter-spacing:.04em;padding-top:1.6mm}
+.tira{margin-top:auto;border-top:1px solid #000;display:flex;align-items:center;justify-content:space-between;gap:6mm;padding:0 0 1mm}
+.tira p{font-size:9pt;line-height:1.4;max-width:100mm}
+.tira b{font-weight:800}
+.tira img{display:block;width:30.5mm;height:30.5mm;flex:none;margin-right:-2.4mm}   /* 45 módulos: 37 del símbolo (25 mm) y 4 de margen por lado */
+.medio{flex:1;display:flex;align-items:center;gap:2mm;font-size:7pt;font-weight:600}
+.medio::before,.medio::after{content:"";flex:1;border-top:1px solid #000}
+.medio svg{flex:none}
+</style>
+</head>
+<body>
+<script>
+// Los textos de cada país. El papel lo ve el niño: nada de app, precio, Pack ni dinero (encargo del 22-dic-2026).
+var TEXTOS = {
+  es: {
+    papel: 'A4',
+    leyenda: ['Corta', 'Pliega', 'Pega'],
+    sobre: {
+      para: 'Para el',
+      quien: 'Ratoncito Pérez',
+      viaja: 'Aquí dentro viaja un diente de',
+      fragil: 'Frágil: diente de leche',
+      web: 'donbigotes.app',
+      pega: 'PEGA'
+    },
+    justi: {
+      oficina: 'Oficina del Ratoncito Pérez · desde 1894',
+      titulo: 'Justificante del diente',
+      para: 'Para: Ratoncito Pérez · Departamento de Dientes de Leche',
+      // Las piezas de la frase: texto, huecos (ancho en mm) y '\n' (salto de línea).
+      frase: ['Hoy,', 16, 'de', 40, ', a', 80, '\n', 'se le ha caído un diente en clase.'],
+      dentro: 'Va dentro del sobre.',
+      perdido: 'Lo hemos buscado y no aparece. Doy fe: el hueco está en su sonrisa.',
+      valiente: 'Ha sido muy valiente.',
+      firma: ['Firma:', 44, 'Clase:', 22],
+      sello: 'Sello del cole',
+      tira: ['Para la familia: esta noche viene el Ratoncito.', 'Ideas para recibirlo: ', 'donbigotes.app'],
+      qr: 'qr-cole-es.svg',
+      corta: 'Corta por aquí'
+    }
+  },
+  'es-419': {
+    papel: 'Letter',
+    leyenda: ['Corta', 'Pliega', 'Pega'],
+    sobre: {
+      para: 'Para el',
+      quien: 'Ratón Pérez',
+      viaja: 'Aquí dentro viaja un diente de',
+      fragil: 'Frágil: diente de leche',
+      web: 'donbigotes.app',
+      pega: 'PEGA'
+    },
+    justi: {
+      oficina: 'Oficina del Ratón Pérez · desde 1894',
+      titulo: 'Constancia del diente',
+      para: 'Para: Ratón Pérez · Departamento de Dientes de Leche',
+      frase: ['Hoy,', 16, 'de', 40, ', a', 80, '\n', 'se le cayó un diente en la escuela.'],
+      dentro: 'Va dentro del sobre.',
+      perdido: 'Lo buscamos y no aparece. Doy fe: el huequito está en su sonrisa.',
+      valiente: 'Fue muy valiente.',
+      firma: ['Firma:', 40, 'Grado o salón:', 20],
+      sello: 'Sello de la escuela',
+      tira: ['Para la familia: esta noche viene el Ratón Pérez.', 'Ideas para recibirlo: ', 'donbigotes.app'],
+      qr: 'qr-cole-419.svg',
+      corta: 'Corta por aquí'
+    }
+  }
+};
+
+var q = new URLSearchParams(location.search);
+var LANG = TEXTOS[q.get('lang')] ? q.get('lang') : 'es';
+var T = TEXTOS[LANG];
+var PAPEL = q.get('papel') || T.papel;           // A4 (210 × 297) o Letter (215,9 × 279,4)
+var MEDIDA = PAPEL === 'Letter' ? ['215.9mm', '279.4mm'] : ['210mm', '297mm'];
+document.documentElement.lang = LANG;
+document.title = LANG === 'es' ? 'Sobre y justificante del diente' : 'Sobre y constancia del diente';
+var estilo = document.createElement('style');
+estilo.textContent = '@page{size:' + MEDIDA.join(' ') + ';margin:0}.hoja{width:' + MEDIDA[0] + ';height:' + MEDIDA[1] + '}';
+document.head.appendChild(estilo);
+
+function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+
+// El diente (el mismo trazo que el sello de la Oficina en la web), centrado en (0,0) y de 1 de alto aprox.
+var DIENTE = 'M50 34c-7 0-12 5-12 13 0 6 3 10 5 16 1 3 2 3 3 0l2-7c.6-2 3-2 3.6 0l2 7c1 3 2 3 3 0 2-6 5-10 5-16 0-8-5-13-12-13z';
+function diente(cx, cy, alto, clase) {
+  var k = alto / 31;   // el trazo mide 31 de alto (de y=34 a y=65)
+  var grosor = (clase === 'trazo-f' ? .35 : .25) / k;   // el grosor de la clase, sin que lo encoja la escala
+  return '<path class="' + (clase || 'trazo') + '" style="stroke-width:' + grosor.toFixed(3) + '" d="' + DIENTE + '" transform="translate(' + cx + ' ' + cy + ') scale(' + k + ') translate(-50 -49.5)"/>';
+}
+function estrella(cx, cy, r) {
+  var p = [];
+  for (var i = 0; i < 10; i++) {
+    var a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * .45 : r;
+    p.push((cx + rr * Math.cos(a)).toFixed(2) + ' ' + (cy + rr * Math.sin(a)).toFixed(2));
+  }
+  return '<path class="trazo" d="M' + p.join('L') + 'Z"/>';
+}
+// Marco de sello de correos con el borde dentado (semicírculos hacia dentro), en (x,y) de w × h.
+function marcoSello(x, y, w, h, r) {
+  function lado(x0, y0, x1, y1) {
+    var largo = Math.hypot(x1 - x0, y1 - y0), n = Math.round(largo / (r * 3.2)), d = '';
+    var ux = (x1 - x0) / largo, uy = (y1 - y0) / largo, paso = largo / n;
+    for (var i = 0; i < n; i++) {
+      var a = (i + .5) * paso - r, b = (i + .5) * paso + r;
+      d += 'L' + (x0 + ux * a).toFixed(2) + ' ' + (y0 + uy * a).toFixed(2) +
+           'A' + r + ' ' + r + ' 0 0 0 ' + (x0 + ux * b).toFixed(2) + ' ' + (y0 + uy * b).toFixed(2);
+    }
+    return d + 'L' + x1 + ' ' + y1;
+  }
+  return '<path class="trazo" d="M' + x + ' ' + y + lado(x, y, x + w, y) + lado(x + w, y, x + w, y + h) +
+         lado(x + w, y + h, x, y + h) + lado(x, y + h, x, y) + 'Z"/>';
+}
+
+/* Un sobre, en mm (viewBox 0 0 91 120). Pestañas x 0–8 y 83–91; solapa y 0–20; delantera y 20–70; trasera y 70–120. */
+function sobre() {
+  var s = T.sobre;
+  var corte = 'M8 20 L13.2 3.2 Q14.2 0 17.5 0 H73.5 Q76.8 0 77.8 3.2 L83 20 V70 L91 76 V114 L83 120 H8 L0 114 V76 L8 70 Z';
+  var g = '';
+  g += '<path class="corte" d="' + corte + '"/>';
+  g += '<path class="pliegue" d="M8 20H83M8 70H83M8 70V120M83 70V120"/>';
+  // Delantera (sin girar): origen en (8,20).
+  g += '<g transform="translate(8 20)">' +
+       '<text class="t-para" x="5" y="11.5">' + esc(s.para) + '</text>' +
+       '<text class="t-rat" x="5" y="19">' + esc(s.quien) + '</text>' +
+       marcoSello(56.5, 4, 14, 17, .55) + '<rect class="trazo" x="58.3" y="5.8" width="10.4" height="13.4"/>' +
+       diente(63.5, 12.6, 8.4, 'trazo-f') +
+       '<text class="t-viaja" x="5" y="33">' + esc(s.viaja) + '</text>' +
+       '<line class="trazo-f" x1="5" y1="44" x2="70" y2="44"/>' +
+       '</g>';
+  // Trasera, girada 180° alrededor de su centro: con el sobre montado (solapa arriba) se lee derecha.
+  // Coordenadas (u, v) de la trasera vista montada: v 0–20 queda bajo la solapa; el texto va en v 22–48.
+  g += '<g transform="translate(83 120) rotate(180)">' +
+       '<g transform="rotate(-3 37.5 32.5)"><rect class="trazo-f" x="12" y="25.5" width="51" height="13" rx="1.2"/>' +
+       '<rect class="trazo" x="13.2" y="26.7" width="48.6" height="10.6" rx=".7"/>' +
+       '<text class="t-fragil" x="37.5" y="33.6" text-anchor="middle">' + esc(s.fragil) + '</text></g>' +
+       '<text class="t-web" x="37.5" y="46.5" text-anchor="middle">' + esc(s.web) + '</text>' +
+       '</g>';
+  // Solapa, también girada: al plegarla sobre la trasera, su punta queda abajo. Un lacre de trazo.
+  g += '<g transform="translate(83 20) rotate(180)">' +
+       '<circle class="trazo-f" cx="37.5" cy="10" r="5.4"/><circle class="trazo" cx="37.5" cy="10" r="4.3"/>' +
+       estrella(37.5, 10.3, 2.6) + '</g>';
+  // «PEGA» en las pestañas (quedan dentro del sobre).
+  g += '<text class="t-pega" transform="translate(4.6 95) rotate(-90)" text-anchor="middle">' + esc(s.pega) + '</text>';
+  g += '<text class="t-pega" transform="translate(86.4 95) rotate(90)" text-anchor="middle">' + esc(s.pega) + '</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91 120" role="img" aria-label="Sobre para recortar">' + g + '</svg>';
+}
+
+function muestraLinea(discontinua) {
+  return '<svg width="12mm" height="2mm" viewBox="0 0 12 2"><line x1="0" y1="1" x2="12" y2="1" class="' + (discontinua ? 'pliegue' : 'corte') + '"/></svg>';
+}
+function muestraPega() {
+  return '<svg width="5mm" height="4mm" viewBox="0 0 5 4"><path class="corte" d="M.3 .3L4.2 1V3L.3 3.7Z"/></svg>';
+}
+var TIJERAS = '<svg width="6mm" height="4mm" viewBox="0 0 6 4"><g class="trazo"><circle cx="1" cy="1" r=".75"/><circle cx="1" cy="3" r=".75"/><path d="M1.6 1.4L5.8 3.3M1.6 2.6L5.8 .7"/></g></svg>';
+
+function justificante() {
+  var j = T.justi;
+  function hueco(p) { return typeof p === 'number' ? '<span class="hueco" style="width:' + p + 'mm"></span>' : p === '\n' ? '<br>' : esc(p); }
+  var f = j.frase.map(hueco).join(' ').replace(/ ,/g, ',').replace(/ <br> /g, '<br>');
+  var firma = hueco(j.firma[0]) + ' ' + hueco(j.firma[1]) + '&emsp;&emsp;' + hueco(j.firma[2]) + ' ' + hueco(j.firma[3]);
+  var emblema = '<svg viewBox="0 0 26 26"><circle class="trazo-f" cx="13" cy="13" r="12.2"/><circle class="trazo" cx="13" cy="13" r="10.6"/>' + diente(13, 13.4, 11, 'trazo-f') + '</svg>';
+  return '<div class="justi"><div class="justi-in">' +
+    '<div class="cab">' + emblema + '<div><div class="cab-ofi">' + esc(j.oficina) + '</div><div class="cab-tit">' + esc(j.titulo) + '</div></div></div>' +
+    '<p class="para">' + esc(j.para) + '</p>' +
+    '<p class="frase">' + f + '</p>' +
+    '<div class="cuerpo"><div class="cuerpo-txt">' +
+      '<div class="marca"><span class="caja"></span><span>' + esc(j.dentro) + '</span></div>' +
+      '<div class="marca"><span class="caja"></span><span>' + esc(j.perdido) + '</span></div>' +
+      '<p class="valiente">' + esc(j.valiente) + '</p>' +
+      '<p class="firma">' + firma + '</p>' +
+    '</div><div class="sello">' + esc(j.sello) + '</div></div>' +
+    '<div class="tira"><p>' + esc(j.tira[0]) + '<br>' + esc(j.tira[1]) + '<b>' + esc(j.tira[2]) + '</b></p><img src="' + j.qr + '" alt=""></div>' +
+  '</div></div>';
+}
+
+var h1 = '<section class="hoja"><div class="area">' +
+  '<div class="leyenda"><span>' + muestraLinea(false) + esc(T.leyenda[0]) + '</span><span>' + muestraLinea(true) + esc(T.leyenda[1]) + '</span><span>' + muestraPega() + esc(T.leyenda[2]) + '</span></div>' +
+  '<div class="sobres">' + sobre() + sobre() + sobre() + sobre() + '</div>' +
+  '</div></section>';
+var h2 = '<section class="hoja"><div class="area"><div class="justis">' + justificante() +
+  '<div class="medio">' + TIJERAS + esc(T.justi.corta) + '</div>' + justificante() + '</div></div></section>';
+document.write(h1 + h2);
+</script>
+</body>
+</html>
