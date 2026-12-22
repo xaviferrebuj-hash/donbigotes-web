@@ -69,7 +69,7 @@ Rama aparte `web/certificado-sin-moneda-22dic` (T5), también desde `253af45` y 
   2. «Llena la constancia a mano, marca si va el diente o si se perdió, y fírmala.»
   3. «Las dos cosas a la mochila, y avisa a la familia a la salida.»
 - **H2:** «El sobre del Ratón Pérez para imprimir» y «La constancia del diente».
-- **Sobre:** «Cuatro sobres por hoja, cada uno de una sola pieza: se recorta por la línea continua, se pliega por la discontinua y se pegan las dos pestañas. Al frente, «Para el Ratón Pérez» y una línea para su nombre; atrás, «Frágil: diente de leche».» Pie de imagen: «El sobre ya armado, al frente y atrás.»
+- **Sobre:** «Cuatro sobres por hoja, cada uno de una sola pieza: se recorta por la línea continua, se dobla por la discontinua y se pegan las dos pestañas. Al frente, «Para el Ratón Pérez» y una línea para su nombre; atrás, «Frágil: diente de leche».» Pie de imagen: «El sobre ya armado, al frente y atrás.»
 - **Constancia:** «Dos por hoja, con el encabezado de la Oficina y un recuadro para el sello de la escuela. Marcas si el diente va en el sobre o si se perdió y la firmas: así queda constancia de que se cayó en la escuela.»
 - **Consejo:** «Imprime una hoja de cada una y guárdalas recortadas en el cajón.»
 - **Preguntas:**
@@ -94,14 +94,22 @@ Rama aparte `web/certificado-sin-moneda-22dic` (T5), también desde `253af45` y 
 - **Imágenes:** quedan en blanco, sin «Martina», para que enseñen lo que se descarga.
 
 ## Qué falta o decide Xavi
-- **Fuentes de la nota: NO verificadas con WebFetch.** Desde esta sesión no resuelven `enfamilia.aeped.es` ni `www.healthychildren.org`: la red de la nube no las deja pasar. Las he dejado como venían en el encargo.
+- **Fuentes de la nota** (cerrado en «Retoques»: las dos páginas enlazan ya a la AAP)**: NO verificadas con WebFetch.** Desde esta sesión no resuelven `enfamilia.aeped.es` ni `www.healthychildren.org`: la red de la nube no las deja pasar. Las he dejado como venían en el encargo.
   - Con el buscador, la de la AAP existe con ese título en español y dice que hay que ir al dentista o a urgencias de inmediato.
   - De la AEP no he podido confirmar ni el contenido ni la ruta exacta. El buscador da `enfamilia.aeped.es/temas-salud/golpes-en-dientes` y no `/prevencion/…`.
   - **Ábrelas tú antes del merge.**
 - **Evento nuevo de Plausible**, sin propiedades: «Descarga sobre clase ES» y «Descarga sobre clase 419», al pulsar cualquiera de los dos botones de descarga. Tienes que decidir si se queda. Si sí, hay que crear los objetivos en Plausible.
 - **Canal nuevo:** quien entra por el QR lleva `utm_source=cole&utm_medium=papel` hasta Play (`js/enlaces-app.js` lo copia en el referrer). `cole` no está en la lista cerrada de canales de `comprobar-atribucion.js` ni del TRACKING. No falla nada, porque la comprobación solo mira enlaces fijos. Decide si lo añades.
-- **Leyenda del PDF en es-419:** dice «Pliega», como pide el encargo. En Latinoamérica es más natural «Dobla». Es un cambio de una palabra en `TEXTOS` si lo quieres.
+- **Leyenda del PDF en es-419** (cerrado en «Retoques»: ya dice «Dobla»)**:** dice «Pliega», como pide el encargo. En Latinoamérica es más natural «Dobla». Es un cambio de una palabra en `TEXTOS` si lo quieres.
 - **Certificado (T5):** mantiene «un certificado oficial», como manda el encargo. Ojo con la regla de marca de no usar «oficial», por si prefieres quitarlo también.
 - **Avisos técnicos:**
   - `tools/actualiza-fechas.sh` usa el `sed -i ''` de macOS y en Linux falla antes de escribir nada. Lo he pasado con un envoltorio de GNU sed fuera del repo, sin tocar el script.
   - Las tipografías van incrustadas como Type 3, porque Chromium no incrusta de otra forma las fuentes variables. Se imprimen bien, pero es distinto de los PDF anteriores (CID TrueType).
+
+## Retoques (22-dic-2026, segundo encargo)
+- **ES, nota de seguridad:** el enlace a `enfamilia.aeped.es` pasa al mismo de es-419 (healthychildren.org, «First-Aid-for-a-Knocked-Out-Permanent-Tooth»), con el texto «Qué hacer, según la Academia Americana de Pediatría». El resto de la nota, igual. Prueba y `.md` al día. Commit `1398c25`.
+- **es-419, «Pliega» → «Dobla»:** en la leyenda del PDF (`TEXTOS` de es-419) y «se dobla por la discontinua» en la página. Regenerados solo `descargas/sobre-y-constancia-diente-en-la-escuela.pdf` y `pdf-es-419-hoja1-150ppp.jpg` (las imágenes webp no llevan la leyenda y no se han tocado). Commit `c760782`.
+- **PDF de España, sha256:** antes `af00eb29be8c2682daa23a3f0b9e0d642798dfdeee2e6c5120f060617b773cb3`, después `af00eb29be8c2682daa23a3f0b9e0d642798dfdeee2e6c5120f060617b773cb3`. Igual: no ha cambiado ni un byte.
+- **Pruebas:** build con github-pages 233 (Jekyll 3.10) sin errores; `prueba_diente_en_clase.js` **174 de 174**; `hreflang.py --check` OK (50 páginas). Los dos QR del PDF de es-419 llevan a `https://donbigotes.app/es-419/c/?utm_source=cole&utm_medium=papel&utm_campaign=cole`, leídos a 150 ppp en gris con zxing y con OpenCV.
+- **Fechas:** sin pase; las dos páginas ya eran del 22-dic y seguirían igual.
+- **Sin tocar:** el evento de descarga, «certificado oficial» y la rama del certificado. Sin merge a main. ElevenLabs 0, fal 0.
