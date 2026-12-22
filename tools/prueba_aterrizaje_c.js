@@ -1,4 +1,5 @@
 // Comprobaciones de /c/ y /es-419/c/ (aterrizaje de lo que comparte la app, 21-dic-2026).
+// 22-dic-2026: titular «cole» (QR del justificante del diente en clase, utm_source=cole&utm_medium=papel&utm_campaign=cole).
 // Uso: node tools/prueba_aterrizaje_c.js <base> [dir-capturas]
 //   base: http://127.0.0.1:8765 (jekyll build + python3 -m http.server en _site) o https://donbigotes.app
 // No manda nada a Plausible: corta las peticiones a plausible.io. Sale != 0 si algo falla.
@@ -20,6 +21,7 @@ const ESPERADO = {
     diploma: ['Te han enseñado el Diploma de Valentía del Ratoncito Pérez.', 'Empieza por la carta de tu peque: con su nombre, en un minuto.'],
     video: ['Te han enseñado un vídeo desde la Oficina del Ratoncito Pérez.', 'Empieza por la carta de tu peque: con su nombre, en un minuto.'],
     pergamino: ['Te han enseñado la Proclama de Cumpleaños del Ratoncito Pérez.', 'Y cuando se le caiga un diente, su carta: con su nombre, en un minuto.'],
+    cole: ['Hoy se le ha caído un diente en el cole.', 'Esta noche, la carta del Ratoncito con su nombre, en un minuto.'],
   },
   'es-419': {
     general: ['Te enseñaron una carta del Ratón Pérez.', 'La de tu hijo o hija, con su nombre, en un minuto.'],
@@ -27,11 +29,14 @@ const ESPERADO = {
     diploma: ['Te enseñaron el Diploma de Valentía del Ratón Pérez.', 'Empieza por la carta de tu hijo o hija: con su nombre, en un minuto.'],
     video: ['Te enseñaron un video desde la Oficina del Ratón Pérez.', 'Empieza por la carta de tu hijo o hija: con su nombre, en un minuto.'],
     pergamino: ['Te enseñaron la Proclama de Cumpleaños del Ratón Pérez.', 'Y cuando se le caiga un diente, su carta: con su nombre, en un minuto.'],
+    cole: ['Hoy se le cayó un diente en la escuela.', 'Esta noche, la carta del Ratón Pérez con su nombre, en un minuto.'],
   },
 };
 
 // null = sin utm; el resto, utm_campaign. «cancion» y los raros caen al titular general.
-const CAMPANAS = [null, 'carta', 'invitacion', 'pillado', 'diploma', 'video', 'pergamino', 'cancion', 'diario', '<img src=x onerror=alert(1)>', 'PILLADO', 'toString', '__proto__'];
+const CAMPANAS = [null, 'carta', 'invitacion', 'pillado', 'diploma', 'video', 'pergamino', 'cole', 'COLE', 'cancion', 'diario', '<img src=x onerror=alert(1)>', 'PILLADO', 'toString', '__proto__'];
+// La dirección exacta del QR del papel de clase (tools/sobres_clase.py).
+const QR_COLE = { es: '/c/?utm_source=cole&utm_medium=papel&utm_campaign=cole', 'es-419': '/es-419/c/?utm_source=cole&utm_medium=papel&utm_campaign=cole' };
 const VISTAS = [{ width: 360, height: 800 }, { width: 390, height: 844 }];
 
 let fallos = 0, pruebas = 0;
@@ -81,6 +86,25 @@ async function contexto(browser, vista, ua, escala) {
       ok(ancho <= vista.width, `${lang} ${vista.width} ${c}: scroll horizontal (${ancho})`);
       if (c === 'carta' && vista.width === 360) resumen.push(`${lang} 360: botón acaba en y=${Math.round(btn.y + btn.height)}, enlace en y=${Math.round(enl.y + enl.height)}`);
       if (c === 'pillado' && vista.width === 360) resumen.push(`${lang} 360 pillado: botón acaba en y=${Math.round(btn.y + btn.height)}, enlace en y=${Math.round(enl.y + enl.height)}`);
+      if (c === 'cole' && vista.width === 360) resumen.push(`${lang} 360 cole: botón acaba en y=${Math.round(btn.y + btn.height)}, enlace en y=${Math.round(enl.y + enl.height)}`);
+    }
+    // Con la dirección exacta del QR: titular «cole», botón y enlace sin bajar en 360×800 y la URL intacta.
+    {
+      const u = BASE + QR_COLE[lang];
+      await page.goto(u, { waitUntil: 'load' });
+      await page.waitForTimeout(250);
+      const h = await page.$eval('#titular', el => [el.firstChild.textContent, el.lastChild.textContent]);
+      ok(h[0] === ESPERADO[lang].cole[0] && h[1] === ESPERADO[lang].cole[1], `${lang} ${vista.width} QR cole: titular «${h.join(' ')}»`);
+      ok(page.url() === u, `${lang} ${vista.width} QR cole: la URL cambió a ${page.url()}`);
+      if (vista.width === 360) {
+        const btn = await page.locator('.hero-cta').first().boundingBox();
+        const enl = await page.locator('.sin-instalar').first().boundingBox();
+        ok(btn && btn.y >= 0 && btn.y + btn.height <= vista.height, `${lang} 360 QR cole: botón fuera del primer pantallazo (${btn && Math.round(btn.y + btn.height)})`);
+        ok(enl && enl.y + enl.height <= vista.height, `${lang} 360 QR cole: enlace «sin instalar» fuera del primer pantallazo (${enl && Math.round(enl.y + enl.height)})`);
+        resumen.push(`${lang} 360 QR cole: botón acaba en y=${Math.round(btn.y + btn.height)}, enlace en y=${Math.round(enl.y + enl.height)}`);
+      }
+      const ancho = await page.evaluate(() => document.documentElement.scrollWidth);
+      ok(ancho <= vista.width, `${lang} ${vista.width} QR cole: scroll horizontal (${ancho})`);
     }
     ok(errores.length === 0, `${lang} ${vista.width}: errores JS ${errores.join(' | ')}`);
     ok((ctx._plausible || 0) > 0, `${lang} ${vista.width}: no se pidió el script de Plausible`);
@@ -143,7 +167,7 @@ async function contexto(browser, vista, ua, escala) {
   // 4) Capturas para Xavi (escala 2): 360×800 y 390×844, ES y es-419, carta y pillado; y página entera en 390.
   if (OUT) {
     fs.mkdirSync(OUT, { recursive: true });
-    for (const lang of ['es', 'es-419']) for (const c of ['carta', 'pillado']) for (const vista of VISTAS) {
+    for (const lang of ['es', 'es-419']) for (const c of ['carta', 'pillado', 'cole']) for (const vista of VISTAS) {
       const ctx = await contexto(browser, vista, UA.android, 2);
       const page = await ctx.newPage();
       await page.goto(url(lang, c), { waitUntil: 'load' });
