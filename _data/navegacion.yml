@@ -78,7 +78,7 @@ es-419:
       enlaces:
         - { texto: App del Ratón Pérez, url: /es-419/app-raton-perez/ }
         - { texto: Mensaje de voz, url: /es-419/voz-raton-perez/ }
-        - { texto: Video desde su Oficina, url: /video-raton-perez/ }
+        - { texto: Video desde su Oficina, url: /es-419/video-raton-perez/ }
         - { texto: Foto junto a tu hijo, url: /es-419/foto-raton-perez/ }
         - { texto: Fotomontaje «¡Pillado!», url: /es-419/fotomontaje-raton-perez/ }
         - { texto: Diploma de Valentía, url: /es-419/diploma-raton-perez/ }

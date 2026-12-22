@@ -6,11 +6,11 @@ Personalizada con el nombre de tu peque y el sello de la Oficina. La tienes list
 
 Sin registro · Lista en 1 minuto · Gratis
 
-La carta cambia según la edad de tu peque: con 3-4 años es corta y llena de dibujos; a partir de 7, la carta clásica de la Oficina.
-
 - [Descargar carta gratis (PDF, A4)](https://donbigotes.app/descargas/carta-ratoncito-perez.pdf)
 
 - [Versión Latinoamérica: Ratón Pérez (PDF)](https://donbigotes.app/descargas/carta-raton-perez.pdf)
+
+La carta cambia según la edad de tu peque: con 3-4 años es corta y llena de dibujos; a partir de 7, la carta clásica de la Oficina.
 
 La carta con su nombre, en un minuto y gratis
 
@@ -18,11 +18,27 @@ Escribe el nombre de tu peque y descarga la carta del Ratoncito lista para impri
 
 ¿Sin impresora? En la app, el Ratoncito [dice su nombre con su propia voz](https://donbigotes.app/voz-raton-perez/).
 
+En la app · Pack Mágico
+
+Que el Ratoncito le diga su nombre
+
+En la app Don Bigotes, el Ratoncito Pérez le dice su nombre con su propia voz (386 nombres grabados) y lo escuchas antes de pagar.
+
+Es del Pack Mágico, de pago: 4,99 € en un único pago.
+
+¿Estás en el ordenador? Escanéalo con el móvil para descargar la app.
+
+[Así es la nota de voz](https://donbigotes.app/voz-raton-perez/)
+
+Así sale con el nombre «Martina» (carta de 7 o más años).
+
 Descarga gratis la carta del Ratoncito Pérez en PDF, lista para imprimir en A4, o créala personalizada con el nombre de tu hijo en un minuto. Descarga directa, sin registro. La carta llega firmada y sellada por la Oficina del Ratoncito; también puedes [descargar el sello y la firma sueltos](https://donbigotes.app/firma-sello-raton-perez/) para pegarlos en una carta escrita por ti. En Latinoamérica el personaje se conoce como Ratón Pérez o Ratón de los Dientes: hay versión propia para descargar.
 
 ## El texto de la carta del Ratoncito Pérez
 
 Este es el texto de la carta en PDF. Si la creas con el nombre de tu peque, cambia según su edad.
+
+Así es el PDF que se descarga, en A4. [Descargar la carta en PDF](https://donbigotes.app/descargas/carta-ratoncito-perez.pdf)
 
 Oficina del Ratoncito Pérez · Departamento de Dientes de Leche · desde 1894
 
@@ -98,7 +114,7 @@ En donbigotes.app: escribes el nombre, se genera la carta y la imprimes o guarda
 
 - [Se ha tragado el diente](https://donbigotes.app/se-ha-tragado-el-diente/)
 
-Última actualización: 21 de diciembre de 2026
+Última actualización: 22 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

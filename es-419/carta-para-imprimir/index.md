@@ -16,11 +16,27 @@ Escribe el nombre de tu hijo o hija y descarga la carta lista para imprimir. Sin
 
 ¿Sin impresora? En la app, el Ratón Pérez [dice su nombre con su propia voz](https://donbigotes.app/es-419/voz-raton-perez/).
 
+En la app · Pack Mágico
+
+Que el Ratón Pérez le diga su nombre
+
+En la app Don Bigotes, el Ratón Pérez le dice su nombre con su propia voz (386 nombres grabados, con acento de España) y lo escuchas antes de pagar.
+
+Es del Pack Mágico, de pago: un solo pago, al precio local de la tienda.
+
+¿Estás en la computadora? Escanéalo con el celular para descargar la app.
+
+[Así es la nota de voz](https://donbigotes.app/es-419/voz-raton-perez/)
+
+Así sale con el nombre «Martina» (carta de 7 años o más).
+
 Descarga gratis la carta del Ratón Pérez (también llamado Ratón de los Dientes) en PDF, lista para imprimir, o créala personalizada con el nombre de tu hijo en un minuto. Descarga directa, sin registro. La carta llega firmada y sellada por la Oficina del Ratón Pérez; también puedes [descargar el sello y la firma sueltos](https://donbigotes.app/es-419/firma-sello-raton-perez/) para pegarlos en una carta escrita por ti. En España el personaje se conoce como Ratoncito Pérez: también hay una versión con ese nombre para descargar.
 
 ## El texto de la carta del Ratón Pérez
 
 Este es el texto de la carta en PDF. Si la creas con el nombre de tu hijo o hija, cambia según su edad.
+
+Así es el PDF que se descarga, listo para imprimir. [Descargar la carta en PDF](https://donbigotes.app/descargas/carta-raton-perez.pdf)
 
 Oficina del Ratón Pérez · Departamento de Dientes de Leche · desde 1894
 
@@ -98,7 +114,7 @@ En donbigotes.app: escribes el nombre, se genera la carta y la imprimes o guarda
 
 - [Se tragó el diente](https://donbigotes.app/es-419/se-trago-el-diente/)
 
-Última actualización: 21 de diciembre de 2026
+Última actualización: 22 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

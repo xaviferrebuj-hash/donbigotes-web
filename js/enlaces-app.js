@@ -125,12 +125,17 @@
 
   // Atribución App Store (informe de campañas de App Store Connect): pt/ct/mt
   // viajan en el href del HTML de cada página (ct = grupo: web-producto,
-  // web-home, web-imprimibles, web-existe, web-419 o web-otras). La URL base manda desde ENLACES; la consulta
-  // se traspasa del primer enlace a App Store de la página que la lleve.
-  function conCampanaApple(url) {
+  // web-home, web-imprimibles, web-existe, web-419 o web-otras, o la campaña de un bloque,
+  // p. ej. carta-imprimir). La URL base manda desde ENLACES; la consulta es la del propio
+  // enlace y, si no la lleva, la del enlace a App Store más cercano (22-dic-2026: antes era
+  // el primero de la página, y el bloque «paso a la app», que va antes, se quedaba los clics del de abajo).
+  function conCampanaApple(url, el) {
     if (!/apps\.apple\.com\//i.test(url || "") || url.indexOf("?") !== -1) return url;
-    var donante = document.querySelector('a[href*="apps.apple.com"][href*="ct="]');
-    var consulta = donante && /\?([^#]*)/.exec(donante.getAttribute("href"));
+    var consulta = /apps\.apple\.com\/[^?#]*\?([^#]*\bct=[^#]*)/i.exec((el && el.getAttribute("href")) || "");
+    for (var n = el && el.parentNode; !consulta && n && n.querySelector; n = n.parentNode) {
+      var donante = n.querySelector('a[href*="apps.apple.com"][href*="ct="]');
+      if (donante) consulta = /\?([^#]*)/.exec(donante.getAttribute("href"));
+    }
     return consulta ? url + "?" + consulta[1] : url;
   }
 
@@ -201,7 +206,7 @@
         ref = /[?&]referrer=([^&]*)/i.exec(actual);
         if (ref) url += (url.indexOf("?") === -1 ? "?" : "&") + "referrer=" + ref[1];
       }
-      el.setAttribute("href", conIdioma(conReferrer(conCampanaApple(url), utm, pisar)));
+      el.setAttribute("href", conIdioma(conReferrer(conCampanaApple(url, el), utm, pisar)));
       if (/^https?:/i.test(url)) {
         el.setAttribute("target", "_blank");
         el.setAttribute("rel", "noopener");

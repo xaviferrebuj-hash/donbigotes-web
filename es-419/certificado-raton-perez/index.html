@@ -52,7 +52,7 @@
 {"@type":"WebSite","name":"Don Bigotes","url":"https://donbigotes.app/","inLanguage":"es-419"},
 {"@type":"Organization","name":"Don Bigotes","url":"https://donbigotes.app/","logo":"https://donbigotes.app/og.png","sameAs":["https://www.youtube.com/@DonBigotesapp","https://es.pinterest.com/donbigotesapp/","https://www.instagram.com/donbigotesapp"]},
 {"@type":"SoftwareApplication","name":"Don Bigotes","applicationCategory":"LifestyleApplication","operatingSystem":"Android, iOS","installUrl":"https://play.google.com/store/apps/details?id=es.donbigotes.app&hl=es_419","downloadUrl":["https://play.google.com/store/apps/details?id=es.donbigotes.app&hl=es_419","https://apps.apple.com/app/id6798414411"],"inLanguage":"es-419","description":"Aplicación para crear la carta del Ratón Pérez personalizada con el nombre de tu hijo o hija para la noche del diente. Incluye una carta gratuita en PDF y un Pack Mágico opcional con nota de voz, fotomontaje y diploma de valentía.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","name":"Don Bigotes"}}
-,{"@type":"WebPage","url":"https://donbigotes.app/es-419/certificado-raton-perez/","dateModified":"2026-11-06","inLanguage":"es-419","primaryImageOfPage":{"@id":"https://donbigotes.app/assets/img/certificado/certificado-raton-perez-para-imprimir.jpg"}}
+,{"@type":"WebPage","url":"https://donbigotes.app/es-419/certificado-raton-perez/","dateModified":"2026-12-22","inLanguage":"es-419","primaryImageOfPage":{"@id":"https://donbigotes.app/assets/img/certificado/certificado-raton-perez-para-imprimir.jpg"}}
 ,{"@type":"ImageObject","@id":"https://donbigotes.app/assets/img/certificado/certificado-raton-perez-para-imprimir.jpg","contentUrl":"https://donbigotes.app/assets/img/certificado/certificado-raton-perez-para-imprimir.jpg","name":"Certificado del Ratón Pérez para imprimir, en blanco","description":"Certificado gratis del Ratón Pérez en A4, en blanco: «Otorgado a» y la fecha para llenar a mano, con la firma del Ratón Pérez y el sello de cera. También en PDF.","encodingFormat":"image/jpeg","width":1240,"height":1754,"creator":{"@type":"Organization","name":"Don Bigotes"},"creditText":"Don Bigotes","copyrightNotice":"Don Bigotes","license":"https://donbigotes.app/es-419/certificado-raton-perez/","acquireLicensePage":"https://donbigotes.app/es-419/certificado-raton-perez/"}
 ]}
 </script>
@@ -180,8 +180,6 @@ img{display:block;max-width:100%}
   .form-row .btn-gold{width:100%}
   .badge{min-width:0;flex:1 1 100%;justify-content:center}
 }
-.hero-cta{margin-top:26px;font-size:1.08rem;padding:16px 32px}
-.hero-note{margin-top:13px;font-size:.84rem;color:var(--mist);letter-spacing:.02em}
 .gen-overlay{position:fixed;inset:0;z-index:50;display:none;align-items:flex-start;justify-content:center;background:rgba(11,20,55,.62);backdrop-filter:blur(4px);padding:28px 16px;overflow-y:auto}
 .gen-overlay.open{display:flex}
 .gen-box{position:relative;width:100%;max-width:560px;background:var(--paper);border-radius:22px;box-shadow:0 40px 90px rgba(0,0,0,.5);padding:clamp(24px,4vw,40px);margin:auto}
@@ -302,10 +300,7 @@ img{display:block;max-width:100%}
       </div>
       <script>(function(){var a=document.currentScript.previousElementSibling.querySelector('.carta-minuto-b');a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0){plausible('Crear carta - clic');return;}e.preventDefault();var ido=false;function ir(){if(!ido){ido=true;location.href=a.href;}}plausible('Crear carta - clic',{callback:ir});setTimeout(ir,800);});})();</script>
       <p class="sub">Cuando un niño pierde un diente y se lo entrega al Ratón Pérez, se merece algo más que una moneda: un certificado oficial de la Oficina del Ratón, con su nombre, la fecha y su título de Guardián o Guardiana de Sonrisas. Aquí lo tienes gratis, con su nombre ya impreso o en blanco para llenarlo a mano. Con la app Don Bigotes, además, el Ratón Pérez dice su nombre con su propia voz.</p>
-      <div class="badges" style="justify-content:flex-start;margin-top:8px">
-        <a class="btn-gold hero-cta" data-enlace="playstore" href="https://play.google.com/store/apps/details?id=es.donbigotes.app&amp;referrer=utm_source%3Dweb%26utm_medium%3Dweb-contenido%26utm_campaign%3Dcertificado-raton-perez-latam&amp;hl=es_419" target="_blank" rel="noopener" style="text-decoration:none">&#128242; Descargar la app gratis</a>
-      </div>
-      <p class="hero-note">Gratis en la app: la carta con su nombre, el diario de dientes y los dos primeros capítulos del cuento.</p>
+      {% include paso-app.html lang="es-419" campana="certificado-419" nota="Gratis en la app: la carta con su nombre, el diario de dientes y los dos primeros capítulos del cuento." %}
     </div>
     <div class="letter-stage">
       <div class="glow"></div>
@@ -391,7 +386,7 @@ img{display:block;max-width:100%}
         <a class="btn-ghost" href="/viaje-del-diente/" style="text-decoration:none">El viaje del diente completo</a>
         <a class="btn-ghost" href="/es-419/voz-raton-perez/" style="text-decoration:none">La nota de voz</a>
         <a class="btn-ghost" href="/es-419/foto-raton-perez/" style="text-decoration:none">La foto &laquo;&iexcl;pillado!&raquo;</a>
-        <a class="btn-ghost" href="/video-raton-perez/" style="text-decoration:none">El video</a>
+        <a class="btn-ghost" href="/es-419/video-raton-perez/" style="text-decoration:none">El video</a>
         <a class="btn-ghost" href="/es-419/app-raton-perez/" style="text-decoration:none">Todo en una app</a>
     </div>
   </div>
@@ -409,7 +404,7 @@ img{display:block;max-width:100%}
 <div class="night sky">
   <span class="moon"></span>
   <div class="wrap">
-<p class="fecha-actualizacion">Última actualización: 6 de noviembre de 2026</p>
+<p class="fecha-actualizacion">Última actualización: 22 de diciembre de 2026</p>
     {% include pie.html lang="es-419" %}
   </div>
 </div>
