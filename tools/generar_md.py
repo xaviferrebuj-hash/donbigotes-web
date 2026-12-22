@@ -39,6 +39,7 @@ PAGINAS = [
     "el-ratoncito-perez-no-ha-venido", "es-419/el-raton-perez-no-vino",
     "diente-perdido-ratoncito-perez", "es-419/diente-perdido-raton-perez",
     "se-ha-tragado-el-diente", "es-419/se-trago-el-diente",
+    "diente-caido-en-clase", "es-419/diente-caido-en-la-escuela",
     "privacidad",
     "terminos",
 ]

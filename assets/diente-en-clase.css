@@ -1,0 +1,26 @@
+/* «Se le ha caído un diente en clase» (22-dic-2026): /diente-caido-en-clase/ y /es-419/diente-caido-en-la-escuela/.
+   Va después de /assets/carta-situacion.css (banda noche, pasos, preguntas y enlaces sit-*); aquí solo lo propio:
+   la línea bajo el botón, el enlace de la nota de seguridad, las dos imágenes del PDF y la impresión. */
+
+/* Banda noche: la línea bajo el botón y el enlace de la nota */
+.clase-micro{margin-top:10px;font-size:.92rem;line-height:1.45;color:var(--mist)}
+.sit-hero .sit-ir + .clase-micro{margin-top:12px}
+.sit-nota a{color:inherit;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+/* El sobre y el justificante, tal como salen del PDF */
+.clase-pieza{max-width:760px;margin:0 auto}
+.clase-fig{margin:0 auto}
+.clase-fig img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--paper-edge);background:#FBF7EC;box-shadow:0 18px 40px -24px rgba(58,46,34,.45)}
+.clase-fig.justi{max-width:620px}
+.clase-fig figcaption{margin-top:10px;font-size:.9rem;line-height:1.45;color:var(--ink-soft);text-align:center}
+.clase-txt{max-width:62ch;margin:18px auto 0;color:var(--ink);line-height:1.6}
+.clase-consejo{max-width:62ch;margin:26px auto 0;padding:13px 16px;border-radius:var(--radio-tarjeta);background:#fff;border:1px dashed var(--gold-deep);color:var(--ink);text-align:center}
+.clase-consejo b{color:var(--enlace)}
+.sit-acciones a.btn-gold{display:inline-block;text-decoration:none}
+
+/* Impresión: carta-situacion.css deja en la hoja solo la carta (#carta), y aquí no hay carta.
+   Se imprime el cuerpo de la página (sin cabecera, pie ni bloque de la app); para las hojas buenas, el PDF. */
+@media print{
+  body.papel main.sit-main > :not(#carta){display:block !important}
+  body.papel main.sit-main > section:has(#cta-app),body.papel main.sit-main .sit-acciones{display:none !important}
+}
