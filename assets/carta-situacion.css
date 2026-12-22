@@ -84,7 +84,7 @@ h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;font-weight:700;l
 /* Cierre, sello y firma: el cierre y la firma a la derecha, el sello a la izquierda a su altura.
    Las imágenes llevan un velo claro: darken se queda con el trazo y deja pasar el papel. */
 .carta-sit .cs-cierre{float:right;clear:right;width:58%;margin:20px 0 0;padding-right:10px;text-align:right;font-family:'Caveat',cursive;font-weight:500;font-size:var(--cierre);color:#2B2A3A}
-.carta-sit .cs-sello{float:left;clear:left;width:27%;max-width:104px;margin-top:24px;mix-blend-mode:darken;filter:brightness(1.08)}
+.carta-sit .cs-sello{float:left;clear:left;width:27%;max-width:104px;height:auto;aspect-ratio:1/1;margin-top:24px;mix-blend-mode:darken;filter:brightness(1.08)}
 .carta-sit .cs-firma{float:right;clear:right;width:52%;max-width:190px;margin-top:2px;mix-blend-mode:darken;filter:brightness(1.08)}
 .carta-sit .cs-pie{display:flex;justify-content:space-between;align-items:flex-end;clear:both;margin:8px -8px 0 -4px}
 .carta-sit .cs-rosa{width:var(--rosa);margin-bottom:3px}
