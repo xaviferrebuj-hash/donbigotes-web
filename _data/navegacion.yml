@@ -25,6 +25,7 @@ es:
         - { texto: Certificado del primer diente, url: /certificado-raton-perez/ }
         - { texto: Firma y sello, url: /firma-sello-raton-perez/ }
         - { texto: Diario de dientes de leche, url: /diario-dientes-de-leche/ }
+        - { texto: Sobre y justificante para clase, url: /diente-caido-en-clase/ }
     - titulo: La app
       enlaces:
         - { texto: App del Ratoncito Pérez, url: /app-raton-perez/ }
@@ -74,6 +75,7 @@ es-419:
         - { texto: Certificado del primer diente, url: /es-419/certificado-raton-perez/ }
         - { texto: Firma y sello, url: /es-419/firma-sello-raton-perez/ }
         - { texto: Diario de dientes de leche, url: /es-419/diario-dientes-de-leche/ }
+        - { texto: Sobre y constancia para la escuela, url: /es-419/diente-caido-en-la-escuela/ }
     - titulo: La app
       enlaces:
         - { texto: App del Ratón Pérez, url: /es-419/app-raton-perez/ }
