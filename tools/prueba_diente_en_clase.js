@@ -82,6 +82,12 @@ function ok(cond, msg) { pruebas++; if (!cond) { fallos++; console.log('FALLO  '
 const norm = s => (s || '').replace(/\s+/g, ' ').trim();
 function hojas(pdf) { return (pdf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length; }
 const resumen = [];
+// Para las capturas de página entera: todas las imágenes cargadas y decodificadas (las «lazy» no cargan solas).
+async function cargarImagenes() {
+  const imgs = [...document.querySelectorAll('img')];
+  imgs.forEach(i => { i.loading = 'eager'; });
+  await Promise.all(imgs.map(i => (i.complete ? Promise.resolve() : new Promise(r => { i.addEventListener('load', r); i.addEventListener('error', r); })).then(() => i.decode().catch(() => {}))));
+}
 
 function leerQR(png) {
   const py = 'import sys, cv2, zxingcpp, json\nfrom PIL import Image\n' +
@@ -263,20 +269,20 @@ function cajaTinta(png, dpi) {
       await ctx.route(/plausible\.io/, r => r.abort());
       const page = await ctx.newPage();
       await page.goto(BASE + '/' + P.ruta, { waitUntil: 'load' });
-      await page.evaluate(async () => { for (const i of document.querySelectorAll('img')) { i.loading = 'eager'; } window.scrollTo(0, document.body.scrollHeight); await new Promise(r => setTimeout(r, 400)); window.scrollTo(0, 0); });
+      await page.evaluate(cargarImagenes);
       await page.waitForTimeout(600);
       const f = path.join(TMP, P.lang + '-390-entera.png');
       await page.screenshot({ path: f, fullPage: true });
       tiras.push(f);
-      await page.screenshot({ path: path.join(OUT, 'movil-390-' + P.lang + '-primer-pantallazo.png') });
+      await page.screenshot({ path: path.join(OUT, 'movil-390-' + P.lang + '-primer-pantallazo.jpg'), quality: 85 });
       await ctx.close();
       const pc = await browser.newContext({ viewport: { width: 1280, height: 800 } });
       await pc.route(/plausible\.io/, r => r.abort());
       const p2 = await pc.newPage();
       await p2.goto(BASE + '/' + P.ruta, { waitUntil: 'load' });
-      await p2.evaluate(async () => { for (const i of document.querySelectorAll('img')) i.loading = 'eager'; await new Promise(r => setTimeout(r, 400)); });
+      await p2.evaluate(cargarImagenes);
       await p2.waitForTimeout(500);
-      await p2.screenshot({ path: path.join(OUT, 'ordenador-1280-' + P.lang + '.png'), fullPage: true });
+      await p2.screenshot({ path: path.join(OUT, 'ordenador-1280-' + P.lang + '.jpg'), fullPage: true, quality: 85 });
       await pc.close();
     }
     // Hoja de contacto: las dos páginas enteras en el móvil, una al lado de la otra (a la mitad de escala).
@@ -290,7 +296,7 @@ function cajaTinta(png, dpi) {
       const page = await ctx.newPage();
       await page.goto(BASE + ruta + '?utm_source=cole&utm_medium=papel&utm_campaign=cole', { waitUntil: 'load' });
       await page.waitForTimeout(500);
-      await page.screenshot({ path: path.join(OUT, 'c-cole-390-' + lang + '.png') });
+      await page.screenshot({ path: path.join(OUT, 'c-cole-390-' + lang + '.jpg'), quality: 85 });
       await ctx.close();
     }
   }
