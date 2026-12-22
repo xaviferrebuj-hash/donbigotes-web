@@ -180,8 +180,6 @@ img{display:block;max-width:100%}
   .form-row .btn-gold{width:100%}
   .badge{min-width:0;flex:1 1 100%;justify-content:center}
 }
-.hero-cta{margin-top:26px;font-size:1.08rem;padding:16px 32px}
-.hero-note{margin-top:13px;font-size:.84rem;color:var(--mist);letter-spacing:.02em}
 .gen-overlay{position:fixed;inset:0;z-index:50;display:none;align-items:flex-start;justify-content:center;background:rgba(11,20,55,.62);backdrop-filter:blur(4px);padding:28px 16px;overflow-y:auto}
 .gen-overlay.open{display:flex}
 .gen-box{position:relative;width:100%;max-width:560px;background:var(--paper);border-radius:22px;box-shadow:0 40px 90px rgba(0,0,0,.5);padding:clamp(24px,4vw,40px);margin:auto}
@@ -302,10 +300,7 @@ img{display:block;max-width:100%}
       </div>
       <script>(function(){var a=document.currentScript.previousElementSibling.querySelector('.carta-minuto-b');a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0){plausible('Crear carta - clic');return;}e.preventDefault();var ido=false;function ir(){if(!ido){ido=true;location.href=a.href;}}plausible('Crear carta - clic',{callback:ir});setTimeout(ir,800);});})();</script>
       <p class="sub">Cuando un niño pierde un diente y se lo entrega al Ratón Pérez, se merece algo más que una moneda: un certificado oficial de la Oficina del Ratón, con su nombre, la fecha y su título de Guardián o Guardiana de Sonrisas. Aquí lo tienes gratis, con su nombre ya impreso o en blanco para llenarlo a mano. Con la app Don Bigotes, además, el Ratón Pérez dice su nombre con su propia voz.</p>
-      <div class="badges" style="justify-content:flex-start;margin-top:8px">
-        <a class="btn-gold hero-cta" data-enlace="playstore" href="https://play.google.com/store/apps/details?id=es.donbigotes.app&amp;referrer=utm_source%3Dweb%26utm_medium%3Dweb-contenido%26utm_campaign%3Dcertificado-raton-perez-latam&amp;hl=es_419" target="_blank" rel="noopener" style="text-decoration:none">&#128242; Descargar la app gratis</a>
-      </div>
-      <p class="hero-note">Gratis en la app: la carta con su nombre, el diario de dientes y los dos primeros capítulos del cuento.</p>
+      {% include paso-app.html lang="es-419" campana="certificado-419" nota="Gratis en la app: la carta con su nombre, el diario de dientes y los dos primeros capítulos del cuento." %}
     </div>
     <div class="letter-stage">
       <div class="glow"></div>

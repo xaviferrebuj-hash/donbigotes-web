@@ -1,0 +1,52 @@
+{%- comment -%}
+Bloque «paso a la app» de los imprimibles (22-dic-2026): /carta-para-imprimir/ y /certificado-raton-perez/, ES y es-419.
+Va justo después de la descarga y del generador, sin taparlos. Lleva:
+  - la muestra de la nota de voz con un nombre de ejemplo (js/muestra-nombre.js, que se carga aquí; nada se descarga
+    hasta pulsar y el evento es «Muestra de voz», el que ya existía, sin propiedades);
+  - una frase cierta y el aviso de que es del Pack Mágico, de pago;
+  - la tienda según el móvil: en iPhone/iPad solo la App Store, en Android solo Google Play (clases so-* de
+    _includes/producto.html, que tiene que ir en el head); en ordenador, las dos insignias y el QR a /app/ con la campaña;
+  - el enlace a /voz-raton-perez/ (o la de es-419).
+Uso: {% include paso-app.html lang="es" campana="carta-imprimir" %}
+  lang     es | es-419
+  campana  utm_campaign de Google Play y ct de App Store (carta-imprimir, certificado y sus -419; comprobado con
+           tools/comprobar-atribucion.js). El QR es /assets/img/qr-app-<campana>.svg.
+  nota     opcional: una línea más al pie (sin comillas dobles).
+Estilos: _includes/producto.html (.paso-app).
+{%- endcomment -%}
+{%- assign latam = false -%}{%- if include.lang == "es-419" -%}{%- assign latam = true -%}{%- endif -%}
+{%- capture play -%}https://play.google.com/store/apps/details?id=es.donbigotes.app&amp;referrer=utm_source%3Dweb%26utm_medium%3Dweb-contenido%26utm_campaign%3D{{ include.campana }}{% if latam %}&amp;hl=es_419{% endif %}{%- endcapture -%}
+{%- capture ios -%}https://apps.apple.com/{% unless latam %}es/{% endunless %}app/id6798414411?pt=129172273&amp;ct={{ include.campana }}&amp;mt=8{%- endcapture -%}
+{%- capture insignias -%}
+  <div class="badges">
+    <a href="{{ play }}" target="_blank" rel="noopener"><img src="/assets/img/google-play-badge-es.png" alt="Disponible en Google Play" style="width:186px;height:72px" width="646" height="250" loading="lazy"></a>
+    <a href="{{ ios }}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;height:72px"><img src="/assets/img/app-store-badge-es.svg" alt="Cons&iacute;guelo en el App Store" width="165" height="55" style="width:165px;height:55px" loading="lazy"></a>
+  </div>
+{%- endcapture -%}
+<aside class="paso-app" aria-label="La app Don Bigotes">
+  <p class="pa-e">En la app &middot; Pack Mágico</p>
+{%- if latam %}
+  <p class="pa-t">Que el Ratón Pérez le diga su nombre</p>
+  <div class="muestra-voz" data-clave="valentina" data-grupo="09" data-generica="Así suena si su nombre no está entre los grabados: lo llama «cariño».">
+    <button type="button" class="mv-play" aria-label="Escuchar la muestra de la nota de voz"></button>
+    <div class="mv-txt"><b>Escucha una muestra</b><span class="mv-estado" aria-live="polite">La nota de voz con el nombre «Valentina» &middot; 42 s</span></div>
+    <audio preload="none"></audio>
+  </div>
+  <p class="pa-s">En la app Don Bigotes, el Ratón Pérez le dice su nombre con su propia voz (386 nombres grabados, con acento de España) y lo escuchas antes de pagar.</p>
+  <p class="pa-p">Es del Pack Mágico, de pago: un solo pago, al precio local de la tienda.</p>
+{{ insignias }}
+{%- else %}
+  <p class="pa-t">Que el Ratoncito le diga su nombre</p>
+  <div class="muestra-voz" data-clave="martina" data-grupo="05" data-generica="Así suena si su nombre no está entre los grabados: le llama «cariño».">
+    <button type="button" class="mv-play" aria-label="Escuchar la muestra de la nota de voz"></button>
+    <div class="mv-txt"><b>Escucha una muestra</b><span class="mv-estado" aria-live="polite">La nota de voz con el nombre «Martina» &middot; 42 s</span></div>
+    <audio preload="none"></audio>
+  </div>
+  <p class="pa-s">En la app Don Bigotes, el Ratoncito Pérez le dice su nombre con su propia voz (386 nombres grabados) y lo escuchas antes de pagar.</p>
+  <p class="pa-p">Es del Pack Mágico, de pago: 4,99&nbsp;€ en un único pago.</p>
+{{ insignias }}
+{%- endif %}
+  {% include qr-app.html lang=include.lang campana=include.campana %}
+  <p class="pa-n">{% if include.nota %}{{ include.nota }}<br>{% endif %}<a href="{% if latam %}/es-419{% endif %}/voz-raton-perez/">Así es la nota de voz</a></p>
+</aside>
+<script src="/js/muestra-nombre.js" defer></script>
