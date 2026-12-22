@@ -36,9 +36,9 @@ Debajo, los estilos de las muestras (.muestra-video, .muestra-foto, .muestra-voz
 .pa-s{margin:14px 0 0;font-size:.95rem;line-height:1.5}
 .pa-p{margin:8px 0 0;font-size:.95rem;line-height:1.5;font-weight:800;color:#fff}
 .paso-app .badges{justify-content:flex-start;gap:12px;margin-top:16px}
-.so-ios .paso-app .badges>a[href*="play.google.com"],.so-android .paso-app .badges>a[href*="apps.apple.com"]{display:none}
+.so-ios .paso-app .badges>a[href*="play.google.com"],.so-android .paso-app .badges>a[href*="apps.apple.com"]{display:none!important} /* la de App Store lleva display en línea */
 .paso-app .qr-app{justify-content:flex-start;margin-top:14px}
-.paso-app .qr-app img{width:120px;height:120px}
+.paso-app .qr-app img{width:140px;height:140px} /* el QR con campaña tiene más módulos que el de /app/ a secas */
 .pa-n{margin:14px 0 0;font-size:.9rem;line-height:1.5}
 .pa-n a{color:var(--gold-soft);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:920px){
