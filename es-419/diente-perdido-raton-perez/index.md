@@ -48,6 +48,8 @@ No hace falta. Una nota o un dibujo contando dónde se perdió le da tranquilida
 
 Lo mismo: la nota debajo de la almohada esta noche y la carta del Ratón Pérez en la mañana.
 
+¿Se le cayó en la escuela? Para la maestra o el maestro: [el sobre y la constancia del diente, para imprimir](https://donbigotes.app/es-419/diente-caido-en-la-escuela/).
+
 ## Para esta noche, la app Don Bigotes
 
 La carta con su nombre es gratis y cambia según su edad. Con el Pack Mágico, el Ratón Pérez le dice su nombre con su propia voz, aparece en la foto «¡Pillado!» y le entrega su Diploma de Valentía, en un solo pago al precio local de la tienda.

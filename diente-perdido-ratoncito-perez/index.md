@@ -48,6 +48,8 @@ No hace falta. Una nota o un dibujo contando dónde se ha perdido ayuda a tu peq
 
 Lo mismo: la nota bajo la almohada esta noche y la carta del Ratoncito por la mañana.
 
+¿Se le ha caído en el cole? Para la maestra o el maestro: [el sobre y el justificante del diente, para imprimir](https://donbigotes.app/diente-caido-en-clase/).
+
 ## Para esta noche, la app Don Bigotes
 
 La carta con su nombre es gratis y cambia según su edad. Con el Pack Mágico, el Ratoncito le dice su nombre con su propia voz, aparece en la foto «¡Pillado!» y le entrega su Diploma de Valentía: 4,99 € en un único pago.
