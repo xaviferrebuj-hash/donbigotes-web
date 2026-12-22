@@ -26,7 +26,7 @@ Escribe el nombre de tu peque y descarga la carta del Ratoncito lista para impri
 
 ¿Sin impresora? En la app, el Ratoncito [dice su nombre con su propia voz](https://donbigotes.app/voz-raton-perez/).
 
-Cuando un niño pierde un diente y lo entrega al Ratoncito Pérez, se merece algo más que una moneda: un certificado oficial de la Oficina del Ratoncito, con su nombre, la fecha y su título de Guardián o Guardiana de Sonrisas. Aquí lo tienes gratis, con su nombre ya impreso o en blanco para rellenarlo a mano. Con la app Don Bigotes, además, el Ratoncito dice su nombre con su propia voz.
+Cuando un niño pierde un diente y lo entrega al Ratoncito Pérez, se merece un certificado oficial de la Oficina del Ratoncito, con su nombre, la fecha y su título de Guardián o Guardiana de Sonrisas. Aquí lo tienes gratis, con su nombre ya impreso o en blanco para rellenarlo a mano. Con la app Don Bigotes, además, el Ratoncito dice su nombre con su propia voz.
 
 En la app · Pack Mágico
 
