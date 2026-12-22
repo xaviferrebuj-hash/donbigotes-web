@@ -127,7 +127,9 @@ def montar(v, cajas, dpi=300):
     ox, oy = s['x'], s['y']
 
     def recorte(x0, y0, x1, y1, margen=.45):
-        return hoja.crop((px(ox + x0 + margen, dpi), px(oy + y0 + margen, dpi), px(ox + x1 - margen, dpi), px(oy + y1 - margen, dpi)))
+        # Tamaño fijo en píxeles (el de la medida en mm), para que la imagen salga siempre igual al regenerarla.
+        caja = (px(ox + x0 + margen, dpi), px(oy + y0 + margen, dpi), px(ox + x1 - margen, dpi), px(oy + y1 - margen, dpi))
+        return hoja.crop(caja).resize((px(x1 - x0 - 2 * margen, dpi), px(y1 - y0 - 2 * margen, dpi)), Image.LANCZOS)
 
     delantera = recorte(8, 20, 83, 70)
     trasera = recorte(8, 70, 83, 120).rotate(180)
@@ -185,6 +187,7 @@ def main():
         h2 = png(pdf, 300, 2)
         j = cajas['justi']
         justi = h2.crop((px(j['x'] - 1.5, 300), px(j['y'] - 1.5, 300), px(j['x'] + j['w'] + 1.5, 300), px(j['y'] + j['h'] + 1.5, 300)))
+        justi = justi.resize((px(187, 300), px(123, 300)), Image.LANCZOS)   # 184 × 120 mm y 1,5 mm de aire por lado
         tam_justi = webp(justi, os.path.join(RAIZ, v['justi']), 1000, calidad=78)
         resumen[v['lang']] = {'qr': disenyo, 'cajas': cajas, 'sobre_webp': tam_sobre, 'justi_webp': tam_justi,
                               'kb': [os.path.getsize(os.path.join(RAIZ, v[k])) // 1024 for k in ('pdf', 'sobre', 'justi')]}
