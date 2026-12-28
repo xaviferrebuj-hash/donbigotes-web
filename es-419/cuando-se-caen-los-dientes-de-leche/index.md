@@ -45,7 +45,7 @@ Si un diente se cae mucho antes de los 5 años o no se ha movido a los 8, pregun
 
 **¿Cuántas visitas hace el Ratón Pérez?**
 
-Veinte por hijo. Con hermanos, se pierde la cuenta: para eso está el diario.
+Veinte por hijo, así que conviene pensar bien [cuánto deja con el primero](https://donbigotes.app/es-419/cuanto-deja-el-raton-perez/). Con hermanos, se pierde la cuenta: para eso está el diario.
 
 ## El diario de dientes de leche de la app
 
