@@ -55,7 +55,7 @@ Un diario de dientes de leche es un registro de cada diente que se le cae a tu h
 
 El diario de dientes de leche es gratis y para siempre en la app: cada diente con su fecha, su edad, su anécdota y su foto.
 
-Última actualización: 6 de noviembre de 2026
+Última actualización: 28 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

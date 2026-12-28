@@ -76,7 +76,7 @@ Escribes el nombre de tu peque, indicas que es el primer diente y la app la gene
 
 ¿Dudas con la moneda? Te contamos [cuánto deja el Ratoncito Pérez](https://donbigotes.app/cuanto-deja-el-ratoncito-perez/) y por qué no conviene subir la cifra con el primero.
 
-Última actualización: 22 de diciembre de 2026
+Última actualización: 28 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

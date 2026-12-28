@@ -80,7 +80,7 @@ Sí: allí el personaje se conoce como Ratoncito Pérez. La carta es la misma, c
 
 ¿Dudas con la moneda? Te contamos [cuánto deja el Ratón Pérez](https://donbigotes.app/es-419/cuanto-deja-el-raton-perez/) y por qué no conviene subir la cifra con el primero.
 
-Última actualización: 22 de diciembre de 2026
+Última actualización: 28 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 
