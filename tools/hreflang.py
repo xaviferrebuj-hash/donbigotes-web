@@ -46,6 +46,7 @@ PAREJAS = [
     ("diente-perdido-ratoncito-perez/", "es-419/diente-perdido-raton-perez/"),
     ("se-ha-tragado-el-diente/", "es-419/se-trago-el-diente/"),
     ("video-raton-perez/", "es-419/video-raton-perez/"),
+    ("cuanto-deja-el-ratoncito-perez/", "es-419/cuanto-deja-el-raton-perez/"),
 ]
 
 PAISES = ["MX", "AR", "CO", "CL", "PE", "VE", "EC", "GT", "CU", "BO",
