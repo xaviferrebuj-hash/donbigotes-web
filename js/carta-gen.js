@@ -346,11 +346,13 @@
   function pcGenericaAudio() { pcGenerica4s(); }
 
   /* Tienda según el dispositivo: Android → botón de Play; iPhone/iPad (también iPadOS,
-     que se anuncia como Mac táctil) → botón de App Store; el resto, las dos insignias. */
+     que se anuncia como Mac táctil) → botón de App Store; el resto, el QR a /app/ y las dos
+     insignias (22-dic-2026). data-so admite varios sistemas separados por espacios
+     («android ios»: el título del bloque de la app en el móvil). */
   var UA = navigator.userAgent || '';
   var SO = /Android/i.test(UA) ? 'android'
     : (/iPad|iPhone|iPod/.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1)) ? 'ios' : 'otros';
-  doc.querySelectorAll('#pcPantalla [data-so]').forEach(function (el) { el.hidden = el.dataset.so !== SO; });
+  doc.querySelectorAll('#pcPantalla [data-so]').forEach(function (el) { el.hidden = el.dataset.so.split(' ').indexOf(SO) < 0; });
   doc.querySelectorAll('#pcPantalla .pc-a-play').forEach(function (a) {
     a.addEventListener('click', function () { plausible('Clic Play Store postcarta'); });
   });

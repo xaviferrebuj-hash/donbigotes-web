@@ -45,7 +45,7 @@ Si un diente se cae mucho antes de los 5 años o no se ha movido a los 8, pregun
 
 **¿Cuántas visitas hace el Ratón Pérez?**
 
-Veinte por hijo. Con hermanos, se pierde la cuenta: para eso está el diario.
+Veinte por hijo, así que conviene pensar bien [cuánto deja con el primero](https://donbigotes.app/es-419/cuanto-deja-el-raton-perez/). Con hermanos, se pierde la cuenta: para eso está el diario.
 
 ## El diario de dientes de leche de la app
 
@@ -55,7 +55,7 @@ Un diario de dientes de leche es un registro de cada diente que se le cae a tu h
 
 El diario de dientes de leche es gratis y para siempre en la app: cada diente con su fecha, su edad, su anécdota y su foto.
 
-Última actualización: 6 de noviembre de 2026
+Última actualización: 28 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

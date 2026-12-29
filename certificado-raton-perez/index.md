@@ -28,7 +28,17 @@ Escribe el nombre de tu peque y descarga la carta del Ratoncito lista para impri
 
 Cuando un niño pierde un diente y lo entrega al Ratoncito Pérez, se merece algo más que una moneda: un certificado oficial de la Oficina del Ratoncito, con su nombre, la fecha y su título de Guardián o Guardiana de Sonrisas. Aquí lo tienes gratis, con su nombre ya impreso o en blanco para rellenarlo a mano. Con la app Don Bigotes, además, el Ratoncito dice su nombre con su propia voz.
 
-Gratis en la app: la carta con su nombre, el diario de dientes y los dos primeros capítulos del cuento.
+En la app · Pack Mágico
+
+Que el Ratoncito le diga su nombre
+
+En la app Don Bigotes, el Ratoncito Pérez le dice su nombre con su propia voz (386 nombres grabados) y lo escuchas antes de pagar.
+
+Es del Pack Mágico, de pago: 4,99 € en un único pago.
+
+¿Estás en el ordenador? Escanéalo con el móvil para descargar la app.
+
+Gratis en la app: la carta con su nombre, el diario de dientes y los dos primeros capítulos del cuento. [Así es la nota de voz](https://donbigotes.app/voz-raton-perez/)
 
 ## Un certificado oficial de la Oficina del Ratoncito
 
@@ -86,7 +96,7 @@ Voz, foto y Diploma de Valentía personalizados. El Pack Mágico completo, 4,99 
 
 ¿Estás en el ordenador? Escanéalo con el móvil para descargar la app.
 
-Última actualización: 6 de noviembre de 2026
+Última actualización: 22 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

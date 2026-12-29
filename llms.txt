@@ -43,7 +43,22 @@
 - App del Ratoncito Pérez: https://donbigotes.app/app-raton-perez/
 - Carta para imprimir: https://donbigotes.app/carta-para-imprimir/
 - Carta del Ratoncito Pérez según la edad (3-4, 5-6 y 7+): https://donbigotes.app/carta-ratoncito-perez-segun-edad/
-- Vídeo del Ratoncito: https://donbigotes.app/video-raton-perez/
+- El Ratoncito Pérez no ha venido (qué decirle al niño por la mañana y carta de
+  disculpa del Ratoncito con su nombre, gratis para imprimir; versión para México
+  y Latinoamérica: https://donbigotes.app/es-419/el-raton-perez-no-vino/): https://donbigotes.app/el-ratoncito-perez-no-ha-venido/
+- Se ha perdido el diente (el Ratoncito Pérez viene igual: qué decirle y carta
+  con su nombre que deja el diente apuntado, gratis para imprimir; versión para
+  México y Latinoamérica: https://donbigotes.app/es-419/diente-perdido-raton-perez/): https://donbigotes.app/diente-perdido-ratoncito-perez/
+- Se ha tragado el diente (el Ratoncito Pérez viene igual: qué decirle y carta
+  con su nombre, gratis para imprimir; sin consejos de salud, remite al
+  pediatra; versión para México y
+  Latinoamérica: https://donbigotes.app/es-419/se-trago-el-diente/): https://donbigotes.app/se-ha-tragado-el-diente/
+- ¿Cuánto deja el Ratoncito Pérez? (cada familia deja lo que quiere: no hay
+  encuesta fiable en España ni en México, Argentina, Colombia o Chile; la
+  referencia de Estados Unidos, con fuente, por qué no conviene subir la cifra
+  e ideas que no son dinero; versión para México y
+  Latinoamérica, con un apartado por país: https://donbigotes.app/es-419/cuanto-deja-el-raton-perez/): https://donbigotes.app/cuanto-deja-el-ratoncito-perez/
+- Vídeo del Ratoncito (versión para México y Latinoamérica: https://donbigotes.app/es-419/video-raton-perez/): https://donbigotes.app/video-raton-perez/
 - Nota de voz: https://donbigotes.app/voz-raton-perez/
 - Foto del Ratoncito: https://donbigotes.app/foto-raton-perez/
 - Certificado del Ratoncito Pérez para imprimir (gratis: con su nombre ya
@@ -105,6 +120,7 @@ Cada página tiene una versión en markdown puro (mismo contenido, sin HTML):
 - https://donbigotes.app/app-raton-perez/index.md
 - https://donbigotes.app/carta-para-imprimir/index.md
 - https://donbigotes.app/video-raton-perez/index.md
+- https://donbigotes.app/es-419/video-raton-perez/index.md
 - https://donbigotes.app/foto-raton-perez/index.md
 - https://donbigotes.app/voz-raton-perez/index.md
 - https://donbigotes.app/viaje-del-diente/index.md

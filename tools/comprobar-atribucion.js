@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 /* Comprueba la atribución de los enlaces a las tiendas (bloque 1 de crecimiento, 26-sep-2026).
-   Uso: node tools/comprobar-atribucion.js   (sale con 1 si algo falla)
+   Uso: node tools/comprobar-atribucion.js [carpeta]   (sale con 1 si algo falla)
+   Sin carpeta revisa el código fuente del repo; con la carpeta de un build de Jekyll (p. ej. _site), los enlaces
+   tal como salen, también los que montan los includes (22-dic-2026).
 
    (a) Todo <a href> a apps.apple.com lleva pt=129172273, ct y mt=8.
    (b) Ningún ct ni referrer de Play (es.donbigotes.app) lleva nada fuera de la lista cerrada.
@@ -11,7 +13,7 @@ const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
 
-const RAIZ = path.resolve(__dirname, "..");
+const RAIZ = process.argv[2] ? path.resolve(process.argv[2]) : path.resolve(__dirname, "..");
 const CANALES = ["carta", "ampa", "dentista", "vendedor", "creadora", "web", "clinica"];
 const GRUPOS_WEB = ["web-producto", "web-home", "web-contenido"];
 // ct por grupo de página desde el 7-oct-2026 (sustituyen a web-contenido en App Store).
@@ -20,7 +22,10 @@ const CT_GRUPOS = ["web-imprimibles", "web-existe", "web-419", "web-otras", "web
 const MEDIOS_WEB = ["postcarta", "postcertificado", "banda"];
 // ppid admitido en App Store: solo la página personalizada del cuento (fe5180b).
 const PPID_CUENTO = "5fdb66c5-9af3-443a-bdce-0f4be725e971";
-const CT_VALIDOS = CANALES.concat(GRUPOS_WEB, CT_GRUPOS, ["otros"]);
+// ct propios del bloque «paso a la app» de los imprimibles (_includes/paso-app.html, 22-dic-2026): uno por página.
+// En Play van como utm_campaign (con utm_medium=web-contenido) y en el QR a /app/ como utm_campaign con utm_medium=qr.
+const CT_PASO_APP = ["carta-imprimir", "carta-imprimir-419", "certificado", "certificado-419"];
+const CT_VALIDOS = CANALES.concat(GRUPOS_WEB, CT_GRUPOS, CT_PASO_APP, ["otros"]);
 const MEDIO = /^[a-z0-9-]{1,20}$/;
 const CAMPANA = /^[a-z0-9-]{1,40}$/;
 
@@ -156,6 +161,8 @@ const casos = [
   ["app", "?utm_source=clinica&utm_medium=qr&utm_campaign=x%26utm_source%3Dhack", "clinica", ["clinica", "qr"]],
   ["app", "?utm_source=clinica&utm_medium=qr&utm_campaign=" + "a".repeat(41), "clinica", ["clinica", "qr"]],
   ["carta", "?utm_source=carta&utm_medium=qr&utm_campaign=feria-2026", "carta", ["carta", "qr", "feria-2026"]],
+  // QR del bloque «paso a la app» (assets/img/qr-app-<campaña>.svg): la campaña llega a Play; App Store recibe el canal.
+  ...CT_PASO_APP.map((k) => ["app", "?utm_source=web&utm_medium=qr&utm_campaign=" + k, "web", ["web", "qr", k]]),
 ];
 let nCasos = 0;
 for (const [pagina, q, ct, [s, m, k]] of casos) {

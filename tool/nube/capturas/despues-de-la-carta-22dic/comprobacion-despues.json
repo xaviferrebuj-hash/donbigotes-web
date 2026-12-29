@@ -1,0 +1,1178 @@
+[
+ {
+  "ruta": "/",
+  "disp": "android-360",
+  "etiqueta": "despues",
+  "recorte": {
+   "y0": 1380,
+   "y1": 2169
+  },
+  "dpr": 2,
+  "errores": [],
+  "solape": [
+   {
+    "boton": "Imprimir o guardar en PDF",
+    "libre": true
+   },
+   {
+    "boton": "Crear otra",
+    "libre": true
+   }
+  ],
+  "tiendas_visibles": [
+   "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+  ],
+  "tienda_abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "qr": [
+   {
+    "visible": false,
+    "w": 0
+   }
+  ],
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Preview voz postcarta",
+   "Muestra de voz",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ],
+  "contenido": [
+   {
+    "tag": "h4",
+    "cls": "",
+    "txt": "✨ Tu carta está lista"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-voz2",
+    "txt": "Esta noche también puede oírle\n\nPulsa y escucha al Ratoncito decir «Martina».\n\n▶ Escuchar (4 s)"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-voz2-t",
+    "txt": "Esta noche también puede oírle"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-voz2-s",
+    "txt": "Pulsa y escucha al Ratoncito decir «Martina»."
+   },
+   {
+    "tag": "button",
+    "cls": "pc-escuchar",
+    "txt": "▶ Escuchar (4 s)"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-llevar",
+    "txt": "Sigue en la app, gratis\n\nGratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-llevar-in",
+    "txt": "Sigue en la app, gratis\n\nGratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-llevar-t",
+    "txt": "Sigue en la app, gratis"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-tienda",
+    "txt": "Abrir en Google Play"
+   },
+   {
+    "tag": "a",
+    "cls": "pc-tienda-b pc-a-play",
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-cuento",
+    "txt": "🌙\n\n¿Y esta noche?\n\nEscucha gratis el primer capítulo de «La historia de Don Bigotes».\n\nEscuchar el capítulo 1"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-cuento-t",
+    "txt": "¿Y esta noche?"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-cuento-s",
+    "txt": "Escucha gratis el primer capítulo de «La historia de Don Bigotes»."
+   },
+   {
+    "tag": "a",
+    "cls": "pc-cuento-b",
+    "txt": "Escuchar el capítulo 1",
+    "href": "/cuento-ratoncito-perez/"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-baro",
+    "txt": "¿Cuánto deja el Ratoncito Pérez en tu casa?\n\nUna respuesta anónima, para el Barómetro del Ratoncito Pérez de 2027.\n\nPaís \nEspaña\nMéxico\nArgentina\nColombia\nChile\nPerú\nOtro país\n\nImportes en euros (€).\n\nmenos de 1\n1-2\n3-5\n"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-t",
+    "txt": "¿Cuánto deja el Ratoncito Pérez en tu casa?"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-s",
+    "txt": "Una respuesta anónima, para el Barómetro del Ratoncito Pérez de 2027."
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-fila",
+    "txt": "País \nEspaña\nMéxico\nArgentina\nColombia\nChile\nPerú\nOtro país"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-m",
+    "txt": "Importes en euros (€)."
+   },
+   {
+    "tag": "div",
+    "cls": "pc-baro-tramos",
+    "txt": "menos de 1\n1-2\n3-5\n6-10\nmás de 10\nOtra cosa (un regalo, una nota)"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "menos de 1"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "1-2"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "3-5"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "6-10"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "más de 10"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b pc-baro-otra",
+    "txt": "Otra cosa (un regalo, una nota)"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-back",
+    "txt": "Seguir solo con la carta"
+   }
+  ],
+  "externas": [
+   "https://plausible.io/js/script.js",
+   "https://play.google.com/store/apps/details"
+  ]
+ },
+ {
+  "ruta": "/",
+  "disp": "iphone-390",
+  "etiqueta": "despues",
+  "recorte": {
+   "y0": 1160,
+   "y1": 1876
+  },
+  "dpr": 2,
+  "errores": [],
+  "solape": [
+   {
+    "boton": "Imprimir o guardar en PDF",
+    "libre": true
+   },
+   {
+    "boton": "Crear otra",
+    "libre": true
+   }
+  ],
+  "tiendas_visibles": [
+   "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8"
+  ],
+  "tienda_abierta": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8",
+  "qr": [
+   {
+    "visible": false,
+    "w": 0
+   }
+  ],
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Preview voz postcarta",
+   "Muestra de voz",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ],
+  "contenido": [
+   {
+    "tag": "h4",
+    "cls": "",
+    "txt": "✨ Tu carta está lista"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-voz2",
+    "txt": "Esta noche también puede oírle\n\nPulsa y escucha al Ratoncito decir «Martina».\n\n▶ Escuchar (4 s)"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-voz2-t",
+    "txt": "Esta noche también puede oírle"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-voz2-s",
+    "txt": "Pulsa y escucha al Ratoncito decir «Martina»."
+   },
+   {
+    "tag": "button",
+    "cls": "pc-escuchar",
+    "txt": "▶ Escuchar (4 s)"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-llevar",
+    "txt": "Sigue en la app, gratis\n\nGratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-llevar-in",
+    "txt": "Sigue en la app, gratis\n\nGratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-llevar-t",
+    "txt": "Sigue en la app, gratis"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-tienda",
+    "txt": "Consíguelo en el App Store"
+   },
+   {
+    "tag": "a",
+    "cls": "pc-tienda-b pc-a-ios",
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-cuento",
+    "txt": "🌙\n\n¿Y esta noche?\n\nEscucha gratis el primer capítulo de «La historia de Don Bigotes».\n\nEscuchar el capítulo 1"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-cuento-t",
+    "txt": "¿Y esta noche?"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-cuento-s",
+    "txt": "Escucha gratis el primer capítulo de «La historia de Don Bigotes»."
+   },
+   {
+    "tag": "a",
+    "cls": "pc-cuento-b",
+    "txt": "Escuchar el capítulo 1",
+    "href": "/cuento-ratoncito-perez/"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-baro",
+    "txt": "¿Cuánto deja el Ratoncito Pérez en tu casa?\n\nUna respuesta anónima, para el Barómetro del Ratoncito Pérez de 2027.\n\nPaís \nEspaña\nMéxico\nArgentina\nColombia\nChile\nPerú\nOtro país\n\nImportes en euros (€).\n\nmenos de 1\n1-2\n3-5\n"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-t",
+    "txt": "¿Cuánto deja el Ratoncito Pérez en tu casa?"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-s",
+    "txt": "Una respuesta anónima, para el Barómetro del Ratoncito Pérez de 2027."
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-fila",
+    "txt": "País \nEspaña\nMéxico\nArgentina\nColombia\nChile\nPerú\nOtro país"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-m",
+    "txt": "Importes en euros (€)."
+   },
+   {
+    "tag": "div",
+    "cls": "pc-baro-tramos",
+    "txt": "menos de 1\n1-2\n3-5\n6-10\nmás de 10\nOtra cosa (un regalo, una nota)"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "menos de 1"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "1-2"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "3-5"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "6-10"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "más de 10"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b pc-baro-otra",
+    "txt": "Otra cosa (un regalo, una nota)"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-back",
+    "txt": "Seguir solo con la carta"
+   }
+  ],
+  "externas": [
+   "https://plausible.io/js/script.js",
+   "https://apps.apple.com/es/app/id6798414411"
+  ]
+ },
+ {
+  "ruta": "/",
+  "disp": "ordenador-1280",
+  "etiqueta": "despues",
+  "recorte": {
+   "y0": 1170,
+   "y1": 2063
+  },
+  "dpr": 1,
+  "errores": [],
+  "solape": [
+   {
+    "boton": "Imprimir o guardar en PDF",
+    "libre": true
+   },
+   {
+    "boton": "Crear otra",
+    "libre": true
+   }
+  ],
+  "tiendas_visibles": [
+   "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+   "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8"
+  ],
+  "tienda_abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "qr": [
+   {
+    "visible": true,
+    "w": 128
+   }
+  ],
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Preview voz postcarta",
+   "Muestra de voz",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ],
+  "contenido": [
+   {
+    "tag": "h4",
+    "cls": "",
+    "txt": "✨ Tu carta está lista"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-voz2",
+    "txt": "Esta noche también puede oírle\n\nPulsa y escucha al Ratoncito decir «Martina».\n\n▶ Escuchar (4 s)"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-voz2-t",
+    "txt": "Esta noche también puede oírle"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-voz2-s",
+    "txt": "Pulsa y escucha al Ratoncito decir «Martina»."
+   },
+   {
+    "tag": "button",
+    "cls": "pc-escuchar",
+    "txt": "▶ Escuchar (4 s)"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-llevar",
+    "txt": "Llévate Don Bigotes al móvil esta noche\n\nGratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-llevar-in",
+    "txt": "Llévate Don Bigotes al móvil esta noche\n\nGratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-llevar-t",
+    "txt": "Llévate Don Bigotes al móvil esta noche"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-tienda",
+    "txt": "¿Estás en el ordenador? Escanéalo con el móvil para descargar la app."
+   },
+   {
+    "tag": "div",
+    "cls": "pc-qr",
+    "txt": "¿Estás en el ordenador? Escanéalo con el móvil para descargar la app."
+   },
+   {
+    "tag": "div",
+    "cls": "qr-app",
+    "txt": "¿Estás en el ordenador? Escanéalo con el móvil para descargar la app."
+   },
+   {
+    "tag": "img",
+    "cls": "",
+    "txt": "Código QR para descargar la app Don Bigotes"
+   },
+   {
+    "tag": "p",
+    "cls": "",
+    "txt": "¿Estás en el ordenador? Escanéalo con el móvil para descargar la app."
+   },
+   {
+    "tag": "div",
+    "cls": "pc-insignias",
+    "txt": ""
+   },
+   {
+    "tag": "a",
+    "cls": "pc-a-play",
+    "txt": "",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   },
+   {
+    "tag": "img",
+    "cls": "",
+    "txt": "Disponible en Google Play"
+   },
+   {
+    "tag": "a",
+    "cls": "pc-a-ios",
+    "txt": "",
+    "href": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8"
+   },
+   {
+    "tag": "img",
+    "cls": "",
+    "txt": "Consíguelo en el App Store"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-cuento",
+    "txt": "🌙\n\n¿Y esta noche?\n\nEscucha gratis el primer capítulo de «La historia de Don Bigotes».\n\nEscuchar el capítulo 1"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-cuento-t",
+    "txt": "¿Y esta noche?"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-cuento-s",
+    "txt": "Escucha gratis el primer capítulo de «La historia de Don Bigotes»."
+   },
+   {
+    "tag": "a",
+    "cls": "pc-cuento-b",
+    "txt": "Escuchar el capítulo 1",
+    "href": "/cuento-ratoncito-perez/"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-baro",
+    "txt": "¿Cuánto deja el Ratoncito Pérez en tu casa?\n\nUna respuesta anónima, para el Barómetro del Ratoncito Pérez de 2027.\n\nPaís \nEspaña\nMéxico\nArgentina\nColombia\nChile\nPerú\nOtro país\n\nImportes en euros (€).\n\nmenos de 1\n1-2\n3-5\n"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-t",
+    "txt": "¿Cuánto deja el Ratoncito Pérez en tu casa?"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-s",
+    "txt": "Una respuesta anónima, para el Barómetro del Ratoncito Pérez de 2027."
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-fila",
+    "txt": "País \nEspaña\nMéxico\nArgentina\nColombia\nChile\nPerú\nOtro país"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-m",
+    "txt": "Importes en euros (€)."
+   },
+   {
+    "tag": "div",
+    "cls": "pc-baro-tramos",
+    "txt": "menos de 1\n1-2\n3-5\n6-10\nmás de 10\nOtra cosa (un regalo, una nota)"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "menos de 1"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "1-2"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "3-5"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "6-10"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "más de 10"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b pc-baro-otra",
+    "txt": "Otra cosa (un regalo, una nota)"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-back",
+    "txt": "Seguir solo con la carta"
+   }
+  ],
+  "externas": [
+   "https://plausible.io/js/script.js",
+   "https://play.google.com/store/apps/details"
+  ]
+ },
+ {
+  "ruta": "/es-419/",
+  "disp": "android-360",
+  "etiqueta": "despues",
+  "recorte": {
+   "y0": 1335,
+   "y1": 2124
+  },
+  "dpr": 2,
+  "errores": [],
+  "solape": [
+   {
+    "boton": "Imprimir o guardar en PDF",
+    "libre": true
+   },
+   {
+    "boton": "Crear otra",
+    "libre": true
+   }
+  ],
+  "tiendas_visibles": [
+   "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+  ],
+  "tienda_abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "qr": [
+   {
+    "visible": false,
+    "w": 0
+   }
+  ],
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Preview voz postcarta",
+   "Muestra de voz",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ],
+  "contenido": [
+   {
+    "tag": "h4",
+    "cls": "",
+    "txt": "✨ Tu carta está lista"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-voz2",
+    "txt": "Esta noche también puede oírlo\n\nToca y escucha al Ratón Pérez decir «Martina».\n\n▶ Escuchar (4 s)"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-voz2-t",
+    "txt": "Esta noche también puede oírlo"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-voz2-s",
+    "txt": "Toca y escucha al Ratón Pérez decir «Martina»."
+   },
+   {
+    "tag": "button",
+    "cls": "pc-escuchar",
+    "txt": "▶ Escuchar (4 s)"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-llevar",
+    "txt": "Sigue en la app, gratis\n\nGratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en un"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-llevar-in",
+    "txt": "Sigue en la app, gratis\n\nGratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en un"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-llevar-t",
+    "txt": "Sigue en la app, gratis"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-tienda",
+    "txt": "Abrir en Google Play"
+   },
+   {
+    "tag": "a",
+    "cls": "pc-tienda-b pc-a-play",
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-cuento",
+    "txt": "🌙\n\n¿Y esta noche?\n\nEscucha gratis el primer capítulo de «La historia de Don Bigotes».\n\nEscuchar el capítulo 1"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-cuento-t",
+    "txt": "¿Y esta noche?"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-cuento-s",
+    "txt": "Escucha gratis el primer capítulo de «La historia de Don Bigotes»."
+   },
+   {
+    "tag": "a",
+    "cls": "pc-cuento-b",
+    "txt": "Escuchar el capítulo 1",
+    "href": "/es-419/cuento-raton-perez/"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-baro",
+    "txt": "¿Cuánto deja el Ratón Pérez en tu casa?\n\nUna respuesta anónima, para el Barómetro del Ratón Pérez de 2027.\n\nPaís \nEspaña\nMéxico\nArgentina\nColombia\nChile\nPerú\nOtro país\n\nImportes en pesos mexicanos (MX$).\n\nmenos de 10\n10-"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-t",
+    "txt": "¿Cuánto deja el Ratón Pérez en tu casa?"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-s",
+    "txt": "Una respuesta anónima, para el Barómetro del Ratón Pérez de 2027."
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-fila",
+    "txt": "País \nEspaña\nMéxico\nArgentina\nColombia\nChile\nPerú\nOtro país"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-m",
+    "txt": "Importes en pesos mexicanos (MX$)."
+   },
+   {
+    "tag": "div",
+    "cls": "pc-baro-tramos",
+    "txt": "menos de 10\n10-20\n21-50\n51-100\nmás de 100\nOtra cosa (un regalo, una nota)"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "menos de 10"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "10-20"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "21-50"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "51-100"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "más de 100"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b pc-baro-otra",
+    "txt": "Otra cosa (un regalo, una nota)"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-back",
+    "txt": "Seguir solo con la carta"
+   }
+  ],
+  "externas": [
+   "https://plausible.io/js/script.js",
+   "https://play.google.com/store/apps/details"
+  ]
+ },
+ {
+  "ruta": "/es-419/",
+  "disp": "iphone-390",
+  "etiqueta": "despues",
+  "recorte": {
+   "y0": 1141,
+   "y1": 1857
+  },
+  "dpr": 2,
+  "errores": [],
+  "solape": [
+   {
+    "boton": "Imprimir o guardar en PDF",
+    "libre": true
+   },
+   {
+    "boton": "Crear otra",
+    "libre": true
+   }
+  ],
+  "tiendas_visibles": [
+   "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8"
+  ],
+  "tienda_abierta": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8",
+  "qr": [
+   {
+    "visible": false,
+    "w": 0
+   }
+  ],
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Preview voz postcarta",
+   "Muestra de voz",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ],
+  "contenido": [
+   {
+    "tag": "h4",
+    "cls": "",
+    "txt": "✨ Tu carta está lista"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-voz2",
+    "txt": "Esta noche también puede oírlo\n\nToca y escucha al Ratón Pérez decir «Martina».\n\n▶ Escuchar (4 s)"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-voz2-t",
+    "txt": "Esta noche también puede oírlo"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-voz2-s",
+    "txt": "Toca y escucha al Ratón Pérez decir «Martina»."
+   },
+   {
+    "tag": "button",
+    "cls": "pc-escuchar",
+    "txt": "▶ Escuchar (4 s)"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-llevar",
+    "txt": "Sigue en la app, gratis\n\nGratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en un"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-llevar-in",
+    "txt": "Sigue en la app, gratis\n\nGratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en un"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-llevar-t",
+    "txt": "Sigue en la app, gratis"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-tienda",
+    "txt": "Consíguelo en el App Store"
+   },
+   {
+    "tag": "a",
+    "cls": "pc-tienda-b pc-a-ios",
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-cuento",
+    "txt": "🌙\n\n¿Y esta noche?\n\nEscucha gratis el primer capítulo de «La historia de Don Bigotes».\n\nEscuchar el capítulo 1"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-cuento-t",
+    "txt": "¿Y esta noche?"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-cuento-s",
+    "txt": "Escucha gratis el primer capítulo de «La historia de Don Bigotes»."
+   },
+   {
+    "tag": "a",
+    "cls": "pc-cuento-b",
+    "txt": "Escuchar el capítulo 1",
+    "href": "/es-419/cuento-raton-perez/"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-baro",
+    "txt": "¿Cuánto deja el Ratón Pérez en tu casa?\n\nUna respuesta anónima, para el Barómetro del Ratón Pérez de 2027.\n\nPaís \nEspaña\nMéxico\nArgentina\nColombia\nChile\nPerú\nOtro país\n\nImportes en pesos mexicanos (MX$).\n\nmenos de 10\n10-"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-t",
+    "txt": "¿Cuánto deja el Ratón Pérez en tu casa?"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-s",
+    "txt": "Una respuesta anónima, para el Barómetro del Ratón Pérez de 2027."
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-fila",
+    "txt": "País \nEspaña\nMéxico\nArgentina\nColombia\nChile\nPerú\nOtro país"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-m",
+    "txt": "Importes en pesos mexicanos (MX$)."
+   },
+   {
+    "tag": "div",
+    "cls": "pc-baro-tramos",
+    "txt": "menos de 10\n10-20\n21-50\n51-100\nmás de 100\nOtra cosa (un regalo, una nota)"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "menos de 10"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "10-20"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "21-50"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "51-100"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "más de 100"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b pc-baro-otra",
+    "txt": "Otra cosa (un regalo, una nota)"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-back",
+    "txt": "Seguir solo con la carta"
+   }
+  ],
+  "externas": [
+   "https://plausible.io/js/script.js",
+   "https://apps.apple.com/app/id6798414411"
+  ]
+ },
+ {
+  "ruta": "/es-419/",
+  "disp": "ordenador-1280",
+  "etiqueta": "despues",
+  "recorte": {
+   "y0": 1151,
+   "y1": 2043
+  },
+  "dpr": 1,
+  "errores": [],
+  "solape": [
+   {
+    "boton": "Imprimir o guardar en PDF",
+    "libre": true
+   },
+   {
+    "boton": "Crear otra",
+    "libre": true
+   }
+  ],
+  "tiendas_visibles": [
+   "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+   "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8"
+  ],
+  "tienda_abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "qr": [
+   {
+    "visible": true,
+    "w": 128
+   }
+  ],
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Preview voz postcarta",
+   "Muestra de voz",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ],
+  "contenido": [
+   {
+    "tag": "h4",
+    "cls": "",
+    "txt": "✨ Tu carta está lista"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-voz2",
+    "txt": "Esta noche también puede oírlo\n\nToca y escucha al Ratón Pérez decir «Martina».\n\n▶ Escuchar (4 s)"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-voz2-t",
+    "txt": "Esta noche también puede oírlo"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-voz2-s",
+    "txt": "Toca y escucha al Ratón Pérez decir «Martina»."
+   },
+   {
+    "tag": "button",
+    "cls": "pc-escuchar",
+    "txt": "▶ Escuchar (4 s)"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-llevar",
+    "txt": "Lleva Don Bigotes a tu celular esta noche\n\nGratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez di"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-llevar-in",
+    "txt": "Lleva Don Bigotes a tu celular esta noche\n\nGratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez di"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-llevar-t",
+    "txt": "Lleva Don Bigotes a tu celular esta noche"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-tienda",
+    "txt": "¿Estás en la computadora? Escanéalo con el celular para descargar la app."
+   },
+   {
+    "tag": "div",
+    "cls": "pc-qr",
+    "txt": "¿Estás en la computadora? Escanéalo con el celular para descargar la app."
+   },
+   {
+    "tag": "div",
+    "cls": "qr-app",
+    "txt": "¿Estás en la computadora? Escanéalo con el celular para descargar la app."
+   },
+   {
+    "tag": "img",
+    "cls": "",
+    "txt": "Código QR para descargar la app Don Bigotes"
+   },
+   {
+    "tag": "p",
+    "cls": "",
+    "txt": "¿Estás en la computadora? Escanéalo con el celular para descargar la app."
+   },
+   {
+    "tag": "div",
+    "cls": "pc-insignias",
+    "txt": ""
+   },
+   {
+    "tag": "a",
+    "cls": "pc-a-play",
+    "txt": "",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   },
+   {
+    "tag": "img",
+    "cls": "",
+    "txt": "Disponible en Google Play"
+   },
+   {
+    "tag": "a",
+    "cls": "pc-a-ios",
+    "txt": "",
+    "href": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8"
+   },
+   {
+    "tag": "img",
+    "cls": "",
+    "txt": "Consíguelo en el App Store"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-cuento",
+    "txt": "🌙\n\n¿Y esta noche?\n\nEscucha gratis el primer capítulo de «La historia de Don Bigotes».\n\nEscuchar el capítulo 1"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-cuento-t",
+    "txt": "¿Y esta noche?"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-cuento-s",
+    "txt": "Escucha gratis el primer capítulo de «La historia de Don Bigotes»."
+   },
+   {
+    "tag": "a",
+    "cls": "pc-cuento-b",
+    "txt": "Escuchar el capítulo 1",
+    "href": "/es-419/cuento-raton-perez/"
+   },
+   {
+    "tag": "div",
+    "cls": "pc-baro",
+    "txt": "¿Cuánto deja el Ratón Pérez en tu casa?\n\nUna respuesta anónima, para el Barómetro del Ratón Pérez de 2027.\n\nPaís \nEspaña\nMéxico\nArgentina\nColombia\nChile\nPerú\nOtro país\n\nImportes en pesos mexicanos (MX$).\n\nmenos de 10\n10-"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-t",
+    "txt": "¿Cuánto deja el Ratón Pérez en tu casa?"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-s",
+    "txt": "Una respuesta anónima, para el Barómetro del Ratón Pérez de 2027."
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-fila",
+    "txt": "País \nEspaña\nMéxico\nArgentina\nColombia\nChile\nPerú\nOtro país"
+   },
+   {
+    "tag": "p",
+    "cls": "pc-baro-m",
+    "txt": "Importes en pesos mexicanos (MX$)."
+   },
+   {
+    "tag": "div",
+    "cls": "pc-baro-tramos",
+    "txt": "menos de 10\n10-20\n21-50\n51-100\nmás de 100\nOtra cosa (un regalo, una nota)"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "menos de 10"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "10-20"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "21-50"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "51-100"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b",
+    "txt": "más de 100"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-baro-b pc-baro-otra",
+    "txt": "Otra cosa (un regalo, una nota)"
+   },
+   {
+    "tag": "button",
+    "cls": "pc-back",
+    "txt": "Seguir solo con la carta"
+   }
+  ],
+  "externas": [
+   "https://plausible.io/js/script.js",
+   "https://play.google.com/store/apps/details"
+  ]
+ }
+]

@@ -74,7 +74,9 @@ Sí. La carta personalizada con su nombre y el sello de la Oficina es gratuita. 
 
 Escribes el nombre de tu peque, indicas que es el primer diente y la app la genera al instante, lista para imprimir o guardar en PDF.
 
-Última actualización: 14 de diciembre de 2026
+¿Dudas con la moneda? Te contamos [cuánto deja el Ratoncito Pérez](https://donbigotes.app/cuanto-deja-el-ratoncito-perez/) y por qué no conviene subir la cifra con el primero.
+
+Última actualización: 28 de diciembre de 2026
 
 App no afiliada a ningún titular de marcas relacionadas con el personaje tradicional, que pertenece al folclore español. Todas las ilustraciones y la marca «Don Bigotes» son propias. © Don Bigotes.
 

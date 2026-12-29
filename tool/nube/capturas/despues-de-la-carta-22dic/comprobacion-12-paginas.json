@@ -1,0 +1,3122 @@
+[
+ {
+  "ruta": "/",
+  "disp": "android-360",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1833,
+   "w": 284,
+   "h": 313
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/",
+  "disp": "android-390",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1585,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/",
+  "disp": "iphone-390",
+  "so": "ios",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1585,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ]
+ },
+ {
+  "ruta": "/",
+  "disp": "ordenador-1024",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 302,
+   "y": 1518,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/",
+  "disp": "ordenador-1199",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 390,
+   "y": 1518,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/",
+  "disp": "ordenador-1280",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 944,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/",
+  "disp": "ordenador-1920",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 1264,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/editable/",
+  "disp": "android-360",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1547,
+   "w": 284,
+   "h": 313
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/editable/",
+  "disp": "android-390",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1329,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/editable/",
+  "disp": "iphone-390",
+  "so": "ios",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1329,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ]
+ },
+ {
+  "ruta": "/editable/",
+  "disp": "ordenador-1024",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 302,
+   "y": 1287,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/editable/",
+  "disp": "ordenador-1199",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 390,
+   "y": 1287,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/editable/",
+  "disp": "ordenador-1280",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 944,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/editable/",
+  "disp": "ordenador-1920",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 1264,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/primer-diente/",
+  "disp": "android-360",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1547,
+   "w": 284,
+   "h": 313
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/primer-diente/",
+  "disp": "android-390",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1329,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/primer-diente/",
+  "disp": "iphone-390",
+  "so": "ios",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1329,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ]
+ },
+ {
+  "ruta": "/primer-diente/",
+  "disp": "ordenador-1024",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 302,
+   "y": 1287,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/primer-diente/",
+  "disp": "ordenador-1199",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 390,
+   "y": 1287,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/primer-diente/",
+  "disp": "ordenador-1280",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 944,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/primer-diente/",
+  "disp": "ordenador-1920",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 1264,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/ultimo-diente/",
+  "disp": "android-360",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1166,
+   "w": 284,
+   "h": 313
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/ultimo-diente/",
+  "disp": "android-390",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1169,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/ultimo-diente/",
+  "disp": "iphone-390",
+  "so": "ios",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1169,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ]
+ },
+ {
+  "ruta": "/ultimo-diente/",
+  "disp": "ordenador-1024",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 302,
+   "y": 1074,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/ultimo-diente/",
+  "disp": "ordenador-1199",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 390,
+   "y": 1074,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/ultimo-diente/",
+  "disp": "ordenador-1280",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 944,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/ultimo-diente/",
+  "disp": "ordenador-1920",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 1264,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/el-ratoncito-perez-existe/",
+  "disp": "android-360",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1547,
+   "w": 284,
+   "h": 313
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/el-ratoncito-perez-existe/",
+  "disp": "android-390",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1329,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/el-ratoncito-perez-existe/",
+  "disp": "iphone-390",
+  "so": "ios",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1329,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ]
+ },
+ {
+  "ruta": "/el-ratoncito-perez-existe/",
+  "disp": "ordenador-1024",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 302,
+   "y": 1287,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/el-ratoncito-perez-existe/",
+  "disp": "ordenador-1199",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 390,
+   "y": 1287,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/el-ratoncito-perez-existe/",
+  "disp": "ordenador-1280",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 944,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/el-ratoncito-perez-existe/",
+  "disp": "ordenador-1920",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 1264,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/carta-ratoncito-perez-segun-edad/",
+  "disp": "android-360",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1801,
+   "w": 284,
+   "h": 313
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/carta-ratoncito-perez-segun-edad/",
+  "disp": "android-390",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1553,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/carta-ratoncito-perez-segun-edad/",
+  "disp": "iphone-390",
+  "so": "ios",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1553,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-postcarta&mt=8",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ]
+ },
+ {
+  "ruta": "/carta-ratoncito-perez-segun-edad/",
+  "disp": "ordenador-1024",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 302,
+   "y": 1486,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/carta-ratoncito-perez-segun-edad/",
+  "disp": "ordenador-1199",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 390,
+   "y": 1486,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/carta-ratoncito-perez-segun-edad/",
+  "disp": "ordenador-1280",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 944,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/carta-ratoncito-perez-segun-edad/",
+  "disp": "ordenador-1920",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Llévate Don Bigotes al móvil esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 1264,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: apunta este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (4,99 €, un único pago): el Ratoncito dice su nombre en una nota de voz, la foto «¡Pillado!» y el vídeo de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/",
+  "disp": "android-360",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1788,
+   "w": 284,
+   "h": 313
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/",
+  "disp": "android-390",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1565,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/",
+  "disp": "iphone-390",
+  "so": "ios",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1565,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/",
+  "disp": "ordenador-1024",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 302,
+   "y": 1499,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/",
+  "disp": "ordenador-1199",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 390,
+   "y": 1499,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/",
+  "disp": "ordenador-1280",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 944,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/",
+  "disp": "ordenador-1920",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 1264,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/editable/",
+  "disp": "android-360",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1521,
+   "w": 284,
+   "h": 313
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/editable/",
+  "disp": "android-390",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1329,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/editable/",
+  "disp": "iphone-390",
+  "so": "ios",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1329,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/editable/",
+  "disp": "ordenador-1024",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 302,
+   "y": 1287,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/editable/",
+  "disp": "ordenador-1199",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 390,
+   "y": 1287,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/editable/",
+  "disp": "ordenador-1280",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 944,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/editable/",
+  "disp": "ordenador-1920",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 1264,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/primer-diente/",
+  "disp": "android-360",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1521,
+   "w": 284,
+   "h": 313
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/primer-diente/",
+  "disp": "android-390",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1329,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/primer-diente/",
+  "disp": "iphone-390",
+  "so": "ios",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1329,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/primer-diente/",
+  "disp": "ordenador-1024",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 302,
+   "y": 1287,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/primer-diente/",
+  "disp": "ordenador-1199",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 390,
+   "y": 1287,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/primer-diente/",
+  "disp": "ordenador-1280",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 944,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/primer-diente/",
+  "disp": "ordenador-1920",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 1264,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/ultimo-diente/",
+  "disp": "android-360",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1166,
+   "w": 284,
+   "h": 313
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/ultimo-diente/",
+  "disp": "android-390",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1151,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/ultimo-diente/",
+  "disp": "iphone-390",
+  "so": "ios",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1151,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/ultimo-diente/",
+  "disp": "ordenador-1024",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 302,
+   "y": 1074,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/ultimo-diente/",
+  "disp": "ordenador-1199",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 390,
+   "y": 1074,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/ultimo-diente/",
+  "disp": "ordenador-1280",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 944,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/ultimo-diente/",
+  "disp": "ordenador-1920",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 1264,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/el-ratoncito-perez-existe/",
+  "disp": "android-360",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1521,
+   "w": 284,
+   "h": 313
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/el-ratoncito-perez-existe/",
+  "disp": "android-390",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1329,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/el-ratoncito-perez-existe/",
+  "disp": "iphone-390",
+  "so": "ios",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1329,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/el-ratoncito-perez-existe/",
+  "disp": "ordenador-1024",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 302,
+   "y": 1287,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/el-ratoncito-perez-existe/",
+  "disp": "ordenador-1199",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 390,
+   "y": 1287,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/el-ratoncito-perez-existe/",
+  "disp": "ordenador-1280",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 944,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/el-ratoncito-perez-existe/",
+  "disp": "ordenador-1920",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 1264,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/carta-raton-perez-segun-edad/",
+  "disp": "android-360",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1756,
+   "w": 284,
+   "h": 313
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/carta-raton-perez-segun-edad/",
+  "disp": "android-390",
+  "so": "android",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Abrir en Google Play",
+    "href": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1533,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/carta-raton-perez-segun-edad/",
+  "disp": "iphone-390",
+  "so": "ios",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Sigue en la app, gratis"
+  ],
+  "botones": [
+   {
+    "txt": "Consíguelo en el App Store",
+    "href": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8"
+   }
+  ],
+  "insignias": 0,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": false,
+   "w": 0
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 38,
+   "y": 1533,
+   "w": 314,
+   "h": 269
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://apps.apple.com/app/id6798414411?pt=129172273&ct=web-postcarta-419&mt=8",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic App Store postcarta",
+   "Clic App Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/carta-raton-perez-segun-edad/",
+  "disp": "ordenador-1024",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 302,
+   "y": 1467,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/carta-raton-perez-segun-edad/",
+  "disp": "ordenador-1199",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": false,
+  "enPrimeraPantalla": false,
+  "aLaVistaEnImprimir": false,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 104
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 390,
+   "y": 1467,
+   "w": 420,
+   "h": 380
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/carta-raton-perez-segun-edad/",
+  "disp": "ordenador-1280",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 944,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ },
+ {
+  "ruta": "/es-419/carta-raton-perez-segun-edad/",
+  "disp": "ordenador-1920",
+  "so": "otros",
+  "errores": [],
+  "antesDeGenerar": false,
+  "titulo": [
+   "Lleva Don Bigotes a tu celular esta noche"
+  ],
+  "botones": [],
+  "insignias": 2,
+  "lateral": true,
+  "enPrimeraPantalla": true,
+  "aLaVistaEnImprimir": true,
+  "tapa": false,
+  "qr": {
+   "visible": true,
+   "w": 128
+  },
+  "desbordeX": false,
+  "cajaBloque": {
+   "x": 1264,
+   "y": 56,
+   "w": 276,
+   "h": 589
+  },
+  "textoMotivo": "Gratis: anota este diente en su diario de dientes y guarda la carta para el siguiente.\nSi quieres, el Pack Mágico (un solo pago, al precio local de la tienda): el Ratón Pérez dice su nombre en una nota de voz, la foto «¡Pillado!» y el video de la mañana siguiente, con su diente ya en la Oficina.",
+  "abierta": "https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dpostcarta%26utm_campaign%3Dpostcarta-419&hl=es_419",
+  "eventos": [
+   "Crear carta - clic",
+   "Carta generada",
+   "Clic Play Store postcarta",
+   "Clic Play Store"
+  ]
+ }
+]

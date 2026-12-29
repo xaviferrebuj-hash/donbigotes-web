@@ -1,0 +1,106 @@
+[
+  {
+    "lang": "es",
+    "vista": "movil-390",
+    "marca": [
+      {
+        "texto": "Don Bigotes",
+        "href": "/"
+      },
+      {
+        "texto": "hola@donbigotes.app",
+        "href": "mailto:hola@donbigotes.app"
+      },
+      {
+        "texto": "Versión para México y LATAM",
+        "href": "/es-419/"
+      },
+      {
+        "texto": "Privacidad",
+        "href": "/privacidad/"
+      },
+      {
+        "texto": "Términos de uso",
+        "href": "/terminos/"
+      }
+    ]
+  },
+  {
+    "lang": "es",
+    "vista": "ordenador-1280",
+    "marca": [
+      {
+        "texto": "Don Bigotes",
+        "href": "/"
+      },
+      {
+        "texto": "hola@donbigotes.app",
+        "href": "mailto:hola@donbigotes.app"
+      },
+      {
+        "texto": "Versión para México y LATAM",
+        "href": "/es-419/"
+      },
+      {
+        "texto": "Privacidad",
+        "href": "/privacidad/"
+      },
+      {
+        "texto": "Términos de uso",
+        "href": "/terminos/"
+      }
+    ]
+  },
+  {
+    "lang": "es-419",
+    "vista": "movil-390",
+    "marca": [
+      {
+        "texto": "Don Bigotes",
+        "href": "/es-419/"
+      },
+      {
+        "texto": "hola@donbigotes.app",
+        "href": "mailto:hola@donbigotes.app"
+      },
+      {
+        "texto": "Versión para España",
+        "href": "/"
+      },
+      {
+        "texto": "Privacidad",
+        "href": "/privacidad/"
+      },
+      {
+        "texto": "Términos de uso",
+        "href": "/terminos/"
+      }
+    ]
+  },
+  {
+    "lang": "es-419",
+    "vista": "ordenador-1280",
+    "marca": [
+      {
+        "texto": "Don Bigotes",
+        "href": "/es-419/"
+      },
+      {
+        "texto": "hola@donbigotes.app",
+        "href": "mailto:hola@donbigotes.app"
+      },
+      {
+        "texto": "Versión para España",
+        "href": "/"
+      },
+      {
+        "texto": "Privacidad",
+        "href": "/privacidad/"
+      },
+      {
+        "texto": "Términos de uso",
+        "href": "/terminos/"
+      }
+    ]
+  }
+]
