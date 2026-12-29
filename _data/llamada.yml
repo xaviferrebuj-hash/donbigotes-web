@@ -1,0 +1,16 @@
+# Llamada con el Ratoncito (rama web/llamada-raton-30dic, 30-dic-2026). El producto AÚN NO ESTÁ A LA VENTA.
+#
+# encendida: con las dos en false, la web sale idéntica a main (ningún bloque se pinta) y las dos páginas de la
+# llamada, /llamada-ratoncito-perez/ y /es-419/llamada-raton-perez/, llevan noindex y no las enlaza nadie.
+# El día del lanzamiento: true en el idioma que se lance. Van por separado porque España y Latinoamérica pueden
+# salir en días distintos (en es-419 el precio está sin decidir). Si salen a la vez, las dos a true.
+# Lo demás que hay que tocar ese día (sitemap, llms.txt, .md, fechas): tool/nube/informes/2026-12-30-web-llamada.md.
+encendida:
+  es: false
+  es-419: false
+
+# Precios de España: el ÚNICO sitio donde están. Con punto decimal; las páginas los pintan con coma («2,99 €»).
+# En es-419 no se pinta ningún precio («al precio local de la tienda»).
+precio:
+  llamada: "2.99"   # una llamada, de un solo uso, con la foto de ¡Pillado! con IA de propina
+  todo: "7.99"      # la llamada con su foto + Pack Mágico + los cuentos de regalo

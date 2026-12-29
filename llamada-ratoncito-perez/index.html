@@ -1,0 +1,454 @@
+---
+---
+{%- comment -%}
+Llamada en directo con el Ratoncito (rama web/llamada-raton-30dic, 30-dic-2026). PRODUCTO AÚN NO A LA VENTA.
+Bandera y precios: _data/llamada.yml (los precios solo viven allí). Con la bandera de «es» apagada, esta página
+lleva noindex, no está en sitemap.xml ni en llms.txt y no la enlaza ninguna otra página.
+El texto de «Antes de llamar» es copia literal de ratoncito_app/lib/llamada/catalogo_llamada.dart
+(versión llamada-previa-v3-29dic2026, rama nube/llamada-fase-a-29dic de don-bigotes): si cambia allí, cambia aquí.
+Las preguntas frecuentes visibles y su FAQPage tienen que decir lo mismo, letra por letra (regla 11 del CLAUDE.md).
+{%- endcomment -%}
+{%- assign on = site.data.llamada.encendida.es -%}
+{%- assign p1 = site.data.llamada.precio.llamada | replace: ".", "," -%}
+{%- assign p2 = site.data.llamada.precio.todo | replace: ".", "," -%}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0B1437">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/Fraunces-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="apple-itunes-app" content="app-id=6798414411">
+<title>Llamada para hablar con el Ratoncito Pérez | Don Bigotes</title>
+<meta name="description" content="Tu hijo habla con el Ratoncito Pérez y él le contesta por su nombre: una llamada en directo de unos tres minutos que preparas tú desde el móvil. {{ p1 }} €, pago único.">
+<meta name="robots" content="{% if on %}index, follow{% else %}noindex, nofollow{% endif %}">
+<link rel="canonical" href="https://donbigotes.app/llamada-ratoncito-perez/">
+<link rel="alternate" hreflang="es" href="https://donbigotes.app/llamada-ratoncito-perez/">
+<link rel="alternate" hreflang="es-419" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="x-default" href="https://donbigotes.app/llamada-ratoncito-perez/">
+<link rel="alternate" hreflang="es-MX" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-AR" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-CO" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-CL" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-PE" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-VE" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-EC" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-GT" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-CU" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-BO" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-DO" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-HN" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-PY" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-SV" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-NI" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-CR" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-PA" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-UY" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-PR" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<link rel="alternate" hreflang="es-US" href="https://donbigotes.app/es-419/llamada-raton-perez/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Llamada para hablar con el Ratoncito Pérez">
+<meta property="og:description" content="Tu hijo habla con el Ratoncito Pérez y él le contesta por su nombre: una llamada en directo de unos tres minutos que preparas tú desde el móvil.">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://donbigotes.app/llamada-ratoncito-perez/">
+<meta property="og:image" content="https://donbigotes.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/logo-don-bigotes.jpg">
+<link rel="stylesheet" href="/assets/base.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"Don Bigotes","url":"https://donbigotes.app/","inLanguage":"es"},
+{"@type":"Organization","name":"Don Bigotes","url":"https://donbigotes.app/","logo":"https://donbigotes.app/og.png","sameAs":["https://www.youtube.com/@DonBigotesapp","https://es.pinterest.com/donbigotesapp/","https://www.instagram.com/donbigotesapp"]},
+{"@type":"SoftwareApplication","name":"Don Bigotes","applicationCategory":"LifestyleApplication","operatingSystem":"Android, iOS","installUrl":"https://play.google.com/store/apps/details?id=es.donbigotes.app","downloadUrl":["https://play.google.com/store/apps/details?id=es.donbigotes.app","https://apps.apple.com/es/app/id6798414411"],"inLanguage":"es","description":"Aplicación para crear la carta del Ratón Pérez personalizada con el nombre de tu hijo o hija para la noche del diente. Incluye una carta gratuita en PDF y compras opcionales: el Pack Mágico y una llamada en directo con el Ratoncito.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Organization","name":"Don Bigotes"}}
+,{"@type":"WebPage","url":"https://donbigotes.app/llamada-ratoncito-perez/","dateModified":"2026-12-30","inLanguage":"es"}
+]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es una llamada de teléfono de verdad?", "acceptedAnswer": {"@type": "Answer", "text": "No. Va por internet, dentro de la app Don Bigotes: no hace falta número ni operadora. Usa el micrófono y el altavoz de tu móvil, y dura unos tres minutos."}}, {"@type": "Question", "name": "¿Mi hijo sabrá que la voz es de una inteligencia artificial?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Al empezar, la recepcionista de su Oficina se lo cuenta, dentro del cuento: como el Ratoncito es tan pequeño, por teléfono su voz la pone una inteligencia artificial. Si lo pregunta durante la llamada, el Ratoncito le dice que sí. No lo niega nunca."}}, {"@type": "Question", "name": "¿Qué contesta si le pregunta si es de verdad?", "acceptedAnswer": {"@type": "Answer", "text": "Ni sí ni no. Le devuelve la pregunta («¿tú qué crees?») y, si insiste, le dice que eso se lo pregunte a papá o a mamá. Lo que le contestéis después lo decidís vosotros."}}, {"@type": "Question", "name": "¿Qué datos se envían y a quién?", "acceptedAnswer": {"@type": "Answer", "text": "Mientras dura la llamada, la voz de quien hable cerca del móvil y lo que has rellenado (nombre de pila, edad, el diente, algo que ha hecho bien, algo en lo que animarle y quién está con él) viajan en directo, cifrados, a ElevenLabs, el servicio que da voz al Ratoncito. La app no graba la llamada. El servicio de voz guarda lo hablado y lo que has rellenado mientras dura, y lo borramos al colgar."}}, {"@type": "Question", "name": "¿Cuánto cuesta?", "acceptedAnswer": {"@type": "Answer", "text": "{{ p1 }} € en un solo pago, sin suscripción: una llamada, con la foto de «¡Pillado!» hecha con IA de propina. Con el Pack Mágico y los cuentos de regalo, todo junto sale por {{ p2 }} €."}}, {"@type": "Question", "name": "¿Y si se corta?", "acceptedAnswer": {"@type": "Answer", "text": "Si no llega al minuto, tienes otra llamada sin coste. Si no llega a empezar, no se gasta. Además, puedes colgar cuando quieras, y se corta sola a los 3:40."}}]}
+</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:700;line-height:1.07;letter-spacing:-.01em}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(18px,4vw,26px)}
+.night{position:relative;background:radial-gradient(120% 90% at 82% -10%, rgba(242,193,78,.16), transparent 55%), linear-gradient(160deg,var(--night-1) 0%, var(--night-2) 58%, var(--night-3) 135%);color:#fff;overflow:hidden}
+.sky::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.6;background-image:
+ radial-gradient(1.4px 1.4px at 12% 22%,#fff,transparent),radial-gradient(1.2px 1.2px at 26% 64%,#fff,transparent),
+ radial-gradient(1px 1px at 38% 14%,#fff,transparent),radial-gradient(1.5px 1.5px at 54% 40%,#fff,transparent),
+ radial-gradient(1px 1px at 66% 72%,#fff,transparent),radial-gradient(1.3px 1.3px at 74% 26%,#fff,transparent),
+ radial-gradient(1px 1px at 88% 56%,#fff,transparent),radial-gradient(1.2px 1.2px at 18% 84%,#fff,transparent),
+ radial-gradient(1px 1px at 46% 90%,#fff,transparent),radial-gradient(1.4px 1.4px at 92% 82%,#fff,transparent)}
+.moon{position:absolute;top:-66px;right:-30px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle at 38% 36%,#FFF6DD,#F2C14E 60%,rgba(242,193,78,0) 72%);filter:blur(2px);opacity:.85;pointer-events:none}
+.paper-band{background:var(--paper);position:relative;overflow:hidden}
+.cream-band{background:var(--paper);position:relative;overflow:hidden}
+.hero{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,60px);align-items:center;padding:clamp(28px,5vw,48px) 0 clamp(60px,8vw,96px)}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.72rem;color:var(--gold-soft);margin-bottom:18px}
+.eyebrow::before{content:"\2726";color:var(--gold)}
+.hero h1{font-size:var(--t-h1);color:#fff}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--gold-soft)}
+.hero .sub{margin-top:18px;font-size:clamp(1.02rem,1.6vw,1.16rem);color:var(--mist);max-width:38ch}
+.aviso-ia{margin-top:18px;max-width:440px;padding:14px 18px;border-radius:14px;background:rgba(242,193,78,.1);border:1px solid rgba(242,193,78,.38);color:#fff;font-size:.98rem;line-height:1.5}
+.aviso-ia b{color:var(--gold-soft)}
+.hero-cta{margin-top:24px;font-size:1.08rem;padding:16px 32px}
+.hero-note{margin-top:13px;font-size:.9rem;color:var(--mist);letter-spacing:.02em}
+.hero-img{position:relative;display:flex;justify-content:center}
+.hero-img .glow{position:absolute;inset:-8%;border-radius:50%;background:radial-gradient(circle,rgba(242,193,78,.28),transparent 66%);filter:blur(8px)}
+.hero-img figure{position:relative;margin:0;text-align:center}
+.hero-img img{width:480px;max-width:100%;height:auto;border-radius:20px;border:3px solid rgba(255,255,255,.1);box-shadow:0 34px 72px rgba(0,0,0,.5)}
+.hero-img figcaption{margin:14px auto 0;max-width:34ch;font-size:.88rem;line-height:1.45;color:var(--mist)}
+.section{padding:clamp(56px,8vw,96px) 0}
+.s-head{text-align:center;max-width:50rem;margin:0 auto}
+.s-head .eyebrow{justify-content:center;color:var(--gold-deep)}
+.s-head .eyebrow::before{color:var(--gold-deep)}
+.s-head h2{font-size:var(--t-h2);color:var(--ink)}
+.s-head p{margin:14px auto 0;color:var(--ink-soft);font-size:1.06rem;max-width:36rem}
+.s-head p a,.card p a,.texto a,.nota a{color:var(--enlace);font-weight:700}
+.features{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:44px;align-items:stretch;max-width:980px;margin-left:auto;margin-right:auto}
+.card{background:#fff;border:1px solid var(--paper-2);border-radius:18px;box-shadow:0 10px 30px rgba(58,46,34,.06);overflow:hidden;display:flex;flex-direction:column}
+.card .c-text{padding:26px 24px 22px}
+.card h3{font-size:1.28rem;color:var(--ink);margin-bottom:10px}
+.card p{color:var(--ink-soft);font-size:.98rem}
+.card p+p{margin-top:10px}
+.tag-pill{display:inline-block;font-weight:800;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 11px;border-radius:999px;margin-bottom:14px;background:#FBEFD2;color:#8C5D0E}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,34px);margin-top:50px;counter-reset:s}
+.step{text-align:center;position:relative}
+.step .num{counter-increment:s;width:52px;height:52px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:700;font-size:1.3rem;color:var(--night-1);background:linear-gradient(180deg,var(--gold-soft),var(--gold))}
+.step .num::before{content:counter(s)}
+.step h3{font-size:1.18rem;color:var(--ink);margin-bottom:6px}
+.step p{color:var(--ink-soft);font-size:.97rem;max-width:32ch;margin:0 auto}
+.nota{text-align:center;color:var(--ink-soft);margin:34px auto 0;max-width:40rem}
+.dos-col{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,56px);align-items:center;max-width:980px;margin:44px auto 0}
+.texto p{color:var(--ink-soft);font-size:1.02rem}
+.texto p+p,.texto p+ul,.texto ul+p{margin-top:14px}
+.texto ul{list-style:none;display:grid;gap:10px}
+.texto li{position:relative;padding-left:26px;color:var(--ink-soft)}
+.texto li::before{content:"\2726";position:absolute;left:0;top:0;color:var(--gold-deep)}
+.texto li b,.texto p b{color:var(--ink)}
+.pantalla{margin:0;text-align:center}
+.pantalla img{width:270px;max-width:100%;height:auto;margin:0 auto;border-radius:26px;border:8px solid #1B1F2E;box-shadow:0 26px 60px rgba(11,20,55,.28)}
+.pantalla figcaption{margin:12px auto 0;max-width:30ch;font-size:.86rem;line-height:1.45;color:var(--ink-soft)}
+.dudas{max-width:860px;margin:44px auto 0;display:grid;gap:14px}
+.duda{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px;align-items:start;background:#fff;border:1px solid var(--paper-2);border-radius:16px;padding:18px 22px}
+.duda dt{font-family:'Fraunces',serif;font-weight:600;font-size:1.12rem;color:var(--ink);line-height:1.3}
+.duda dd{color:var(--ink-soft)}
+.nunca{max-width:860px;margin:22px auto 0;padding:22px 24px;border-radius:16px;background:var(--paper-2)}
+.nunca h3{font-size:1.15rem;color:var(--ink);margin-bottom:10px}
+.nunca p{color:var(--ink-soft)}
+.literal{max-width:860px;margin:44px auto 0;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(22px,4vw,44px);align-items:start}
+.literal-caja{background:#fff;border:1px solid var(--paper-edge);border-left:4px solid var(--gold-deep);border-radius:14px;padding:22px 24px}
+.literal-caja .lc-t{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--enlace);margin-bottom:12px}
+.literal-caja blockquote p{color:var(--ink-soft);font-size:.98rem}
+.literal-caja blockquote p+p{margin-top:12px}
+.literal-caja blockquote p.lc-fuerte{color:var(--ink);font-weight:800}
+.casilla{display:flex;gap:12px;align-items:flex-start}
+.casilla::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border:2px solid var(--ink-soft);border-radius:4px}
+.precio-nota{text-align:center;color:var(--ink-soft);max-width:40rem;margin:28px auto 0}
+.faq{max-width:760px;margin:46px auto 0}
+.faq details{border-bottom:1px solid var(--paper-2);padding:6px 0}
+.faq summary{cursor:pointer;list-style:none;font-family:'Fraunces',serif;font-weight:600;font-size:1.14rem;color:var(--ink);padding:16px 36px 16px 2px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-family:'Nunito Sans';font-weight:700;font-size:1.5rem;color:var(--gold-deep)}
+.faq details[open] summary::after{content:"\2013"}
+.faq .ans{padding:0 2px 18px;color:var(--ink-soft)}
+.badges{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.dl-wrap{text-align:center;max-width:680px;margin:0 auto}
+.dl-wrap h2{font-size:var(--t-h2);color:var(--ink);margin-top:6px}
+.dl-wrap .lead{margin-top:14px;color:var(--ink-soft);font-size:1.1rem}
+.fecha-actualizacion{margin:24px auto 0;font-size:.8rem;line-height:1.6;color:#8b93bf;text-align:center}
+@media(max-width:920px){
+  .hero{grid-template-columns:1fr;text-align:center}
+  .hero .sub,.aviso-ia{margin-left:auto;margin-right:auto}
+  .hero .eyebrow{justify-content:center}
+  .hero .badges{justify-content:center!important}
+  .hero .qr-app{justify-content:center}
+  .hero-img{order:-1}
+  .hero-img img{width:420px}
+  .steps{grid-template-columns:1fr}
+  .dos-col,.literal{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .features{grid-template-columns:1fr}
+  .duda{grid-template-columns:1fr;gap:6px}
+}
+</style>
+<!-- Plausible Analytics (sin cookies) + soporte de eventos personalizados -->
+<script defer data-domain="donbigotes.app" src="https://plausible.io/js/script.js"></script>
+<script>window.plausible = window.plausible || function () { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+{% include producto.html %}
+</head>
+<body>
+<div class="night sky">
+<span class="moon"></span>
+<div class="wrap">
+  {% include cabecera.html lang="es" %}
+  <header class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">Llamada en directo</span>
+      <h1>Que tu peque hable con el <em>Ratoncito Pérez</em></h1>
+      <p class="sub">Una llamada de unos tres minutos en la que tu peque le habla y el Ratoncito le contesta: por su nombre, sabiendo qué diente se le ha caído y algo que ha hecho bien. La preparas tú desde el móvil y estás a su lado todo el rato.</p>
+      <p class="aviso-ia"><b>Su voz está hecha con inteligencia artificial</b>, y la llamada se lo cuenta a tu peque al empezar, dentro del cuento.</p>
+      <div class="badges" style="justify-content:flex-start;margin-top:4px">
+        <a class="btn-gold hero-cta" data-enlace="tienda" style="text-decoration:none">&#10024; Preparar la llamada en la app</a>
+      </div>
+      <div class="badges" style="justify-content:flex-start;margin-top:14px">
+        <a href="https://play.google.com/store/apps/details?id=es.donbigotes.app&referrer=utm_source%3Dweb%26utm_medium%3Dweb-producto%26utm_campaign%3Dllamada-raton-perez" target="_blank" rel="noopener"><img src="/assets/img/google-play-badge-es.png" alt="Disponible en Google Play" style="width:186px;height:72px" width="646" height="250"></a>
+        <a href="https://apps.apple.com/es/app/id6798414411?pt=129172273&ct=web-producto&mt=8" data-enlace="appstore" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;height:72px"><img src="/assets/img/app-store-badge-es.svg" alt="Cons&iacute;guelo en el App Store" width="165" height="55" style="width:165px;height:55px"></a>
+      </div>
+      {% include qr-app.html lang="es" %}
+      <p class="hero-note">{{ p1 }} € pago único &middot; Un solo uso &middot; Sin suscripción</p>
+    </div>
+    <div class="hero-img">
+      <span class="glow"></span>
+      <figure>
+        <img src="/oficina-video.webp" alt="El Ratoncito Pérez en su despacho de la Oficina, junto a la lámpara" width="720" height="540">
+        <figcaption>Contesta desde su despacho de la Oficina.</figcaption>
+      </figure>
+    </div>
+  </header>
+</div>
+</div><!-- /night -->
+
+<!-- Para buscadores e IA: la respuesta directa, en tarjeta bajo el hero (como en las demás páginas de producto) -->
+<section class="geo-band paper-band">
+  <div class="wrap">
+    <p class="geo-capsula">Para que tu hijo hable en directo con el Ratoncito Pérez está la llamada de la app Don Bigotes (Android e iPhone): una conversación de unos tres minutos, por internet y dentro de la app, en la que el Ratoncito le escucha y le contesta. Tú la preparas en medio minuto con su nombre, su edad, el diente y algo que haya hecho bien, y estás a su lado mientras dura. La voz está hecha con inteligencia artificial y se le dice al empezar. Cuesta {{ p1 }} € en un solo pago y trae de propina una foto de «¡Pillado!» hecha con IA en su habitación.</p>
+  </div>
+</section>
+
+<section class="section cream-band" id="para-quien">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="eyebrow">Para quién es</span>
+      <h2>Para el que empieza a dudar, y para el que solo quiere hablar con él</h2>
+    </div>
+    <div class="features">
+      <article class="card">
+        <div class="c-text">
+          <h3>Si empieza a dudar</h3>
+          <p>Hacia los seis o siete años llegan las preguntas, casi siempre porque alguien en el cole ha dicho que son los padres. La llamada no intenta convencerle de nada. Le deja preguntar lo que quiera y, si pregunta si el Ratoncito es de verdad, él le devuelve la pregunta y le manda a vosotros, que sois quienes sabéis qué contestarle.</p>
+          <p>Lo que le digáis después es cosa vuestra. Si te ayuda, aquí tienes <a href="/el-ratoncito-perez-existe/">qué contestarle según su edad</a>.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="c-text">
+          <h3>Si le hace ilusión hablar con él</h3>
+          <p>Hay peques que no dudan nada: lo que quieren es contarle cómo se les cayó el diente, preguntarle cómo sube a la cama o dónde guarda tantos dientes.</p>
+          <p>Para ellos, la llamada es eso: tres minutos con el Ratoncito, que les escucha, les llama por su nombre y sabe eso que han hecho bien.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section paper-band" id="que-pasa">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="eyebrow">La llamada</span>
+      <h2>Qué pasa en la llamada</h2>
+      <p>No es una grabación: el Ratoncito contesta a lo que oye, así que cada llamada es distinta. Pero siempre sigue el mismo camino.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num"></div>
+        <h3>Contesta la Oficina</h3>
+        <p>Al descolgar, la recepcionista de su Oficina saluda y le cuenta, dentro del cuento, que como el Ratoncito es tan pequeño, por teléfono su voz la pone una inteligencia artificial. Luego le pasa con él.</p>
+      </div>
+      <div class="step">
+        <div class="num"></div>
+        <h3>Hablan del diente</h3>
+        <p>El Ratoncito le saluda por su nombre y le pregunta cómo se le cayó el diente. Le escucha, le dice que sus ayudantes le han contado eso que ha hecho bien y contesta a lo que pregunte.</p>
+      </div>
+      <div class="step">
+        <div class="num"></div>
+        <h3>Buenas noches</h3>
+        <p>Le explica dónde dejar el diente y que se duerma pronto, porque solo pasa cuando todos duermen. Hacia los tres minutos se despide, porque le llaman de otra casa, y cuelga él.</p>
+      </div>
+    </div>
+    <p class="nota">Dura unos tres minutos y nunca pasa de 3:40. Tú puedes colgar cuando quieras, y si le pides al Ratoncito que se despida, se despide.</p>
+  </div>
+</section>
+
+<section class="section cream-band" id="como-se-prepara">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="eyebrow">Antes de llamar</span>
+      <h2>Medio minuto para prepararla</h2>
+    </div>
+    <div class="dos-col">
+      <div class="texto">
+        <p>Desde tu móvil, antes de llamar, le cuentas al Ratoncito unas pocas cosas de tu peque. Casi todo es tocar una opción; si ninguna encaja, completas una frase corta («ha… aprendido a montar en bici»).</p>
+        <ul>
+          <li><b>Su nombre y su edad.</b> Solo el nombre de pila, y de 3 a 10 años. Si ya tienes a tu peque en la app, vienen puestos.</li>
+          <li><b>El diente.</b> Si es el primero y cuál se le ha caído.</li>
+          <li><b>Algo que ha hecho bien.</b> Recoger sus juguetes, ayudar a poner la mesa, ser valiente con el diente…</li>
+          <li><b>Algo en lo que animarle.</b> Cepillarse antes de dormir, dormirse pronto, leer un ratito cada día…</li>
+          <li><b>Quién le acompaña.</b> Mamá, papá, la abuela, el abuelo… El Ratoncito sabe que estás ahí.</li>
+        </ul>
+        <p>Después, la pantalla «Antes de llamar» te cuenta qué pasa con la voz y con los datos, y no deja llamar hasta que marcas dos casillas.</p>
+      </div>
+      <figure class="pantalla">
+        <img src="/assets/img/llamada/formulario-29dic.webp" alt="Formulario de la llamada en la app: nombre, edad, si es su primer diente y qué diente se le ha caído" width="540" height="1200" loading="lazy">
+        <figcaption>El formulario de la llamada (versión en pruebas: puede cambiar algún detalle).</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section paper-band" id="si-duda">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="eyebrow">Las preguntas difíciles</span>
+      <h2>Lo que pregunta un niño que duda, y lo que contesta el Ratoncito</h2>
+      <p>Entre los seis y los nueve años preguntan para pillarle. El Ratoncito contesta con humor y con cosas de su oficio, con sus palabras en cada llamada, pero nunca da nada que se pueda comprobar.</p>
+    </div>
+    <dl class="dudas">
+      <div class="duda"><dt>«¿Eres de verdad?»</dt><dd>Ni sí ni no. Le devuelve la pregunta, «¿tú qué crees?», y si insiste, le dice que eso se lo pregunte a papá o a mamá.</dd></div>
+      <div class="duda"><dt>«¿Eres un robot?»</dt><dd>Sí, sin salirse del cuento: como es tan pequeño, por teléfono la voz se la pone una inteligencia artificial de la Oficina. No lo niega nunca.</dd></div>
+      <div class="duda"><dt>«¿Por dónde vas a entrar?»</dt><dd>Por donde haga falta: después de tantos años, un ratón encuentra agujeritos que nadie ve. Nunca dice cuál, ni a qué hora pasa.</dd></div>
+      <div class="duda"><dt>«¿Cuánto me vas a dejar?»</dt><dd>Es una sorpresa, y lo que deja nunca se sabe hasta la mañana. No dice cantidades ni promete regalos.</dd></div>
+      <div class="duda"><dt>«¿Cómo sabes cuál es mi casa?»</dt><dd>En la Oficina, su prima Clementina marca en sus mapas cada casa donde se ha caído un diente.</dd></div>
+      <div class="duda"><dt>«No se lo digas a mis padres»</dt><dd>Él no guarda secretos a los mayores que le cuidan: eso se lo puede contar a ellos.</dd></div>
+    </dl>
+    <div class="nunca">
+      <h3>Lo que el Ratoncito no hace nunca</h3>
+      <p>Pedir apellidos, dirección o colegio (y si alguien los dice, no los repite). Prometer dinero o regalos. Dar miedo o hablar de castigos. Describir su casa o su cuarto. Nombrar la app, precios o compras, o animar a pedir otra llamada. Si tu peque cuenta algo que preocupa, no le pregunta más: le pide que se lo cuente a quien está con él, y se despide.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section cream-band" id="foto">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="eyebrow">De propina</span>
+      <h2>«¡Pillado!» en su propia habitación</h2>
+      <p>Con la llamada viene una foto hecha con inteligencia artificial. Haces una foto de su cuarto y tocas dónde quieres que aparezca el Ratoncito; la app te propone tres versiones y te quedas con la que más te guste. Por la mañana, ahí está la prueba de que pasó por su habitación.</p>
+      <p>No es el fotomontaje «¡Pillado!» del Pack Mágico: aquí la imagen la crea una inteligencia artificial con la foto de su propio cuarto, y lleva una marca discreta que dice que está hecha con IA. Para hacerla, la foto del cuarto viaja, sin la ubicación, a fal, el servicio que crea la imagen.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section paper-band" id="sin-letra-pequena">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="eyebrow">Sin letra pequeña</span>
+      <h2>Lo que conviene saber antes de comprarla</h2>
+    </div>
+    <div class="features">
+      <article class="card">
+        <div class="c-text">
+          <h3>La voz es inteligencia artificial, y se lo dice</h3>
+          <p>El Ratoncito y la recepcionista de su Oficina son voces creadas con inteligencia artificial. Ella se lo cuenta a tu peque nada más descolgar, dentro del cuento, y si lo pregunta durante la llamada, el Ratoncito le dice que sí.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="c-text">
+          <h3>Tú estás al lado</h3>
+          <p>La llamada la abres tú, en tu móvil, con el altavoz puesto. La app no deja llamar hasta que marcas que estás al lado de tu peque, y puedes colgar cuando quieras.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="c-text">
+          <h3>No es una llamada de teléfono</h3>
+          <p>No hace falta número ni operadora: va por internet, dentro de la app, y usa el micrófono del móvil. No se crea ninguna cuenta, y no sale ni tu teléfono ni tu correo.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="c-text">
+          <h3>Una llamada por compra</h3>
+          <p>Para que cada compra sirva para una sola llamada, nuestro servidor apunta la compra, sin tu nombre ni el de tu peque, y borra ese apunte a los 120 días.</p>
+        </div>
+      </article>
+    </div>
+    <div class="literal">
+      <div class="literal-caja">
+        <p class="lc-t">La pantalla «Antes de llamar», palabra por palabra</p>
+        <blockquote>
+          <p class="lc-fuerte">El Ratón de la llamada es una voz creada con inteligencia artificial. Al empezar, la recepcionista de su Oficina se lo cuenta a tu peque, dentro del cuento.</p>
+          <p>Para hablar con él, la app usa el micrófono. La voz de quien hable cerca del móvil y lo que has rellenado viajan en directo, cifrados, a ElevenLabs, el servicio que da voz al Ratón. La app no graba la llamada. El servicio de voz guarda lo hablado y lo que has rellenado mientras dura, y lo borramos al colgar.</p>
+          <p>Dura unos tres minutos y se corta sola a los 3:40. Puedes colgar cuando quieras.</p>
+          <p class="casilla">Estoy al lado de mi peque y el altavoz está puesto.</p>
+          <p class="casilla">Sé que el Ratón es una voz hecha con inteligencia artificial y que lo que se diga cerca del móvil viaja en directo al servicio de voz. No diremos apellidos ni direcciones.</p>
+        </blockquote>
+      </div>
+      <figure class="pantalla">
+        <img src="/assets/img/llamada/antes-de-llamar-v3.webp" alt="Pantalla «Antes de llamar» de la app, con el aviso de inteligencia artificial, qué datos viajan y las dos casillas" width="540" height="1200" loading="lazy">
+        <figcaption>Hasta marcar las dos casillas, el botón «Llamar al Ratón» no se enciende.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section cream-band" id="precio">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="eyebrow">Precio</span>
+      <h2>Qué cuesta y qué incluye</h2>
+    </div>
+    <div class="features">
+      <article class="card">
+        <div class="c-text">
+          <span class="tag-pill">La llamada</span>
+          <h3>{{ p1 }} €, un solo pago</h3>
+          <p>Una llamada de unos tres minutos, de un solo uso, con la foto de «¡Pillado!» hecha con IA de propina. Sin suscripción.</p>
+          <p>Si se corta antes del minuto, tienes otra sin coste. Si no llega a empezar, no se gasta.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="c-text">
+          <span class="tag-pill">Todo junto</span>
+          <h3>{{ p2 }} €, un solo pago</h3>
+          <p>La llamada con su foto, el Pack Mágico (nota de voz con su nombre, fotomontaje «¡Pillado!», vídeo desde la Oficina y Diploma de Valentía) y, de regalo, los cuentos: <a href="/cuento-ratoncito-perez/">«La historia de Don Bigotes»</a> entera y los <a href="/cuentos-clasicos-para-dormir/">cuentos clásicos para dormir</a>.</p>
+        </div>
+      </article>
+    </div>
+    <p class="precio-nota">La carta del Ratoncito con su nombre sigue siendo gratis, con llamada o sin ella.</p>
+  </div>
+</section>
+
+<section class="section paper-band" id="faq">
+  <div class="wrap">
+    <div class="s-head">
+      <span class="eyebrow">Dudas</span>
+      <h2>Preguntas frecuentes</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>¿Es una llamada de teléfono de verdad?</summary><div class="ans">No. Va por internet, dentro de la app Don Bigotes: no hace falta número ni operadora. Usa el micrófono y el altavoz de tu móvil, y dura unos tres minutos.</div></details>
+      <details><summary>¿Mi hijo sabrá que la voz es de una inteligencia artificial?</summary><div class="ans">Sí. Al empezar, la recepcionista de su Oficina se lo cuenta, dentro del cuento: como el Ratoncito es tan pequeño, por teléfono su voz la pone una inteligencia artificial. Si lo pregunta durante la llamada, el Ratoncito le dice que sí. No lo niega nunca.</div></details>
+      <details><summary>¿Qué contesta si le pregunta si es de verdad?</summary><div class="ans">Ni sí ni no. Le devuelve la pregunta («¿tú qué crees?») y, si insiste, le dice que eso se lo pregunte a papá o a mamá. Lo que le contestéis después lo decidís vosotros.</div></details>
+      <details><summary>¿Qué datos se envían y a quién?</summary><div class="ans">Mientras dura la llamada, la voz de quien hable cerca del móvil y lo que has rellenado (nombre de pila, edad, el diente, algo que ha hecho bien, algo en lo que animarle y quién está con él) viajan en directo, cifrados, a ElevenLabs, el servicio que da voz al Ratoncito. La app no graba la llamada. El servicio de voz guarda lo hablado y lo que has rellenado mientras dura, y lo borramos al colgar.</div></details>
+      <details><summary>¿Cuánto cuesta?</summary><div class="ans">{{ p1 }} € en un solo pago, sin suscripción: una llamada, con la foto de «¡Pillado!» hecha con IA de propina. Con el Pack Mágico y los cuentos de regalo, todo junto sale por {{ p2 }} €.</div></details>
+      <details><summary>¿Y si se corta?</summary><div class="ans">Si no llega al minuto, tienes otra llamada sin coste. Si no llega a empezar, no se gasta. Además, puedes colgar cuando quieras, y se corta sola a los 3:40.</div></details>
+    </div>
+    <div class="s-head" style="margin-top:28px"><p>¿Tu hijo te pregunta si el Ratoncito Pérez existe? <a href="/el-ratoncito-perez-existe/">Qué contestarle según su edad</a>.</p></div>
+  </div>
+</section>
+
+<section class="section cream-band" id="relacionado">
+  <div class="wrap">
+    <div class="s-head"><span class="eyebrow">Relacionado</span></div>
+    <div class="badges" style="flex-wrap:wrap">
+        <a class="btn-ghost" href="/voz-raton-perez/" style="text-decoration:none">¿Prefieres una nota de voz?</a>
+        <a class="btn-ghost" href="/fotomontaje-ratoncito-perez/" style="text-decoration:none">El fotomontaje «¡Pillado!»</a>
+        <a class="btn-ghost" href="/app-raton-perez/" style="text-decoration:none">Todo en una app</a>
+        <a class="btn-ghost" href="/el-ratoncito-perez-existe/" style="text-decoration:none">¿El Ratoncito Pérez existe?</a>
+    </div>
+  </div>
+</section>
+
+{%- capture lead_llamada -%}La llamada con el Ratoncito, {{ p1 }} &euro; en un solo pago. La carta con su nombre, gratis siempre.{%- endcapture %}
+{% include cta-app.html lang="es" medio="web-producto" campana="llamada-raton-perez" ct="web-producto" id="descargar" titulo="Prepara la llamada en la app Don Bigotes" lead=lead_llamada %}
+
+<div class="night sky">
+  <span class="moon"></span>
+  <div class="wrap">
+<p class="fecha-actualizacion">Última actualización: 30 de diciembre de 2026</p>
+    {% include pie.html lang="es" %}
+  </div>
+</div>
+
+<script src="/js/enlaces-app.js"></script>
+</body>
+</html>

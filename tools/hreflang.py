@@ -47,6 +47,8 @@ PAREJAS = [
     ("se-ha-tragado-el-diente/", "es-419/se-trago-el-diente/"),
     ("video-raton-perez/", "es-419/video-raton-perez/"),
     ("cuanto-deja-el-ratoncito-perez/", "es-419/cuanto-deja-el-raton-perez/"),
+    # Llamada (30-dic-2026): sin publicar; con la bandera de _data/llamada.yml apagada, las dos llevan noindex.
+    ("llamada-ratoncito-perez/", "es-419/llamada-raton-perez/"),
 ]
 
 PAISES = ["MX", "AR", "CO", "CL", "PE", "VE", "EC", "GT", "CU", "BO",
