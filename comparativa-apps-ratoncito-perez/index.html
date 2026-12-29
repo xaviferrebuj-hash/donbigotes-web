@@ -86,7 +86,7 @@
     {
       "@type": "Question",
       "name": "¿Se puede hablar en directo con el Ratoncito Pérez?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Sí: RatónPérez.app ofrece videollamadas de pago por minutos (4,99 € por 3+1 minutos). Don Bigotes no hace llamadas: su nota de voz dice el nombre de tu peque, se paga una vez dentro del Pack Mágico y se puede volver a escuchar siempre."}
+      "acceptedAnswer": {"@type": "Answer", "text": "Sí: RatónPérez.app ofrece videollamadas de pago por minutos (4,99 € por 3+1 minutos). {% if site.data.llamada.encendida.es %}Don Bigotes también tiene una llamada en directo: unos tres minutos con el Ratoncito, con una voz hecha con inteligencia artificial que se lo dice al niño al empezar, por {{ site.data.llamada.precio.llamada | replace: ".", "," }} € en un solo pago. Y su nota de voz dice el nombre de tu peque, va en el Pack Mágico y se puede volver a escuchar siempre.{% else %}Don Bigotes no hace llamadas: su nota de voz dice el nombre de tu peque, se paga una vez dentro del Pack Mágico y se puede volver a escuchar siempre.{% endif %}"}
     }
   ]
 }
@@ -367,7 +367,7 @@
       <p><b>Quieres la carta esta noche, gratis:</b> Don Bigotes (Android e iPhone). La carta con su nombre sale en PDF en menos de un minuto.</p>
       <p><b>Quieres que el Ratoncito diga el nombre de tu hijo:</b> solo Don Bigotes lo hace dentro de la app. En Ilusiono puedes encargar un vídeo con dedicatoria por email (14,90 €).</p>
       <p><b>Quieres una llamada:</b> «Llamada del Ratoncito Pérez». El mensaje es el mismo para todos los niños y la versión gratuita lleva anuncios.</p>
-      <p><b>Quieres que hable con él en directo:</b> RatónPérez.app hace videollamadas con un Ratón Pérez animado que dice su nombre, a 4,99 € por 3+1 minutos (caducan a los 7 días). Si prefieres que su voz se quede, la nota de voz de Don Bigotes va en el Pack Mágico: se paga una vez y se escucha siempre que queráis.</p>
+      <p><b>Quieres que hable con él en directo:</b> RatónPérez.app hace videollamadas con un Ratón Pérez animado que dice su nombre, a 4,99 € por 3+1 minutos (caducan a los 7 días).{% if site.data.llamada.encendida.es %} En Don Bigotes, la <a href="/llamada-ratoncito-perez/">llamada con el Ratoncito</a> dura unos tres minutos y cuesta {{ site.data.llamada.precio.llamada | replace: ".", "," }} € en un solo pago.{% endif %} Si prefieres que su voz se quede, la nota de voz de Don Bigotes va en el Pack Mágico: se paga una vez y se escucha siempre que queráis.</p>
       <p><b>Solo quieres apuntar qué diente se cayó y cuándo:</b> <a href="/diario-dientes-de-leche/">Diario de dientes: gratis y para siempre</a>; se comparte con los abuelos sin subir nada a ningún servidor. «El Ratón Pérez» de Vanrock hace lo mismo y además comparte con abuelos, a cambio de subir las fotos y los vídeos a su servicio.</p>
       <p><b>Prefieres no instalar nada:</b> Ilusiono vende la carta y los vídeos como archivos por email.</p>
     </div>
@@ -442,7 +442,7 @@
       </details>
       <details>
         <summary>¿Se puede hablar en directo con el Ratoncito Pérez?</summary>
-        <p>Sí: RatónPérez.app ofrece videollamadas de pago por minutos (4,99 € por 3+1 minutos). Don Bigotes no hace llamadas: su nota de voz dice el nombre de tu peque, se paga una vez dentro del Pack Mágico y se puede volver a escuchar siempre.</p>
+        <p>Sí: RatónPérez.app ofrece videollamadas de pago por minutos (4,99 € por 3+1 minutos). {% if site.data.llamada.encendida.es %}Don Bigotes también tiene una llamada en directo: unos tres minutos con el Ratoncito, con una voz hecha con inteligencia artificial que se lo dice al niño al empezar, por {{ site.data.llamada.precio.llamada | replace: ".", "," }} € en un solo pago. Y su nota de voz dice el nombre de tu peque, va en el Pack Mágico y se puede volver a escuchar siempre.{% else %}Don Bigotes no hace llamadas: su nota de voz dice el nombre de tu peque, se paga una vez dentro del Pack Mágico y se puede volver a escuchar siempre.{% endif %}</p>
       </details>
     </div>
   </section>

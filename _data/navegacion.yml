@@ -27,6 +27,8 @@ es:
     - titulo: La app
       enlaces:
         - { texto: App del Ratoncito Pérez, url: /app-raton-perez/ }
+        # Solo sale con la bandera de la llamada encendida (_data/llamada.yml; lo mira _includes/pie.html).
+        - { texto: Llamada con el Ratoncito, url: /llamada-ratoncito-perez/, llamada: true }
         - { texto: Mensaje de voz, url: /voz-raton-perez/ }
         - { texto: Vídeo desde su Oficina, url: /video-raton-perez/ }
         - { texto: Foto junto a tu peque, url: /foto-raton-perez/ }
@@ -75,6 +77,7 @@ es-419:
     - titulo: La app
       enlaces:
         - { texto: App del Ratón Pérez, url: /es-419/app-raton-perez/ }
+        - { texto: Llamada con el Ratón Pérez, url: /es-419/llamada-raton-perez/, llamada: true }
         - { texto: Mensaje de voz, url: /es-419/voz-raton-perez/ }
         - { texto: Video desde su Oficina, url: /es-419/video-raton-perez/ }
         - { texto: Foto junto a tu hijo, url: /es-419/foto-raton-perez/ }

@@ -336,7 +336,7 @@ img{display:block;max-width:100%}
       <div class="tl-hito">
         <span class="tl-nodo">&#127769;</span>
         <span class="tl-etq">Esa noche</span>
-        <div class="tl-cards">
+        <div class="tl-cards{% if site.data.llamada.encendida.es %} dos{% endif %}">{% include llamada.html lang="es" donde="home-noche" %}
           <article class="tl-card">
             <h3>El diente, bajo la almohada</h3>
             <p>Mientras duerme, tú lo dejas todo listo en la app en dos minutos.</p>
@@ -464,7 +464,7 @@ img{display:block;max-width:100%}
         <span class="tag-pill tag-pack">Cuento</span>
         <h3>La historia de Don Bigotes</h3>
         <p>Los otros ocho capítulos del cuento: compra única de 3,99 €, sin suscripción, para todos los peques del móvil. <a href="/cuento-ratoncito-perez/">Escucha el capítulo 1 gratis</a>.</p>
-      </article>
+      </article>{% include llamada.html lang="es" donde="home-precio" %}
     </div>
   </div>
 </section>

@@ -16,7 +16,7 @@
       {%- for c in n.columnas %}
       <div class="db-pie-col">
         <p class="db-pie-tit">{{ c.titulo }}</p>
-        {%- for e in c.enlaces %}<a href="{{ e.url }}">{{ e.texto }}</a>{% endfor -%}
+        {%- for e in c.enlaces %}{% if e.llamada == nil or site.data.llamada.encendida[include.lang] %}<a href="{{ e.url }}">{{ e.texto }}</a>{% endif %}{% endfor -%}
       </div>
       {%- endfor %}
     </div>

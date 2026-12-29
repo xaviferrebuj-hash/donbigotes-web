@@ -1,0 +1,69 @@
+{%- comment -%}
+Bloques de la LLAMADA CON EL RATONCITO en otras páginas (rama web/llamada-raton-30dic, 30-dic-2026).
+Con la bandera de su idioma apagada (_data/llamada.yml → encendida) no pinta NADA, ni un espacio: por eso cada página
+lo llama pegado al final de una línea que ya existía, y así la página sale idéntica a la de main.
+Uso: ...</article>{% include llamada.html lang="es" donde="app-tarjeta" %}
+  lang   es | es-419 (en es-419 nunca hay precio: está sin decidir).
+  donde  existe       bloque bajo «La respuesta corta» de /el-ratoncito-perez-existe/
+         home-noche   tarjeta del hito «Esa noche» de la home
+         home-precio  tarjeta de «Qué es gratis y qué se paga» de la home
+         app-tarjeta  tarjeta de «Qué puedes crear» de /app-raton-perez/
+         app-precio   tarjeta de «Qué es gratis y qué se paga» de /app-raton-perez/
+Precios: solo en _data/llamada.yml. Textos: siempre al padre, nunca al niño.
+{%- endcomment -%}
+{%- assign l = include.lang | default: "es" -%}
+{%- if site.data.llamada.encendida[l] -%}
+{%- assign p1 = site.data.llamada.precio.llamada | replace: ".", "," -%}
+{%- assign p2 = site.data.llamada.precio.todo | replace: ".", "," -%}
+{%- if l == "es-419" -%}
+  {%- assign url = "/es-419/llamada-raton-perez/" -%}{%- assign raton = "Ratón Pérez" -%}{%- assign peque = "tu hijo o hija" -%}
+{%- else -%}
+  {%- assign url = "/llamada-ratoncito-perez/" -%}{%- assign raton = "Ratoncito" -%}{%- assign peque = "tu peque" -%}
+{%- endif -%}
+{%- capture ver %}<a href="{{ url }}">Cómo es la llamada</a>{% endcapture -%}
+{%- if include.donde == "existe" %}
+    <aside class="llamada-existe" aria-label="Llamada con el {{ raton }}" style="max-width:760px;margin:30px auto 0;padding:22px 24px;border-radius:18px;background:#fff;border:1px solid var(--paper-edge);border-left:4px solid var(--gold-deep);text-align:left">
+      <p style="margin:0;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--enlace)">En la app &middot; Llamada en directo</p>
+      <p style="margin:6px 0 0;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:1.3rem;line-height:1.2;color:var(--ink)">¿Y si se lo pregunta a él?</p>
+      <p style="margin:10px 0 0;color:var(--ink-soft)">En la app Don Bigotes, {{ peque }} puede hablar con el {{ raton }} en una llamada de unos tres minutos. Si le pregunta si es de verdad, le contesta lo mismo que te proponemos aquí: «¿tú qué crees?», y le manda {% if l == "es-419" %}con ustedes{% else %}a vosotros{% endif %}. Su voz está hecha con inteligencia artificial, y se lo dice al empezar.</p>
+      <p style="margin:10px 0 0;color:var(--ink-soft)"><a href="{{ url }}" style="color:var(--enlace);font-weight:700">Cómo es la llamada</a> &middot; {% if l == "es-419" %}un solo pago, sin suscripción{% else %}{{ p1 }} &euro;, un solo pago{% endif %}</p>
+    </aside>
+{%- elsif include.donde == "home-noche" %}
+          <article class="tl-card">
+            <span class="tag-pill tag-pack">Llamada</span>
+            <h3>Una llamada con el {{ raton }}</h3>
+            <p>{{ peque | capitalize }} habla con él en directo, unos tres minutos, y él le contesta por su nombre. Su voz está hecha con IA, y se lo dice al empezar. {{ ver }}.</p>
+          </article>
+{%- elsif include.donde == "app-tarjeta" %}
+      <article class="card">
+        <div class="c-text">
+          <span class="tag-pill tag-pack">Llamada</span>
+          <h3>La llamada con el {{ raton }}</h3>
+          <p>{{ peque | capitalize }} habla con el {{ raton }} en directo, unos tres minutos, y él le contesta por su nombre. La preparas tú y estás a su lado; su voz está hecha con IA, y se lo dice al empezar. {{ ver }}.</p>
+        </div>
+      </article>
+{%- elsif include.donde == "home-precio" or include.donde == "app-precio" %}
+{%- if l == "es-419" -%}
+  {%- capture titulo %}Una llamada con el Ratón Pérez{% endcapture -%}
+  {%- capture texto %}Unos tres minutos en directo, de un solo uso, con una foto de «¡Pillado!» hecha con IA de regalo. Un solo pago, al precio local de la tienda. También todo junto, con el Pack Mágico y los cuentos. {{ ver }}.{% endcapture -%}
+{%- else -%}
+  {%- capture titulo %}Una llamada con el Ratoncito: {{ p1 }} &euro;{% endcapture -%}
+  {%- capture texto %}Unos tres minutos en directo, de un solo uso, con una foto de «¡Pillado!» hecha con IA de propina. Todo junto con el Pack Mágico y los cuentos de regalo, {{ p2 }} &euro;. {{ ver }}.{% endcapture -%}
+{%- endif -%}
+{%- if include.donde == "home-precio" %}
+      <article class="tl-card" style="grid-column:1/-1">
+        <span class="tag-pill tag-pack">Llamada</span>
+        <h3>{{ titulo }}</h3>
+        <p>{{ texto }}</p>
+      </article>
+{%- else %}
+      <article class="card" style="grid-column:1/-1">
+        <div class="c-text">
+          <span class="tag-pill tag-pack">Llamada</span>
+          <h3>{{ titulo }}</h3>
+          <p>{{ texto }}</p>
+        </div>
+      </article>
+{%- endif -%}
+{%- endif -%}
+{%- endif -%}
