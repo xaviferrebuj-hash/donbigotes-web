@@ -54,7 +54,8 @@ TAGS_EXCLUIDOS = {"script", "style", "svg", "form", "noscript", "input",
                   "button", "select", "textarea", "iframe"}
 # Bloques cuyo texto se captura (tag, atributo class opcional)
 TAGS_BLOQUE = {"h1": "# ", "h2": "## ", "h3": "### ", "p": "", "li": "- ",
-               "summary": "**", "figcaption": "", "caption": ""}
+               "summary": "**", "figcaption": "", "caption": "",
+               "dt": "**", "dd": ""}  # dt/dd: las preguntas del niño de la llamada (30-dic-2026), como summary
 # Etiquetas sin cierre: no deben tocar el contador de profundidad excluida
 TAGS_VOID = {"img", "br", "meta", "link", "input", "hr", "source", "wbr",
              "area", "col", "embed", "track"}
@@ -190,7 +191,7 @@ class Extractor(HTMLParser):
         if self.tag_abierto and tag == self.tag_abierto.split(".")[0]:
             texto = re.sub(r"\s+", " ", "".join(self.buffer)).strip()
             if texto:
-                if self.tag_abierto == "summary":
+                if self.tag_abierto in ("summary", "dt"):
                     self.bloques.append(f"**{texto}**")
                 else:
                     prefijo = TAGS_BLOQUE.get(self.tag_abierto, "")
