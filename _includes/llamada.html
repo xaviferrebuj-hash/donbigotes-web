@@ -9,12 +9,14 @@ Uso: ...</article>{% include llamada.html lang="es" donde="app-tarjeta" %}
          home-precio  tarjeta de «Qué es gratis y qué se paga» de la home
          app-tarjeta  tarjeta de «Qué puedes crear» de /app-raton-perez/
          app-precio   tarjeta de «Qué es gratis y qué se paga» de /app-raton-perez/
-Precios: solo en _data/llamada.yml. Textos: siempre al padre, nunca al niño.
+Precios: solo en _data/llamada.yml (llamada, con_pack, todo). Textos: siempre al padre, nunca al niño.
+31-dic-2026: la foto de propina pasa a ser el vídeo nocturno de su cuarto (3,99 €; 2,99 € con el Pack; 7,99 € todo).
 {%- endcomment -%}
 {%- assign l = include.lang | default: "es" -%}
 {%- if site.data.llamada.encendida[l] -%}
 {%- assign p1 = site.data.llamada.precio.llamada | replace: ".", "," -%}
 {%- assign p2 = site.data.llamada.precio.todo | replace: ".", "," -%}
+{%- assign p3 = site.data.llamada.precio.con_pack | replace: ".", "," -%}
 {%- if l == "es-419" -%}
   {%- assign url = "/es-419/llamada-raton-perez/" -%}{%- assign raton = "Ratón Pérez" -%}{%- assign peque = "tu hijo o hija" -%}
 {%- else -%}
@@ -44,11 +46,11 @@ Precios: solo en _data/llamada.yml. Textos: siempre al padre, nunca al niño.
       </article>
 {%- elsif include.donde == "home-precio" or include.donde == "app-precio" %}
 {%- if l == "es-419" -%}
-  {%- capture titulo %}Una llamada con el Ratón Pérez{% endcapture -%}
-  {%- capture texto %}Unos tres minutos en directo, de un solo uso, con una foto de «¡Pillado!» hecha con IA de regalo. Un solo pago, al precio local de la tienda. También todo junto, con el Pack Mágico y los cuentos. {{ ver }}.{% endcapture -%}
+  {%- capture titulo %}Una llamada con el Ratón Pérez y el video de su cuarto{% endcapture -%}
+  {%- capture texto %}Unos tres minutos en directo, de un solo uso, y un video de 5 segundos de su cuarto, de noche, hecho con IA. Un solo pago, al precio local de la tienda, más barato si ya tienes el Pack Mágico. También todo junto, con el Pack Mágico y los cuentos. {{ ver }}.{% endcapture -%}
 {%- else -%}
-  {%- capture titulo %}Una llamada con el Ratoncito: {{ p1 }} &euro;{% endcapture -%}
-  {%- capture texto %}Unos tres minutos en directo, de un solo uso, con una foto de «¡Pillado!» hecha con IA de propina. Todo junto con el Pack Mágico y los cuentos de regalo, {{ p2 }} &euro;. {{ ver }}.{% endcapture -%}
+  {%- capture titulo %}Una llamada con el Ratoncito y el vídeo de su cuarto: {{ p1 }} &euro;{% endcapture -%}
+  {%- capture texto %}Unos tres minutos en directo, de un solo uso, y un vídeo de 5 segundos de su cuarto, de noche, hecho con IA. Con el Pack Mágico, {{ p3 }} &euro;. Todo junto con el Pack Mágico y los cuentos de regalo, {{ p2 }} &euro;. {{ ver }}.{% endcapture -%}
 {%- endif -%}
 {%- if include.donde == "home-precio" %}
       <article class="tl-card" style="grid-column:1/-1">

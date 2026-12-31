@@ -12,5 +12,6 @@ encendida:
 # Precios de España: el ÚNICO sitio donde están. Con punto decimal; las páginas los pintan con coma («2,99 €»).
 # En es-419 no se pinta ningún precio («al precio local de la tienda»).
 precio:
-  llamada: "2.99"   # una llamada, de un solo uso, con la foto de ¡Pillado! con IA de propina
-  todo: "7.99"      # la llamada con su foto + Pack Mágico + los cuentos de regalo
+  llamada: "3.99"   # una llamada, de un solo uso, con el vídeo nocturno de su cuarto (31-dic-2026)
+  con_pack: "2.99"  # lo mismo, para quien ya tiene el Pack Mágico (id llamada_pack, aún en propuesta en la app)
+  todo: "7.99"      # la llamada con su vídeo + Pack Mágico + los cuentos de regalo

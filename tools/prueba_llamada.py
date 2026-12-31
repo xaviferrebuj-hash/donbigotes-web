@@ -8,7 +8,10 @@ Comprueba, en las dos páginas de la llamada (es y es-419):
   - robots: noindex con la bandera apagada, index con ella encendida;
   - ni «{{» ni «{%» sueltos; FAQ visible = FAQPage, letra por letra; JSON-LD que se lee;
   - en es-419 ningún «€»; en ninguna «oficial», «auténtico» ni «verdadero Ratoncito»; el aviso de no afiliación;
-  - el texto de «Antes de llamar» copiado literal de la app (versión llamada-previa-v3-29dic2026).
+  - el texto de «Antes de llamar» copiado literal de la app (versión llamada-previa-v4-31dic2026);
+  - (31-dic) ni rastro de la foto de propina; precios 3,99 / 2,99 / 7,99 € en es; las dos muestras en <video> sin
+    reproducción automática, con póster y su rótulo de IA, y sus ficheros en el build; la foto, antes de acostarle,
+    con el truco del cojín y sin que salga nadie.
 Y en el resto del sitio: con la bandera apagada, ningún enlace a las páginas de la llamada y ninguna en sitemap.xml
 ni en llms.txt; encendida, el bloque en existe, home, /app-raton-perez/ y la comparativa (es y es-419).
 Sale con 1 si algo falla.
@@ -36,22 +39,36 @@ PAGINAS = {
     "es": "llamada-ratoncito-perez/index.html",
     "es-419": "es-419/llamada-raton-perez/index.html",
 }
-# Literal de ratoncito_app/lib/llamada/catalogo_llamada.dart (rama nube/llamada-fase-a-29dic de don-bigotes).
+# Literal de ratoncito_app/lib/llamada/catalogo_cuarto.dart, puntosAntesDeLlamar y casillasAntesDeLlamar
+# (versión llamada-previa-v4-31dic2026, rama nube/llamada-fase-c2-31dic de don-bigotes).
 ANTES_DE_LLAMAR = {
     "es": [
-        "El Ratón de la llamada es una voz creada con inteligencia artificial. Al empezar, la recepcionista de su Oficina se lo cuenta a tu peque, dentro del cuento.",
-        "Para hablar con él, la app usa el micrófono. La voz de quien hable cerca del móvil y lo que has rellenado viajan en directo, cifrados, a ElevenLabs, el servicio que da voz al Ratón. La app no graba la llamada. El servicio de voz guarda lo hablado y lo que has rellenado mientras dura, y lo borramos al colgar.",
-        "Dura unos tres minutos y se corta sola a los 3:40. Puedes colgar cuando quieras.",
-        "Estoy al lado de mi peque y el altavoz está puesto.",
-        "Sé que el Ratón es una voz hecha con inteligencia artificial y que lo que se diga cerca del móvil viaja en directo al servicio de voz. No diremos apellidos ni direcciones.",
+        "El Ratón es una voz hecha con IA (ElevenLabs); su recepcionista se lo dice a tu peque.",
+        "Lo que digáis y el formulario van en directo a ElevenLabs; lo borramos al colgar.",
+        "La foto va a fal y a Kling para crear el vídeo; Kling puede conservar un registro un tiempo limitado. Nuestro servidor solo guarda la compra.",
+        "Unos 3 minutos (máximo 3:40).",
+        "Soy mayor de 18 y estoy con mi peque, altavoz puesto.",
+        "Sé que es IA. No diremos apellidos ni direcciones.",
     ],
     "es-419": [
-        "El Ratón de la llamada es una voz creada con inteligencia artificial. Al empezar, la recepcionista de su Oficina se lo cuenta a tu hijo o hija, dentro del cuento.",
-        "Para hablar con él, la app usa el micrófono. La voz de quien hable cerca del celular y lo que llenaste viajan en directo, cifrados, a ElevenLabs, el servicio que da voz al Ratón. La app no graba la llamada. El servicio de voz guarda lo hablado y lo que llenaste mientras dura, y lo borramos al colgar.",
-        "Dura unos tres minutos y se corta sola a los 3:40. Puedes colgar cuando quieras.",
-        "Estoy al lado de mi hijo o hija y el altavoz del celular está activado.",
-        "Sé que el Ratón es una voz hecha con inteligencia artificial y que lo que se diga cerca del celular viaja en directo al servicio de voz. No diremos apellidos ni direcciones.",
+        "El Ratón es una voz hecha con IA (ElevenLabs); su recepcionista se lo dice a tu hijo o hija.",
+        "Lo que digan y el formulario van en directo a ElevenLabs; lo borramos al colgar.",
+        "La foto va a fal y a Kling para crear el video; Kling puede conservar un registro un tiempo limitado. Nuestro servidor solo guarda la compra.",
+        "Unos 3 minutos (máximo 3:40).",
+        "Soy mayor de 18 y estoy con mi hijo o hija, con el altavoz activado.",
+        "Sé que es IA. No diremos apellidos ni direcciones.",
     ],
+}
+# Las dos muestras: vídeo, póster y rótulo de IA visible (31-dic-2026). La foto: antes de acostarle, sin nadie.
+MUESTRAS = {
+    "es": [("/assets/video/llamada/ejemplo-cuarto-v1.mp4", "/assets/img/llamada/ejemplo-cuarto-v1-poster.webp", "Vídeo de ejemplo · creado con IA"),
+           ("/assets/video/llamada/asi-suena-v1.mp4", "/assets/img/llamada/asi-suena-v1-poster.webp", "Ejemplo de llamada · voces creadas con IA")],
+    "es-419": [("/assets/video/llamada/ejemplo-cuarto-v1.mp4", "/assets/img/llamada/ejemplo-cuarto-v1-poster.webp", "Video de ejemplo · creado con IA"),
+               ("/assets/video/llamada/asi-suena-v1.mp4", "/assets/img/llamada/asi-suena-v1-poster.webp", "Ejemplo de llamada · voces creadas con IA")],
+}
+FOTO = {
+    "es": ["La foto, antes de acostarle.", "pon un cojín bajo la manta y parecerá que duerme", "Que no salga nadie."],
+    "es-419": ["La foto, antes de que se acueste.", "pon un cojín bajo la cobija y parecerá que duerme", "Que no salga nadie."],
 }
 limpio = lambda t: html.unescape(re.sub(r"<[^>]+>", "", t)).strip()
 
@@ -89,6 +106,35 @@ for lang, rel in PAGINAS.items():
             falla(f"{rel}: falta, literal, «{frase[:60]}…»")
     if "no se guarda nada" in texto.lower():
         falla(f"{rel}: dice «no se guarda nada»")
+    for vieja in ("propina", "foto de «¡Pillado!» hecha con IA", "tres versiones"):
+        if vieja in texto:
+            falla(f"{rel}: aún habla de la foto de propina («{vieja}»)")
+    if lang == "es":
+        for precio in ("3,99 €", "2,99 €", "7,99 €"):
+            if precio not in texto:
+                falla(f"{rel}: falta el precio {precio}")
+    for frase in FOTO[lang]:
+        if frase not in texto:
+            falla(f"{rel}: falta «{frase}»")
+    videos = re.findall(r"<figure[^>]*>(.*?)</figure>", s, re.S)
+    videos = [v for v in videos if "<video" in v]
+    if len(videos) != 2:
+        falla(f"{rel}: {len(videos)} vídeos (son dos muestras)")
+    if re.search(r"<video[^>]*\bautoplay\b", s):
+        falla(f"{rel}: un vídeo se reproduce solo")
+    for mp4, poster, rotulo in MUESTRAS[lang]:
+        fig = next((v for v in videos if mp4 in v), None)
+        if fig is None:
+            falla(f"{rel}: falta la muestra {mp4}")
+            continue
+        etiqueta = re.search(r"<video([^>]*)>", fig).group(1)
+        if 'preload="none"' not in etiqueta or f'poster="{poster}"' not in etiqueta:
+            falla(f"{rel}: {mp4} sin preload=none o sin su póster")
+        if rotulo not in limpio(fig):
+            falla(f"{rel}: {mp4} sin el rótulo «{rotulo}»")
+        for f in (mp4, poster):
+            if not (SITE / f.lstrip("/")).is_file():
+                falla(f"{rel}: {f} no está en el build")
 
 print("Resto del sitio")
 enlace = re.compile(r'href="(?:https://donbigotes\.app)?/(?:es-419/llamada-raton-perez|llamada-ratoncito-perez)/')
