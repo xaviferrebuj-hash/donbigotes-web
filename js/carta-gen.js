@@ -700,6 +700,15 @@
      recargar o volver atrás no lo reabra. */
   if (location.hash === '#crear') {
     openGen(true);
+    /* Nombre escrito en el bloque «su carta gratis» (js/carta-aqui.js): se lee una vez y se borra. */
+    try {
+      var traido = sessionStorage.getItem('dbNombre');
+      sessionStorage.removeItem('dbNombre');
+      if (traido) {
+        $('gnombre').value = traido.slice(0, 24);
+        $('gnombre').dispatchEvent(new Event('input', { bubbles: true }));
+      }
+    } catch (e) { /* sin sessionStorage */ }
     try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* sin history */ }
   }
 

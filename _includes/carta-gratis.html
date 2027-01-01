@@ -1,0 +1,14 @@
+<section class="pz-papel pz-carta" id="su-carta">
+  <div class="pz-ancho">
+    <div>
+      <h2>Y esta noche, su carta gratis</h2>
+      <p>Se hace aquí mismo, sin instalar nada.</p>
+    </div>
+    <form data-carta="{% if include.lang == "es-419" %}/es-419/#crear{% else %}/#crear{% endif %}" autocomplete="off">
+      <label for="pz-nombre">Su nombre</label>
+      <input id="pz-nombre" type="text" maxlength="24" placeholder="Su nombre" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="go">
+      <button type="submit">Ver su carta</button>
+    </form>
+  </div>
+</section>
+<script src="/js/carta-aqui.js" defer></script>

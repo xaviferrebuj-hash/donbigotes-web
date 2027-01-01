@@ -1,7 +1,7 @@
 {%- assign n = site.data.navegacion[include.lang] -%}
 <div class="db-cab">
   <a class="db-marca" href="{{ n.home }}" aria-label="{{ n.marca_alt }}">
-    <img src="/assets/img/logo-don-bigotes.jpg" alt="" width="44" height="44">
+    {% if include.raton == "fieltro" %}<img src="/assets/img/raton-fieltro.webp" alt="" width="44" height="44">{% else %}<img src="/assets/img/logo-don-bigotes.jpg" alt="" width="44" height="44">{% endif %}
     <span>Don Bigotes</span>
   </a>
   <nav class="db-menu-ancho" aria-label="Principal">
